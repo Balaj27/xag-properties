@@ -1,0 +1,118 @@
+/* One CTA treatment throughout the site, matching the supplied hover reference. */
+.xag-action {
+  --action-ink: var(--xag-navy);
+  --action-accent: var(--xag-blue);
+  --action-fill: var(--xag-navy);
+  --action-hover-ink: #fff;
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: fit-content;
+  min-height: 36px;
+  padding: 6px 12px 6px 18px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--action-ink);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -0.015em;
+  text-align: left;
+  text-decoration: none;
+  white-space: nowrap;
+  vertical-align: middle;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+.xag-action--inverse {
+  --action-ink: #fff;
+  --action-accent: var(--xag-ice);
+  --action-fill: #fff;
+  --action-hover-ink: var(--xag-navy);
+}
+.xag-action::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 5px auto 5px 0;
+  width: 3px;
+  background: var(--action-accent);
+  transition:
+    width 0.3s cubic-bezier(0.33, 1, 0.68, 1),
+    inset 0.3s ease,
+    background-color 0.3s ease;
+}
+.xag-action-label {
+  position: relative;
+  z-index: 1;
+}
+.xag-action:is(:hover, :focus-visible),
+.site-header .xag-action:is(:hover, :focus-visible),
+.xag-footer .xag-action:is(:hover, :focus-visible),
+.framer-Fct0O:is(:hover, :focus-within) .xag-action--visual {
+  color: var(--action-hover-ink);
+}
+.xag-action:is(:hover, :focus-visible)::before,
+.framer-Fct0O:is(:hover, :focus-within) .xag-action--visual::before {
+  inset-block: 0;
+  width: 100%;
+  background: var(--action-fill);
+}
+.xag-action:focus-visible {
+  outline: 2px solid var(--action-accent);
+  outline-offset: 4px;
+}
+.xag-action:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.xag-action:disabled::before {
+  width: 3px;
+  inset-block: 5px;
+  background: var(--action-accent);
+}
+.xag-action--visual {
+  pointer-events: none;
+}
+.blog-filters .xag-action,
+.xag-partner-controls .xag-action {
+  background: transparent;
+  border: 0;
+  padding: 6px 12px 6px 18px;
+  font-size: 13px;
+  color: var(--action-ink);
+}
+.blog-filters .xag-action[aria-pressed="true"] {
+  color: var(--action-hover-ink);
+}
+.blog-filters .xag-action:is(:hover, :focus-visible),
+.xag-partner-controls .xag-action:is(:hover, :focus-visible) {
+  color: var(--action-hover-ink);
+}
+.blog-filters .xag-action[aria-pressed="true"]::before {
+  inset-block: 0;
+  width: 100%;
+  background: var(--action-fill);
+}
+.blog-filters .xag-action:hover {
+  outline: none;
+}
+.site-header .xag-action {
+  font-size: 13px;
+}
+.xag-footer-contact > .xag-action {
+  margin-bottom: 8px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .xag-action,
+  .xag-action::before {
+    transition: none;
+  }
+}

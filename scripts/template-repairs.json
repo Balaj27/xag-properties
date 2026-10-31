@@ -1,0 +1,35 @@
+{
+  "images": {
+    "Canyon Ridge neighborhood": {
+      "src": "https://framerusercontent.com/images/Cmm9kqYOa89npKZ4odCGg9NOHc.webp?width=2560&height=1920",
+      "srcSet": "https://framerusercontent.com/images/Cmm9kqYOa89npKZ4odCGg9NOHc.webp?scale-down-to=512&width=2560&height=1920 512w,https://framerusercontent.com/images/Cmm9kqYOa89npKZ4odCGg9NOHc.webp?scale-down-to=1024&width=2560&height=1920 1024w,https://framerusercontent.com/images/Cmm9kqYOa89npKZ4odCGg9NOHc.webp?scale-down-to=2048&width=2560&height=1920 2048w,https://framerusercontent.com/images/Cmm9kqYOa89npKZ4odCGg9NOHc.webp?width=2560&height=1920 2560w",
+      "pixelWidth": 2560,
+      "pixelHeight": 1920,
+      "alt": "Canyon Ridge neighborhood"
+    },
+    "Upper North Side neighborhood": {
+      "src": "https://framerusercontent.com/images/emtj4ae5Pr12x7IfpLmPtrVkAaQ.webp?width=2560&height=1920",
+      "srcSet": "https://framerusercontent.com/images/emtj4ae5Pr12x7IfpLmPtrVkAaQ.webp?scale-down-to=512&width=2560&height=1920 512w,https://framerusercontent.com/images/emtj4ae5Pr12x7IfpLmPtrVkAaQ.webp?scale-down-to=1024&width=2560&height=1920 1024w,https://framerusercontent.com/images/emtj4ae5Pr12x7IfpLmPtrVkAaQ.webp?scale-down-to=2048&width=2560&height=1920 2048w,https://framerusercontent.com/images/emtj4ae5Pr12x7IfpLmPtrVkAaQ.webp?width=2560&height=1920 2560w",
+      "pixelWidth": 2560,
+      "pixelHeight": 1920,
+      "alt": "Upper North Side neighborhood"
+    },
+    "Heritage Arch District neighborhood": {
+      "src": "https://framerusercontent.com/images/lJcDczNSWGvRtQXb7Vor3oAHq6Y.webp?width=2560&height=1920",
+      "srcSet": "https://framerusercontent.com/images/lJcDczNSWGvRtQXb7Vor3oAHq6Y.webp?scale-down-to=512&width=2560&height=1920 512w,https://framerusercontent.com/images/lJcDczNSWGvRtQXb7Vor3oAHq6Y.webp?scale-down-to=1024&width=2560&height=1920 1024w,https://framerusercontent.com/images/lJcDczNSWGvRtQXb7Vor3oAHq6Y.webp?scale-down-to=2048&width=2560&height=1920 2048w,https://framerusercontent.com/images/lJcDczNSWGvRtQXb7Vor3oAHq6Y.webp?width=2560&height=1920 2560w",
+      "pixelWidth": 2560,
+      "pixelHeight": 1920,
+      "alt": "Heritage Arch District neighborhood"
+    }
+  },
+  "aboutImages": [
+    {
+      "selector": ".framer-ndsd62-container img",
+      "src": "https://framerusercontent.com/images/TUrqvWQ1mMOqRYYJa8ZEn0XgIks.webp?width=800&height=600"
+    },
+    {
+      "selector": ".framer-5quswd-container img",
+      "src": "https://framerusercontent.com/images/wecmptzzZfjOh48tyMHJqNFfk3U.webp?width=800&height=1000"
+    }
+  ]
+}
