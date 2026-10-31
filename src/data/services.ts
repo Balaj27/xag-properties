@@ -1,33 +1,44 @@
 export const services = [
   {
-    id: "buying",
-    label: "Buying",
-    title: "Find the home you’ve been looking for",
+    id: "land",
+    label: "Land",
+    title: "Land",
     description:
-      "Finding the right home in Manhattan takes more than a search filter. We know which buildings have hidden maintenance issues, which blocks are about to turn over, and which listings aren't worth the asking price. We give our buyers an edge that the open market can't offer.",
-    image: "/assets/c9b4c0c3fdd3b6f6.webp",
-    imageAlt: "Living room with a sofa and natural light",
-    action: "Buying Process",
+      "XAG Properties represents buyers and sellers of land across Houston and Southeast Texas. From development sites to long-term holdings, we help clients assess location, access, surrounding growth, and market positioning. Whether you are acquiring a site or bringing land to market, our team guides the process from the first conversation through due diligence and closing.",
+    image: "/assets/brand/2.png",
+    imageAlt: "Construction cranes above a development site",
+    action: "Discuss Your Land Needs",
   },
   {
-    id: "selling",
-    label: "Selling",
-    title: "Get the price right the first time",
+    id: "commercial-leasing",
+    label: "Commercial Leasing",
+    title: "Commercial Leasing",
     description:
-      "Your property deserves more than a listing. It deserves a strategy, pricing, presentation, timing, and negotiation that extracts every dollar of value from the market. We've sold properties at 12% over asking in soft markets. The difference is always preparation.",
-    image: "/assets/b867a392d835cb88.webp",
-    imageAlt: "Contemporary kitchen and dining space",
-    action: "Selling Strategy",
-  },
-  {
-    id: "investing",
-    label: "Investing",
-    title: "Good investments begin long before the offer",
-    description:
-      "From first rental acquisitions to multi-property portfolios, we help investors make decisions grounded in data, not speculation. Manhattan rewards the patient and the informed. We help our clients be both.",
+      "XAG Properties represents landlords in leasing commercial space. We build a leasing strategy around your property's location, available space, and target tenant mix, then connect with prospective tenants and brokers. From marketing and tours to negotiating lease terms, we help owners position their properties for lasting occupancy.",
     image: "/assets/0e779c26d920adf5.webp",
-    imageAlt: "Landscaped courtyard with winding paths",
-    action: "Investment Approach",
+    imageAlt: "Landscaped outdoor space with pedestrian walkways",
+    action: "Lease Your Property",
+  },
+  {
+    id: "site-selection-tenant-advisory",
+    label: "Site Selection & Tenant Advisory",
+    title: "Site Selection & Tenant Advisory",
+    description:
+      "XAG Properties represents tenants and franchisees looking for the right place to grow. We help define your space requirements, compare trade areas, and evaluate locations against your customer base, budget, and operating needs. Our team supports site tours and lease negotiations so you can make an informed decision about your next location.",
+    image: "/assets/223bd09b2609b505.webp",
+    imageAlt:
+      "Modern commercial building with glass facades and landscaped walkways",
+    action: "Find Your Next Location",
+  },
+  {
+    id: "investment-sales",
+    label: "Investment Sales",
+    title: "Investment Sales",
+    description:
+      "XAG Properties represents buyers and sellers of commercial investment properties. We help owners position assets for sale and connect with prospective buyers, while supporting investors in evaluating opportunities against their objectives. With attention to property performance, market conditions, and transaction terms, we guide each deal from initial evaluation to closing.",
+    image: "/assets/brand/2.png",
+    imageAlt: "Commercial building under construction",
+    action: "Explore Investment Opportunities",
   },
 ] as const;
 

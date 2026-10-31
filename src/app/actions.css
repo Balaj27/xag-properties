@@ -81,8 +81,7 @@
 .xag-action--visual {
   pointer-events: none;
 }
-.blog-filters .xag-action,
-.xag-partner-controls .xag-action {
+.blog-filters .xag-action {
   background: transparent;
   border: 0;
   padding: 6px 12px 6px 18px;
@@ -92,8 +91,7 @@
 .blog-filters .xag-action[aria-pressed="true"] {
   color: var(--action-hover-ink);
 }
-.blog-filters .xag-action:is(:hover, :focus-visible),
-.xag-partner-controls .xag-action:is(:hover, :focus-visible) {
+.blog-filters .xag-action:is(:hover, :focus-visible) {
   color: var(--action-hover-ink);
 }
 .blog-filters .xag-action[aria-pressed="true"]::before {

@@ -25,13 +25,13 @@ export function TeamGrid({ heading = false }: { heading?: boolean }) {
                   alt={person.name}
                   width={800}
                   height={800}
-                  sizes="(max-width: 767px) 45vw, (max-width: 1023px) 46vw, 24vw"
+                  sizes="(max-width: 767px) 45vw, (max-width: 1023px) 46vw, 32vw"
                 />
               </div>
               <div className="xag-team-caption">
                 <div>
                   <h3>{person.name}</h3>
-                  <p>XAG Properties</p>
+                  <p>{person.role}</p>
                 </div>
                 <Link
                   href="/contact"

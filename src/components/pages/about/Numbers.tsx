@@ -1,3 +1,4 @@
+import { companyMetrics } from "@/data/metrics";
 import { templateStyle as s } from "@/lib/template-style";
 
 export function Numbers() {
@@ -63,7 +64,7 @@ export function Numbers() {
                           "var(--extracted-tcooor, var(--token-f5126683-234f-4ba6-82e7-c38e109c9777, rgb(100, 100, 100)))",
                       })}
                     >
-                      {"Our Promise"}
+                      {"Key Figures"}
                     </div>
                   </div>
                 </div>
@@ -114,14 +115,14 @@ export function Numbers() {
                   })}
                 >
                   {
-                    "These numbers reflect more than transactions. They reflect trust, preparation, and client satisfaction built over more than a decade."
+                    "Our market reach and combined experience support one clear focus: helping every client move forward with confidence."
                   }
                 </p>
               </div>
             </div>
           </div>
         </div>
-        <div className={"framer-1b1tmnl"}>
+        <div className="framer-1b1tmnl xag-about-metrics-grid">
           <div className={"ssr-variant"}>
             <div
               className={"framer-17yg68s-container"}
@@ -160,7 +161,7 @@ export function Numbers() {
                     dir={"auto"}
                     style={s({ "--framer-text-alignment": "center" })}
                   >
-                    {"—"}
+                    {companyMetrics[0].value}
                   </div>
                 </div>
                 <div
@@ -184,7 +185,7 @@ export function Numbers() {
                         "var(--extracted-tcooor, var(--token-4a98acc4-5aa0-420d-8ec5-a08bb9dc3b92, rgb(142, 142, 142)))",
                     })}
                   >
-                    {"Families Served"}
+                    {companyMetrics[0].label}
                   </div>
                 </div>
               </div>
@@ -228,7 +229,7 @@ export function Numbers() {
                     dir={"auto"}
                     style={s({ "--framer-text-alignment": "center" })}
                   >
-                    {"—"}
+                    {companyMetrics[1].value}
                   </div>
                 </div>
                 <div
@@ -252,7 +253,7 @@ export function Numbers() {
                         "var(--extracted-tcooor, var(--token-4a98acc4-5aa0-420d-8ec5-a08bb9dc3b92, rgb(142, 142, 142)))",
                     })}
                   >
-                    {"Yrs in Real Estate"}
+                    {companyMetrics[1].label}
                   </div>
                 </div>
               </div>
@@ -296,7 +297,7 @@ export function Numbers() {
                     dir={"auto"}
                     style={s({ "--framer-text-alignment": "center" })}
                   >
-                    {"—"}
+                    {companyMetrics[2].value}
                   </div>
                 </div>
                 <div
@@ -320,7 +321,7 @@ export function Numbers() {
                         "var(--extracted-tcooor, var(--token-4a98acc4-5aa0-420d-8ec5-a08bb9dc3b92, rgb(142, 142, 142)))",
                     })}
                   >
-                    {"Total Sales Volume"}
+                    {companyMetrics[2].label}
                   </div>
                 </div>
               </div>
@@ -364,7 +365,7 @@ export function Numbers() {
                     dir={"auto"}
                     style={s({ "--framer-text-alignment": "center" })}
                   >
-                    {"—"}
+                    {companyMetrics[3].value}
                   </div>
                 </div>
                 <div
@@ -388,25 +389,11 @@ export function Numbers() {
                         "var(--extracted-tcooor, var(--token-4a98acc4-5aa0-420d-8ec5-a08bb9dc3b92, rgb(142, 142, 142)))",
                     })}
                   >
-                    {"Nationality Ranked"}
+                    {companyMetrics[3].label}
                   </div>
                 </div>
               </div>
             </div>
-          </div>
-        </div>
-        <div className={"framer-j1cu2c"} style={s({ transform: "none" })}>
-          <div
-            className={"framer-text framer-styles-preset-166dqhb"}
-            data-styles-preset={"V1gD0GGGm"}
-            dir={"auto"}
-            style={s({
-              "--framer-text-alignment": "center",
-              "--framer-text-color":
-                "var(--token-f5126683-234f-4ba6-82e7-c38e109c9777, rgb(100, 100, 100))",
-            })}
-          >
-            {"Company figures will be added with the final website copy."}
           </div>
         </div>
       </div>

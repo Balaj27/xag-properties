@@ -6,7 +6,8 @@
   color: var(--xag-navy);
   transition: background-color 0.45s ease;
 }
-.section[data-active="selling"] {
+.section[data-active="commercial-leasing"],
+.section[data-active="investment-sales"] {
   --service-background: var(--xag-paper);
 }
 .intro {
@@ -28,6 +29,7 @@
   align-items: start;
 }
 .navigation {
+  min-width: 0;
   grid-column: 1 / 5;
   position: sticky;
   top: 64px;
@@ -54,7 +56,7 @@
   padding-left: 0;
   color: #9b9da6;
   font-family: "Sentient", Georgia, serif;
-  font-size: clamp(32px, 3vw, 56px);
+  font-size: clamp(28px, 2.6vw, 44px);
   font-weight: 400;
   line-height: 1.1;
   letter-spacing: -0.04em;
@@ -145,7 +147,7 @@
     gap: 16px;
   }
   .links a {
-    font-size: 34px;
+    font-size: 28px;
   }
   .cards {
     gap: 64px;
@@ -179,12 +181,18 @@
   .links {
     flex-direction: row;
     gap: 24px;
-    justify-content: space-between;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+    padding-bottom: 4px;
+    max-width: 100%;
   }
   .links a,
   .links a[aria-current="location"] {
-    font-size: clamp(22px, 6.2vw, 30px);
+    font-size: 22px;
     padding: 0 0 10px;
+    white-space: nowrap;
+    flex-shrink: 0;
   }
   .links a::before {
     inset: auto 0 0;

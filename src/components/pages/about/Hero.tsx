@@ -1,26 +1,42 @@
-import { BrandLogo } from "@/components/ui/brand-logo";
-import { brand } from "@/lib/brand";
+import styles from "./hero.module.css";
+
 export function Hero() {
   return (
-    <section className="xag-about-hero">
-      <div className="xag-section-inner">
-        <div className="xag-about-top">
+    <section className={styles.hero} aria-labelledby="about-hero-heading">
+      <div className={`xag-section-inner ${styles.inner}`}>
+        <div className={styles.heading}>
+          <span className={styles.eyebrow}>About XAG Properties</span>
+          <h1 id="about-hero-heading">
+            Local insight.
+            <br />A broader vision.
+          </h1>
+        </div>
+        <div className={styles.art} aria-hidden="true">
+          <div className={styles.mark} />
+        </div>
+        <p className={styles.introduction}>
+          We connect people, properties, and possibilities. XAG Properties
+          brings local market knowledge and a thoughtful approach to commercial
+          real estate across Houston and Southeast Texas.
+        </p>
+        <dl className={styles.facts}>
           <div>
-            <span className="xag-eyebrow">About XAG Properties</span>
-            <h1>
-              Built on partnership.
+            <dt>Our focus</dt>
+            <dd>
+              Commercial
               <br />
-              Backed by experience.
-            </h1>
+              real estate
+            </dd>
           </div>
-          <div className="xag-about-mark">
-            <BrandLogo light />
+          <div>
+            <dt>Our market</dt>
+            <dd>
+              Houston &amp;
+              <br />
+              Southeast Texas
+            </dd>
           </div>
-        </div>
-        <div className="xag-about-bottom">
-          <p>Local expertise. Lasting relationships.</p>
-          <span>{brand.region}</span>
-        </div>
+        </dl>
       </div>
     </section>
   );

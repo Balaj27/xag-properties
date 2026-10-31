@@ -1,3 +1,4 @@
+import { companyMetrics } from "@/data/metrics";
 import { templateStyle as s } from "@/lib/template-style";
 
 export function Metrics() {
@@ -138,7 +139,7 @@ export function Metrics() {
                           "var(--extracted-tcooor, var(--token-8fec4aa0-6a8a-4100-b73b-52a2ff40f1ed, rgb(243, 243, 243)))",
                       })}
                     >
-                      {"$502M"}
+                      {companyMetrics[0].value}
                     </div>
                   </div>
                   <div
@@ -161,7 +162,7 @@ export function Metrics() {
                           "var(--extracted-tcooor, var(--token-4a98acc4-5aa0-420d-8ec5-a08bb9dc3b92, rgb(142, 142, 142)))",
                       })}
                     >
-                      {"Properties Represented"}
+                      {companyMetrics[0].label}
                     </div>
                   </div>
                 </div>
@@ -212,7 +213,7 @@ export function Metrics() {
                           "var(--extracted-tcooor, var(--token-8fec4aa0-6a8a-4100-b73b-52a2ff40f1ed, rgb(243, 243, 243)))",
                       })}
                     >
-                      {"100+"}
+                      {companyMetrics[1].value}
                     </div>
                   </div>
                   <div
@@ -235,7 +236,7 @@ export function Metrics() {
                           "var(--extracted-tcooor, var(--token-4a98acc4-5aa0-420d-8ec5-a08bb9dc3b92, rgb(142, 142, 142)))",
                       })}
                     >
-                      {"Years Combined Experience"}
+                      {companyMetrics[1].label}
                     </div>
                   </div>
                 </div>
@@ -286,7 +287,7 @@ export function Metrics() {
                           "var(--extracted-tcooor, var(--token-8fec4aa0-6a8a-4100-b73b-52a2ff40f1ed, rgb(243, 243, 243)))",
                       })}
                     >
-                      {"2M+"}
+                      {companyMetrics[2].value}
                     </div>
                   </div>
                   <div
@@ -309,7 +310,7 @@ export function Metrics() {
                           "var(--extracted-tcooor, var(--token-4a98acc4-5aa0-420d-8ec5-a08bb9dc3b92, rgb(142, 142, 142)))",
                       })}
                     >
-                      {"Square Feet Transacted"}
+                      {companyMetrics[2].label}
                     </div>
                   </div>
                 </div>
@@ -360,7 +361,7 @@ export function Metrics() {
                           "var(--extracted-tcooor, var(--token-8fec4aa0-6a8a-4100-b73b-52a2ff40f1ed, rgb(243, 243, 243)))",
                       })}
                     >
-                      {"1"}
+                      {companyMetrics[3].value}
                     </div>
                   </div>
                   <div
@@ -383,7 +384,7 @@ export function Metrics() {
                           "var(--extracted-tcooor, var(--token-4a98acc4-5aa0-420d-8ec5-a08bb9dc3b92, rgb(142, 142, 142)))",
                       })}
                     >
-                      {"Client-First Approach"}
+                      {companyMetrics[3].label}
                     </div>
                   </div>
                 </div>

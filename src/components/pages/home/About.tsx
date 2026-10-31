@@ -1,5 +1,6 @@
 import { ActionLink } from "@/components/ui/action";
 import Image from "next/image";
+import { principal } from "@/data/team";
 
 export function About() {
   return (
@@ -8,18 +9,16 @@ export function About() {
         <figure className="xag-home-about-portrait">
           <div className="xag-home-about-image">
             <Image
-              src="/assets/team/Natalia.png"
-              alt="Natalia — XAG Properties"
+              src={principal.image}
+              alt={`${principal.name} — XAG Properties`}
               fill
               sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 42vw, 33vw"
             />
           </div>
           <figcaption className="xag-home-about-caption">
-            <span className="xag-home-about-name">Natalia</span>
+            <span className="xag-home-about-name">{principal.name}</span>
             <span className="xag-home-about-caption-meta">
-              XAG Properties
-              <br />
-              Houston &amp; Southeast Texas
+              {principal.role}
             </span>
           </figcaption>
         </figure>

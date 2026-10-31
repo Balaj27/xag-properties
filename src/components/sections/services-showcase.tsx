@@ -17,6 +17,24 @@ export function ServicesShowcase({
   const [motionReady, setMotionReady] = useState(false);
 
   useEffect(() => {
+    const link = sectionRef.current?.querySelector<HTMLElement>(
+      `[data-service-link="${active}"]`,
+    );
+    const nav = link?.parentElement;
+    if (!link || !nav || nav.scrollWidth <= nav.clientWidth) return;
+    const bounds = nav.getBoundingClientRect();
+    const target = link.getBoundingClientRect();
+    if (target.left < bounds.left || target.right > bounds.right) {
+      nav.scrollTo({
+        left: nav.scrollLeft + target.left - bounds.left,
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+          ? "instant"
+          : "smooth",
+      });
+    }
+  }, [active]);
+
+  useEffect(() => {
     const section = sectionRef.current;
     if (!section) return;
     const cards = Array.from(
