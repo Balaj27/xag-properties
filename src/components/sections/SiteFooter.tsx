@@ -47,10 +47,6 @@ export function SiteFooter() {
           <p>
             © {new Date().getFullYear()} {brand.name}. All rights reserved.
           </p>
-          <p>
-            Property listings and editorial content are samples pending final
-            website copy.
-          </p>
         </div>
       </div>
     </footer>
