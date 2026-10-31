@@ -187,7 +187,7 @@ body {
   font-size: 13px;
   margin: 0;
 }
-.xag-team-caption a {
+.xag-team-caption .xag-team-arrow {
   display: grid;
   place-items: center;
   width: 42px;
@@ -199,7 +199,7 @@ body {
     background 0.2s,
     color 0.2s;
 }
-.xag-team-caption a:hover {
+.xag-team-caption .xag-team-arrow:hover {
   background: var(--xag-navy);
   color: white;
 }
@@ -606,7 +606,7 @@ body {
   .xag-team-caption p {
     font-size: 11px;
   }
-  .xag-team-caption a {
+  .xag-team-caption .xag-team-arrow {
     width: 32px;
     height: 32px;
     flex-shrink: 0;
@@ -679,3 +679,6 @@ body {
     display: none;
   }
 }
+
+.xag-team-profile-link { display: block; color: inherit; text-decoration: none; }
+.xag-team-profile-link:hover .xag-team-arrow, .xag-team-profile-link:focus-visible .xag-team-arrow { background: var(--xag-navy); color: white; }

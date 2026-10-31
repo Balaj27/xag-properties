@@ -174,7 +174,12 @@ export function Hero() {
                   </div>
                   <div className={"framer-yopmat"}>
                     <div className={"framer-169xpo6-container"}>
-                      <ActionLink href={"/blog#articles"} onDark>
+                      <ActionLink
+                        href={
+                          "/blog/preparing-financing-before-your-property-search"
+                        }
+                        onDark
+                      >
                         Read more
                       </ActionLink>
                     </div>

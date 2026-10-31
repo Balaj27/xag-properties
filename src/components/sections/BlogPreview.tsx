@@ -151,7 +151,7 @@ export function BlogPreview() {
               <a
                 className={"framer-1fuqmfk framer-v8wxsr"}
                 data-framer-name={"Link"}
-                href={"/blog#articles"}
+                href={"/blog/2026-housing-market-outlook"}
                 style={s({ opacity: "1" })}
                 aria-label={
                   "Read 2026 Housing Market Outlook: What Every Buyer Should Know"
@@ -294,7 +294,7 @@ export function BlogPreview() {
               <a
                 className={"framer-1fuqmfk framer-v8wxsr"}
                 data-framer-name={"Link"}
-                href={"/blog#articles"}
+                href={"/blog/prepare-your-property-before-listing"}
                 style={s({ opacity: "1" })}
                 aria-label={
                   "Read How to Increase Your Home's Value Before Listing"
@@ -428,7 +428,7 @@ export function BlogPreview() {
               <a
                 className={"framer-1fuqmfk framer-v8wxsr"}
                 data-framer-name={"Link"}
-                href={"/blog#articles"}
+                href={"/blog/choosing-a-community-that-fits"}
                 style={s({ opacity: "1" })}
                 aria-label={
                   "Read The Best Family-Friendly Communities to Watch This Year"

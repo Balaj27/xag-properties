@@ -1,6 +1,5 @@
+import { TeamCard } from "@/components/ui/team-card";
 import { ActionLink } from "@/components/ui/action";
-import Image from "next/image";
-import Link from "next/link";
 import { team } from "@/data/team";
 
 export function TeamGrid({ heading = false }: { heading?: boolean }) {
@@ -18,29 +17,7 @@ export function TeamGrid({ heading = false }: { heading?: boolean }) {
         )}
         <div className="xag-team-grid">
           {team.map((person) => (
-            <article className="xag-team-card" key={person.name}>
-              <div className="xag-team-photo">
-                <Image
-                  src={person.image}
-                  alt={person.name}
-                  width={800}
-                  height={800}
-                  sizes="(max-width: 767px) 45vw, (max-width: 1023px) 46vw, 32vw"
-                />
-              </div>
-              <div className="xag-team-caption">
-                <div>
-                  <h3>{person.name}</h3>
-                  <p>{person.role}</p>
-                </div>
-                <Link
-                  href="/contact"
-                  aria-label={`Contact the team about speaking with ${person.name}`}
-                >
-                  <span aria-hidden="true">↗</span>
-                </Link>
-              </div>
-            </article>
+            <TeamCard key={person.slug} person={person} />
           ))}
         </div>
       </div>

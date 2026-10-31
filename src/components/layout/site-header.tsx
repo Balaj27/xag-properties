@@ -72,7 +72,12 @@ export function SiteHeader({ light = false }: { light?: boolean }) {
             <Link
               key={href}
               href={href}
-              aria-current={pathname === href ? "page" : undefined}
+              aria-current={
+                pathname === href ||
+                (href !== "/" && pathname.startsWith(href + "/"))
+                  ? "page"
+                  : undefined
+              }
             >
               {label}
             </Link>
@@ -107,7 +112,12 @@ export function SiteHeader({ light = false }: { light?: boolean }) {
               key={href}
               href={href}
               onClick={() => setOpen(false)}
-              aria-current={pathname === href ? "page" : undefined}
+              aria-current={
+                pathname === href ||
+                (href !== "/" && pathname.startsWith(href + "/"))
+                  ? "page"
+                  : undefined
+              }
             >
               {label}
             </Link>
