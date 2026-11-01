@@ -134,6 +134,36 @@ export function FaqSection() {
               </div>
             </div>
           </div>
+          <div className={"framer-1fz7n6l"} style={s({ opacity: "1" })}>
+            <div
+              className={"framer-jmy0m0"}
+              style={s({
+                "--extracted-r6o4lv":
+                  "var(--token-76044167-02cf-4553-bb64-c3756e6df319, rgb(58, 58, 58))",
+                "--framer-paragraph-spacing": "0px",
+                transform: "none",
+                opacity: "1",
+              })}
+            >
+              <p
+                className={"framer-text framer-styles-preset-mqsbgy"}
+                data-styles-preset={"h7omdHB4F"}
+                dir={"auto"}
+                style={s({
+                  "--framer-text-color":
+                    "var(--extracted-r6o4lv, var(--token-76044167-02cf-4553-bb64-c3756e6df319, rgb(58, 58, 58)))",
+                })}
+              >
+                {"Still have questions?"}
+              </p>
+            </div>
+            <div
+              className={"framer-1sejrkt-container"}
+              style={s({ opacity: "1" })}
+            >
+              <ActionLink href={"/contact"}>Get in touch</ActionLink>
+            </div>
+          </div>
         </div>
         <div className={"framer-1oh1fwc"} style={s({ opacity: "1" })}>
           <div
@@ -249,36 +279,6 @@ export function FaqSection() {
                 </div>
               </div>
             </div>
-          </div>
-        </div>
-        <div className={"framer-1fz7n6l"} style={s({ opacity: "1" })}>
-          <div
-            className={"framer-jmy0m0"}
-            style={s({
-              "--extracted-r6o4lv":
-                "var(--token-76044167-02cf-4553-bb64-c3756e6df319, rgb(58, 58, 58))",
-              "--framer-paragraph-spacing": "0px",
-              transform: "none",
-              opacity: "1",
-            })}
-          >
-            <p
-              className={"framer-text framer-styles-preset-mqsbgy"}
-              data-styles-preset={"h7omdHB4F"}
-              dir={"auto"}
-              style={s({
-                "--framer-text-color":
-                  "var(--extracted-r6o4lv, var(--token-76044167-02cf-4553-bb64-c3756e6df319, rgb(58, 58, 58)))",
-              })}
-            >
-              {"Still have questions?"}
-            </p>
-          </div>
-          <div
-            className={"framer-1sejrkt-container"}
-            style={s({ opacity: "1" })}
-          >
-            <ActionLink href={"/contact"}>Get in touch</ActionLink>
           </div>
         </div>
       </div>

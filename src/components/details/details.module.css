@@ -70,6 +70,34 @@
   font-size: 15px;
   line-height: 1.85;
 }
+.profileContact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  margin-bottom: 24px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.profileContact a {
+  color: var(--xag-navy);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.profileContact a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.memberships {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--xag-navy);
+}
 .bio p {
   margin: 0 0 28px;
 }
@@ -147,8 +175,68 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 32px;
 }
-.relatedTeam {
-  max-width: 1100px;
+.brokerListings {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px 24px;
+}
+.listingCard {
+  display: block;
+  min-width: 0;
+  color: var(--xag-navy);
+  text-decoration: none;
+}
+.listingImage {
+  position: relative;
+  overflow: hidden;
+  background: white;
+}
+.listingImage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.listingCard:is(:hover, :focus-visible) img {
+  transform: scale(1.025);
+}
+.listingStatus {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  padding: 8px 12px;
+  background: white;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.listingMeta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 24px 0 16px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.listingMeta span:last-child {
+  color: var(--xag-muted);
+  font-size: 12px;
+}
+.listingCard h3 {
+  margin: 0 0 12px;
+  font-family: "Sentient", Georgia, serif;
+  font-size: clamp(26px, 2.4vw, 36px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+.listingCard p {
+  margin: 0 0 24px;
+  color: var(--xag-muted);
+  font-size: 13px;
+  line-height: 1.6;
 }
 .articleHeader {
   padding: 80px 24px 64px;
@@ -343,6 +431,9 @@
   margin: 0 0 24px;
 }
 @media (max-width: 1023px) {
+  .brokerListings {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   .profileGrid {
     gap: 40px;
   }
@@ -399,10 +490,8 @@
   .relatedGrid {
     gap: 32px 16px;
   }
-  .relatedTeam {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .relatedGrid:not(.relatedTeam) {
+  .relatedGrid,
+  .brokerListings {
     grid-template-columns: 1fr;
   }
   .articleHeader {
@@ -454,6 +543,9 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  .listingImage img {
+    transition: none;
+  }
   .cardImage img {
     transition: none;
   }

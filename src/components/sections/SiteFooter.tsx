@@ -2,6 +2,7 @@ import { ActionLink } from "@/components/ui/action";
 import Link from "next/link";
 import { BrandLogo } from "@/components/ui/brand-logo";
 import { brand } from "@/lib/brand";
+import { SocialLinks } from "@/components/ui/social-links";
 const links = [
   ["Home", "/"],
   ["About", "/about"],
@@ -24,6 +25,9 @@ export function SiteFooter() {
               <br />
               Backed by experience.
             </p>
+            <div className="xag-footer-socials">
+              <SocialLinks iconsOnly />
+            </div>
           </div>
           <div>
             <span className="xag-eyebrow">Explore</span>
@@ -40,7 +44,19 @@ export function SiteFooter() {
             <ActionLink href="/contact" onDark>
               Get in touch
             </ActionLink>
-            <p>{brand.region}</p>
+            <address className="xag-footer-address">
+              <a
+                href={brand.address.mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {brand.address.street}
+                <br />
+                {brand.address.locality}
+              </a>
+              <a href={`mailto:${brand.email}`}>{brand.email}</a>
+              <a href={brand.phoneHref}>{brand.phone}</a>
+            </address>
           </div>
         </div>
         <div className="xag-footer-bottom">

@@ -1,3 +1,4 @@
+import { ContactInfo } from "./contact-info";
 import { ActionButton } from "@/components/ui/action";
 import { templateStyle as s } from "@/lib/template-style";
 
@@ -363,85 +364,7 @@ export function Content() {
               </div>
             </ContactForm>
           </div>
-          <div className={"framer-91puyp"}>
-            <div className={"framer-11czk9u"}>
-              <div className={"framer-114agmn"} data-border={"true"}>
-                <div
-                  className={"framer-540gl0"}
-                  style={s({ transform: "none" })}
-                >
-                  <div
-                    className={"framer-text framer-styles-preset-r38csd"}
-                    data-styles-preset={"FvnBxoXTt"}
-                    dir={"auto"}
-                    style={s({
-                      "--framer-text-color":
-                        "var(--token-f5126683-234f-4ba6-82e7-c38e109c9777, rgb(100, 100, 100))",
-                    })}
-                  >
-                    {"Our team:"}
-                  </div>
-                </div>
-                <div
-                  className={"framer-17pn79j"}
-                  style={s({ transform: "none" })}
-                >
-                  <div
-                    className={"framer-text framer-styles-preset-1j93u46"}
-                    data-styles-preset={"BIWXdQaZF"}
-                    dir={"auto"}
-                  >
-                    {"Contact our team"}
-                  </div>
-                </div>
-              </div>
-              <div className={"framer-1ifkduj"} data-border={"true"}>
-                <div
-                  className={"framer-12vi47c"}
-                  style={s({ transform: "none" })}
-                >
-                  <div
-                    className={"framer-text framer-styles-preset-r38csd"}
-                    data-styles-preset={"FvnBxoXTt"}
-                    dir={"auto"}
-                    style={s({
-                      "--framer-text-color":
-                        "var(--token-f5126683-234f-4ba6-82e7-c38e109c9777, rgb(100, 100, 100))",
-                    })}
-                  >
-                    {"Enquiries:"}
-                  </div>
-                </div>
-                <div
-                  className={"framer-1ufssd3"}
-                  style={s({ transform: "none" })}
-                >
-                  <div
-                    className={"framer-text framer-styles-preset-1j93u46"}
-                    data-styles-preset={"BIWXdQaZF"}
-                    dir={"auto"}
-                  >
-                    {"Let’s connect"}
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div
-              className={"framer-kucxl3"}
-              data-framer-name={"Houston & Southeast Texas XAG Properties"}
-              style={s({ transform: "none" })}
-            >
-              <p
-                className={"framer-text framer-styles-preset-1x7suml"}
-                data-styles-preset={"e0gGkRtwL"}
-                dir={"auto"}
-              >
-                {"Houston & Southeast Texas"}
-                <br className={"framer-text"} />
-                {"XAG Properties"}
-              </p>
-            </div>
-          </div>
+          <ContactInfo />
         </div>
       </div>
     </section>

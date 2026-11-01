@@ -3,9 +3,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { teamProfiles } from "@/data/team-profiles";
-import { TeamCard } from "@/components/ui/team-card";
+import { getBrokerListings } from "@/data/broker-listings";
+import { BrokerPropertyCard } from "@/components/details/broker-property-card";
 import { DetailShell } from "@/components/details/detail-shell";
 import { ActionLink } from "@/components/ui/action";
+import { SocialLinks } from "@/components/ui/social-links";
 import styles from "@/components/details/details.module.css";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -26,11 +28,7 @@ export default async function TeamProfilePage({ params }: Props) {
   const { slug } = await params;
   const person = teamProfiles.find((person) => person.slug === slug);
   if (!person) notFound();
-  const current = teamProfiles.indexOf(person);
-  const related = [
-    teamProfiles[(current + 1) % teamProfiles.length],
-    teamProfiles[(current + 2) % teamProfiles.length],
-  ];
+  const listings = getBrokerListings(person.slug);
   return (
     <DetailShell template="team">
       <section className={styles.profile} aria-labelledby="profile-name">
@@ -56,8 +54,29 @@ export default async function TeamProfilePage({ params }: Props) {
                 <h1 id="profile-name">{person.name}</h1>
                 <p className={styles.role}>{person.role}</p>
                 <p className={styles.region}>Houston &amp; Southeast Texas</p>
-                <ActionLink href="/contact">Get in touch</ActionLink>
+                <div className={styles.profileContact}>
+                  <a href={`mailto:${person.email}`}>{person.email}</a>
+                  <a href={`tel:+1${person.phone.replace(/\D/g, "")}`}>
+                    {person.phone}
+                  </a>
+                </div>
+                {person.socials.length > 0 && (
+                  <SocialLinks
+                    links={person.socials}
+                    label={`Follow ${person.name}`}
+                  />
+                )}
               </header>
+              {person.memberships.length > 0 && (
+                <ul
+                  className={styles.memberships}
+                  aria-label="Professional memberships"
+                >
+                  {person.memberships.map((membership) => (
+                    <li key={membership}>Member – {membership}</li>
+                  ))}
+                </ul>
+              )}
               <div className={styles.bio}>
                 <p className={styles.introduction}>{person.introduction}</p>
                 {person.biography.map((paragraph) => (
@@ -76,22 +95,25 @@ export default async function TeamProfilePage({ params }: Props) {
           </div>
         </div>
       </section>
-      <section className={styles.related} aria-labelledby="more-team-heading">
+      <section
+        className={styles.related}
+        aria-labelledby="broker-listings-heading"
+      >
         <div className="xag-section-inner">
           <div className={styles.relatedHeader}>
             <div>
-              <span className={styles.eyebrow}>Our team</span>
-              <h2 id="more-team-heading">More team members</h2>
+              <span className={styles.eyebrow}>Property listings</span>
+              <h2 id="broker-listings-heading">Listed by {person.name}</h2>
               <p>
-                Meet the people who bring local knowledge and a personal
-                approach to every engagement.
+                Explore available properties and get in touch to discuss your
+                next move.
               </p>
             </div>
-            <ActionLink href="/team">Meet all team</ActionLink>
+            <ActionLink href="/properties">View all listings</ActionLink>
           </div>
-          <div className={`${styles.relatedGrid} ${styles.relatedTeam}`}>
-            {related.map((member) => (
-              <TeamCard key={member.slug} person={member} />
+          <div className={styles.brokerListings}>
+            {listings.map((property) => (
+              <BrokerPropertyCard key={property.slug} property={property} />
             ))}
           </div>
         </div>

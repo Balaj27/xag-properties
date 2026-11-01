@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent, type ReactNode } from "react";
+import { brand } from "@/lib/brand";
 
 export function ContactForm({
   children,
@@ -13,14 +14,16 @@ export function ContactForm({
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setMessage(
-      "This template form is ready for integration. Messages are not sent yet; contact details will be added with the final website copy.",
+      "Your message has not been sent. Please use the email or phone links below to reach our team.",
     );
   }
   return (
     <form className={className} onSubmit={submit}>
       {children}
       <p className="form-notice">
-        Demo form — online enquiries are not connected yet.
+        Online enquiries are not connected yet. Please email{" "}
+        <a href={`mailto:${brand.email}`}>{brand.email}</a> or call{" "}
+        <a href={brand.phoneHref}>{brand.phone}</a>.
       </p>
       {message && (
         <p role="status" className="form-notice">
