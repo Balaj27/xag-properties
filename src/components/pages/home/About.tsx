@@ -25,25 +25,27 @@ export function About() {
         <div className="xag-home-about-content">
           <span className="xag-eyebrow">About</span>
           <h2 id="home-about-heading">
-            Delivering excellence
+            Your CRE
             <br />
-            in real estate
+            Advisors
           </h2>
           <div className="xag-home-about-copy">
             <p>
-              Real estate is more than property. It is about understanding the
-              market, seeing opportunities clearly, and knowing when the right
-              decision requires patience, precision, or a different perspective.
-              We work closely with our clients to understand what matters to
-              them, combining local market knowledge with thoughtful strategy
-              and honest advice. From the first conversation to the final
-              closing, every detail is handled with care, clear communication,
-              and a focus on achieving the best possible outcome.
+              XAG advisors track submarket rents, traffic counts, and tenant
+              demand across Texas’ emerging corridors, with a special focus on
+              the Houston MSA. Our relationship-driven execution draws on a
+              combined 100+ years in the Houston market, with relationships with
+              landlords, tenants, and capital sources built deal by deal over
+              the years.
             </p>
             <p>
-              We believe the best results come from strong relationships and a
-              clear, considered approach. No unnecessary pressure, no shortcuts,
-              just experienced guidance focused on what matters most to you.
+              Houston roots. Local insight. XAG advisors called Houston home
+              before it became the growth story. They’ve not only lived this
+              growth but participated in it through their own projects. That
+              development-side experience runs deep: most XAG advisors have
+              personally developed commercial real estate in Houston or invested
+              their own funds in CRE projects across the city with various
+              developers.
             </p>
           </div>
           <ActionLink href="/about" onDark>
