@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { PageView } from "@/components/pages/about/page-view";
 
-export const metadata: Metadata = {
-  title: "About",
+export const metadata = pageMetadata({
+  title: "About Our Commercial Real Estate Firm",
   description:
-    "Meet XAG Properties and the people behind our real estate team.",
-};
+    "Get to know XAG Properties, a Houston commercial real estate team focused on land, leasing, tenant advisory, and investment sales across Southeast Texas.",
+  path: "/about",
+});
 
 export default function Page() {
   return <PageView />;

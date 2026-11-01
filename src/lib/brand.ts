@@ -29,7 +29,7 @@ export const brand = {
   ],
   logo: "/assets/brand/xag logo horizontal.png",
   icon: "/assets/brand/icon.png",
-  socialImage: "/assets/brand/xag-properties-social-preview-v2.jpg",
+  socialImage: "/assets/brand/xag-properties-social-share.jpg",
   colors: {
     navy: "#1B1F4B",
     blue: "#405CC6",

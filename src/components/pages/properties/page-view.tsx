@@ -30,7 +30,7 @@ export function PageView() {
               className={
                 "framer-Y3iN2 framer-xMtLz framer-3YA7M framer-V5Wmi framer-kzphie"
               }
-              style={{ width: "100%" }}
+              style={{ width: "100%", padding: "80px 0 0" }}
             >
               <main id="main-content" className={"framer-me45ua"}>
                 <Hero />

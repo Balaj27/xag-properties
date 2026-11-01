@@ -8,7 +8,7 @@ export function DetailShell({
   template,
 }: {
   children: ReactNode;
-  template: "team" | "blog";
+  template: "team" | "blog" | "properties";
 }) {
   return (
     <div data-template-page={template}>

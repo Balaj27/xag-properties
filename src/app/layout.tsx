@@ -4,41 +4,80 @@ import "./globals.css";
 import "./brand.css";
 import "./actions.css";
 import { brand } from "@/lib/brand";
+import { siteUrl, defaultDescription, socialImage } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
-  ),
+  metadataBase: siteUrl,
   title: {
-    default: "XAG Properties — Real Estate",
+    default: "XAG Properties | Houston Commercial Real Estate",
     template: "%s | XAG Properties",
   },
-  description:
-    "Local expertise. Global connections. Exceptional properties and experienced real estate advisors.",
+  description: defaultDescription,
+  applicationName: brand.name,
+  publisher: brand.name,
+  category: "Commercial Real Estate",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   icons: { icon: brand.icon, apple: "/assets/brand/xag logo square.png" },
   openGraph: {
-    title: brand.name,
+    title: "XAG Properties | Houston Commercial Real Estate",
+    description: defaultDescription,
+    type: "website",
+    locale: "en_US",
     siteName: brand.name,
-    images: [
-      {
-        url: brand.socialImage,
-        width: 1200,
-        height: 630,
-        alt: "XAG Properties — Houston & Southeast Texas",
-      },
-    ],
+    images: [socialImage],
   },
   twitter: {
     card: "summary_large_image",
-    title: brand.name,
+    title: "XAG Properties | Houston Commercial Real Estate",
+    description: defaultDescription,
     images: [brand.socialImage],
   },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
+  const business = {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "@id": new URL("/#business", siteUrl).href,
+    name: brand.name,
+    url: siteUrl.href,
+    logo: new URL(brand.logo, siteUrl).href,
+    image: new URL(brand.socialImage, siteUrl).href,
+    description: defaultDescription,
+    telephone: brand.phone,
+    email: brand.email,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: brand.address.street,
+      addressLocality: "Richmond",
+      addressRegion: "TX",
+      postalCode: "77406",
+      addressCountry: "US",
+    },
+    areaServed: ["Houston", "Southeast Texas"],
+    sameAs: brand.socials.map((social) => social.url),
+  };
   return (
     <html lang="en" data-scroll-behavior="smooth">
-      <body>{children}</body>
+      <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(business).replace(/</g, "\\u003c"),
+          }}
+        />
+        {children}
+      </body>
     </html>
   );
 }

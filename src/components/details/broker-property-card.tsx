@@ -8,8 +8,8 @@ export function BrokerPropertyCard({ property }: { property: Property }) {
   return (
     <Link
       className={styles.listingCard}
-      href={`/contact?property=${encodeURIComponent(property.slug)}`}
-      aria-label={`Enquire about ${property.title}`}
+      href={`/properties/${property.slug}`}
+      aria-label={`View ${property.title}`}
     >
       <div className={styles.listingImage}>
         <Image
@@ -27,7 +27,7 @@ export function BrokerPropertyCard({ property }: { property: Property }) {
       </div>
       <h3>{property.title}</h3>
       <p>{property.location}</p>
-      <ActionVisual>Enquire about property</ActionVisual>
+      <ActionVisual>View property</ActionVisual>
     </Link>
   );
 }

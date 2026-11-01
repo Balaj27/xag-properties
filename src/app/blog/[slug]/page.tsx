@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -18,17 +19,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const article = articles.find((item) => item.slug === slug);
   if (!article) return { title: "Article not found" };
-  return {
+  return pageMetadata({
     title: article.title,
     description: article.excerpt,
-    alternates: { canonical: `/blog/${article.slug}` },
-    openGraph: {
-      type: "article",
-      title: article.title,
-      description: article.excerpt,
-      images: [{ url: article.image, alt: article.imageAlt }],
-    },
-  };
+    path: `/blog/${article.slug}`,
+    type: "article",
+  });
 }
 export default async function ArticlePage({ params }: Props) {
   const { slug } = await params;

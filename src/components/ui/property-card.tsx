@@ -13,7 +13,7 @@ export function PropertyCard({
     <a
       className={`framer-S8etY framer-SastG framer-Xa0yN framer-TaQF5 framer-J28WP framer-EczYv framer-g53twu ${variant === "grid" ? "framer-v-1uuyp5a framer-v-17m3ms2" : "framer-v-g53twu"} framer-17jzurj`}
       data-framer-name={"Compact"}
-      href={`/contact?property=${encodeURIComponent(property.slug)}`}
+      href={`/properties/${property.slug}`}
       style={s({ width: "100%", opacity: "1" })}
     >
       <div

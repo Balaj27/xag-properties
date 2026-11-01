@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -18,11 +19,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const person = teamProfiles.find((person) => person.slug === slug);
   if (!person) return { title: "Team member not found" };
-  return {
+  return pageMetadata({
     title: person.name,
-    description: person.introduction,
-    alternates: { canonical: `/team/${person.slug}` },
-  };
+    description: `${person.name}, ${person.role}. Meet your XAG Properties advisor for commercial real estate in Houston and Southeast Texas.`,
+    path: `/team/${person.slug}`,
+  });
 }
 export default async function TeamProfilePage({ params }: Props) {
   const { slug } = await params;
