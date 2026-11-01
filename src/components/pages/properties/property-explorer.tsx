@@ -152,7 +152,7 @@ export function PropertyExplorer({
                         alt={listing.title}
                         width={480}
                         height={480}
-                        sizes="(max-width: 767px) 40vw, 180px"
+                        sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 240px"
                       />
                       <span>{listing.availability}</span>
                     </div>
