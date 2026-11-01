@@ -11,8 +11,7 @@ const links = [
   ["About", "/about"],
   ["Properties", "/properties"],
   ["Team", "/team"],
-  ["Blog", "/blog"],
-  ["Contact", "/contact"],
+  ["News Room", "/blog"],
 ] as const;
 
 export function SiteHeader({ light = false }: { light?: boolean }) {

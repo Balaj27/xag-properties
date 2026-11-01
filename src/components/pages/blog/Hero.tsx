@@ -25,7 +25,7 @@ export function Hero() {
                       "var(--token-8fec4aa0-6a8a-4100-b73b-52a2ff40f1ed, rgb(255, 255, 255))",
                   })}
                 >
-                  {"INSIGHTS &"}
+                  {"NEWS"}
                 </div>
               </div>
               <div className={"framer-1e4dbnl"}>
@@ -34,6 +34,7 @@ export function Hero() {
                   style={s({ opacity: "1", transform: "none" })}
                 >
                   <h1
+                    aria-label="News Room"
                     className={"framer-text framer-styles-preset-o52xzk"}
                     data-styles-preset={"ihc1tIbwS"}
                     dir={"auto"}
@@ -42,7 +43,7 @@ export function Hero() {
                         "var(--token-8fec4aa0-6a8a-4100-b73b-52a2ff40f1ed, rgb(255, 255, 255))",
                     })}
                   >
-                    {"RESOURCES"}
+                    {"ROOM"}
                   </h1>
                 </div>
               </div>

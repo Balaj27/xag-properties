@@ -30,7 +30,7 @@ export function Content() {
               data-styles-preset={"dBFbY2GWh"}
               dir={"auto"}
             >
-              {"Explore blog"}
+              {"Explore the news room"}
             </h2>
           </div>
           <BlogFilters className={"framer-1gzfmh2"} />

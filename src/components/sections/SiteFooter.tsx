@@ -8,7 +8,7 @@ const links = [
   ["About", "/about"],
   ["Properties", "/properties"],
   ["Team", "/team"],
-  ["Blog", "/blog"],
+  ["News Room", "/blog"],
   ["Contact", "/contact"],
 ] as const;
 export function SiteFooter() {

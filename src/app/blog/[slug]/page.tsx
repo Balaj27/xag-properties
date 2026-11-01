@@ -39,7 +39,7 @@ export default async function ArticlePage({ params }: Props) {
         <header className={styles.articleHeader}>
           <div className={styles.articleIntro}>
             <nav className={styles.breadcrumbs} aria-label="Breadcrumb">
-              <Link href="/blog">Insights &amp; resources</Link>
+              <Link href="/blog">News Room</Link>
               <span aria-hidden="true">/</span>
               <span>Article</span>
             </nav>

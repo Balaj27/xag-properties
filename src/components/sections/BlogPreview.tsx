@@ -78,7 +78,7 @@ export function BlogPreview() {
                           "var(--extracted-tcooor, var(--token-f5126683-234f-4ba6-82e7-c38e109c9777, rgb(100, 100, 100)))",
                       })}
                     >
-                      {"Blog"}
+                      {"News Room"}
                     </div>
                   </div>
                 </div>
