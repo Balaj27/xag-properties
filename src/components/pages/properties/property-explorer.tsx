@@ -22,7 +22,6 @@ export function PropertyExplorer() {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [hoveredId, setHoveredId] = useState<string | null>(null);
   const listRef = useRef<HTMLDivElement>(null);
-  const mapPanelRef = useRef<HTMLDivElement>(null);
   const listings = useMemo(() => {
     const search = query.trim().toLowerCase();
     return mapListings.filter(
@@ -54,17 +53,6 @@ export function PropertyExplorer() {
     setQuery("");
     setType("All");
     setSelectedId(null);
-  }
-  function selectFromCard(id: string) {
-    setSelectedId(id);
-    if (window.matchMedia("(max-width: 1023px)").matches) {
-      mapPanelRef.current?.scrollIntoView({
-        block: "start",
-        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
-          ? "instant"
-          : "smooth",
-      });
-    }
   }
 
   return (
@@ -104,7 +92,7 @@ export function PropertyExplorer() {
           </div>
         </div>
         <div className={styles.workspace}>
-          <div ref={mapPanelRef} className={styles.mapPanel}>
+          <div className={styles.mapPanel}>
             <PropertyMap
               listings={listings}
               selectedId={activeId}
@@ -135,21 +123,18 @@ export function PropertyExplorer() {
             </div>
             <div ref={listRef} className={styles.list}>
               {listings.map((listing) => (
-                <article
+                <Link
                   className={`${styles.card} ${activeId === listing.id ? styles.selected : ""}`}
                   key={listing.id}
+                  href={`/properties/${listing.id}`}
+                  aria-label={`View ${listing.title}`}
                   data-listing-id={listing.id}
                   onMouseEnter={() => setHoveredId(listing.id)}
                   onMouseLeave={() => setHoveredId(null)}
+                  onFocus={() => setHoveredId(listing.id)}
+                  onBlur={() => setHoveredId(null)}
                 >
                   <div className={styles.cardSelect}>
-                    <button
-                      type="button"
-                      className={styles.cardMapTrigger}
-                      aria-label={`Show ${listing.title} on map`}
-                      aria-pressed={activeId === listing.id}
-                      onClick={() => selectFromCard(listing.id)}
-                    />
                     <div className={styles.cardImage}>
                       <Image
                         src={listing.image}
@@ -180,13 +165,10 @@ export function PropertyExplorer() {
                       </dl>
                     </div>
                   </div>
-                  <Link
-                    className={styles.enquire}
-                    href={`/properties/${listing.id}`}
-                  >
+                  <span className={styles.enquire} aria-hidden="true">
                     View property <span aria-hidden="true">↗</span>
-                  </Link>
-                </article>
+                  </span>
+                </Link>
               ))}
               {listings.length === 0 && (
                 <div className={styles.empty}>

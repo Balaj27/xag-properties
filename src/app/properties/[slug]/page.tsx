@@ -147,6 +147,19 @@ export default async function PropertyPage({ params }: Props) {
                 </div>
               ))}
             </dl>
+            <div className={styles.brochure}>
+              <div>
+                <h3>Property brochure</h3>
+                <p>Download the property information as a PDF.</p>
+              </div>
+              <a
+                className="xag-action"
+                href={property.brochureUrl}
+                download={`${property.slug}-brochure.pdf`}
+              >
+                <span className="xag-action-label">Download brochure</span>
+              </a>
+            </div>
           </div>
           <aside
             className={styles.enquiry}

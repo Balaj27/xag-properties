@@ -384,6 +384,9 @@
   overscroll-behavior: contain;
 }
 .card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
   background: white;
   border: 1px solid #1b1f4b15;
   margin-bottom: 14px;
@@ -414,17 +417,7 @@
   font: inherit;
   color: inherit;
 }
-.cardMapTrigger {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 1;
-  background: transparent;
-  border: 0;
-  cursor: pointer;
-}
-.cardMapTrigger:focus-visible {
+.card:focus-visible {
   outline: 2px solid var(--xag-blue);
   outline-offset: -2px;
 }
@@ -441,7 +434,7 @@
   inset: 0;
   transition: transform 0.45s;
 }
-.cardSelect:hover img {
+.card:is(:hover, :focus-visible) .cardImage img {
   transform: scale(1.035);
 }
 .cardImage > span {
@@ -511,7 +504,7 @@
     background 0.2s,
     color 0.2s;
 }
-.enquire:hover {
+.card:is(:hover, :focus-visible) .enquire {
   background: var(--xag-navy);
   color: white;
 }

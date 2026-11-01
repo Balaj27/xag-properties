@@ -14,6 +14,7 @@ export type PropertyDetail = {
   price: string;
   image: string;
   gallery: string[];
+  brochureUrl: string;
   brokerSlug: string;
   introduction: string;
   description: string[];
@@ -64,6 +65,7 @@ const typeHighlights: Record<string, string[]> = {
 const commercialDetails: PropertyDetail[] = mapListings.map(
   (listing, index) => ({
     slug: listing.id,
+    brochureUrl: "/brochures/property-brochure-placeholder.pdf",
     title: listing.title,
     address: `${listing.address}, ${listing.city}`,
     market: listing.city,
@@ -98,6 +100,7 @@ const commercialDetails: PropertyDetail[] = mapListings.map(
 const existingDetails: PropertyDetail[] = Object.values(properties).map(
   (property) => ({
     slug: property.slug,
+    brochureUrl: "/brochures/property-brochure-placeholder.pdf",
     title: property.title,
     address: `${property.title}, ${property.location}`,
     market: property.location,
