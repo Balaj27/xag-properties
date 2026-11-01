@@ -20,8 +20,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const article = articles.find((item) => item.slug === slug);
   if (!article) return { title: "Article not found" };
   return pageMetadata({
-    title: article.title,
-    description: article.excerpt,
+    title: article.seoTitle || article.title,
+    description: article.seoDescription || article.excerpt,
     path: `/blog/${article.slug}`,
     type: "article",
   });

@@ -1,0 +1,42 @@
+{
+  "slug": "sugar-land-offices",
+  "brochureUrl": "/brochures/property-brochure-placeholder.pdf",
+  "title": "Sugar Land Offices",
+  "address": "1600 Highway 6",
+  "area": "5,600 SF",
+  "type": "Office",
+  "availability": "For Sale",
+  "price": "Upon request",
+  "image": "/assets/223bd09b2609b505.webp",
+  "gallery": [
+    "/assets/223bd09b2609b505.webp",
+    "/assets/a5a4456c22d8899d.webp",
+    "/assets/0e779c26d920adf5.webp"
+  ],
+  "introduction": "Your next opportunity starts with the right location. Explore Sugar Land Offices, a office property in Sugar Land, TX, with 5,600 SF available for sale.",
+  "description": [
+    "Whether you are planning your next business location or evaluating a long-term investment, Sugar Land Offices offers an opportunity to explore what comes next. Our team can help you consider how the property's location, scale, and intended use align with your plans.",
+    "Connect with the listing broker for current availability, pricing, property information, and viewing arrangements. From the first conversation through the details of a transaction, XAG Properties brings local insight and a thoughtful approach to your next move."
+  ],
+  "highlights": [
+    "Room for a growing team",
+    "Flexible business possibilities",
+    "Guided leasing and acquisition"
+  ],
+  "facts": [],
+  "city": "Sugar Land, TX",
+  "brokerSlugs": [
+    "anisa-shariff"
+  ],
+  "latitude": 29.607,
+  "longitude": -95.631,
+  "showOnMap": true,
+  "featured": false,
+  "spotlight": false,
+  "published": true,
+  "order": 4,
+  "bedrooms": "",
+  "bathrooms": "",
+  "seoTitle": "",
+  "seoDescription": ""
+}

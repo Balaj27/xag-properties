@@ -3,7 +3,7 @@ import { brand } from "./brand";
 
 // Override for the final deployment origin, including a www subdomain if needed.
 export const siteUrl = new URL(
-  process.env.NEXT_PUBLIC_SITE_URL || "https://xagproperties.com",
+  process.env.NEXT_PUBLIC_SITE_URL || "https://xag-properties.vercel.app",
 );
 export const defaultDescription =
   "Commercial real estate in Houston and Southeast Texas. XAG Properties specializes in land, commercial leasing, tenant advisory, and investment sales.";

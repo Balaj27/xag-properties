@@ -7,7 +7,13 @@
     "build": "next build",
     "start": "next start --hostname 0.0.0.0",
     "typecheck": "tsc --noEmit",
-    "convert:templates": "node scripts/convert-templates.mjs"
+    "convert:templates": "node scripts/convert-templates.mjs",
+    "predev": "node scripts/generate-content.mjs",
+    "prebuild": "node scripts/generate-content.mjs",
+    "pretypecheck": "node scripts/generate-content.mjs",
+    "content:check": "node scripts/generate-content.mjs",
+    "cms:local": "node scripts/cms-local.mjs",
+    "test:cms": "node --test tests/cms.test.cjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
@@ -21,8 +27,14 @@
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "cheerio": "^1.1.2",
+    "decap-server": "3.11.3",
     "postcss": "^8.5.32",
     "prettier": "^3.9.10",
     "typescript": "^5.9.0"
+  },
+  "overrides": {
+    "@hapi/joi": "npm:joi@18.3.1",
+    "@simple-git/argv-parser": "2.0.1",
+    "simple-git": "4.0.2"
   }
 }

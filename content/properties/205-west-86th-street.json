@@ -1,0 +1,44 @@
+{
+  "slug": "205-west-86th-street",
+  "brochureUrl": "/brochures/property-brochure-placeholder.pdf",
+  "title": "205 West 86th Street",
+  "address": "205 West 86th Street",
+  "area": "2,540 Sqft",
+  "type": "Residential",
+  "availability": "For Sale",
+  "price": "$1,095,000",
+  "image": "/assets/173bee2b0a1614bb.webp",
+  "gallery": [
+    "/assets/173bee2b0a1614bb.webp",
+    "/assets/34a8296b38457bf3.webp",
+    "/assets/376725f6f467a26c.webp",
+    "/assets/88de01a7fbfac8b7.webp"
+  ],
+  "introduction": "A place to imagine your next chapter. Discover 205 West 86th Street, a 4-bedroom property in Upper North Side, NY 10028, offering 2,540 Sqft of space.",
+  "description": [
+    "Finding the right property starts with understanding how you want to live. Consider the setting, the space, and the possibilities, then explore the details with a team that takes the time to understand what matters to you.",
+    "Our team is here to help you compare your options, arrange a viewing, and discuss the next steps. Get in touch for current property information and a closer look at this opportunity."
+  ],
+  "highlights": [
+    "Space for your next chapter",
+    "Personal guidance from your broker",
+    "Viewings by appointment"
+  ],
+  "facts": [],
+  "city": "Upper North Side, NY 10028",
+  "brokerSlugs": [
+    "nathaliah-naipaul",
+    "reena-punjabi"
+  ],
+  "latitude": null,
+  "longitude": null,
+  "showOnMap": false,
+  "featured": true,
+  "spotlight": true,
+  "published": true,
+  "order": 9,
+  "bedrooms": "4",
+  "bathrooms": "2.5",
+  "seoTitle": "",
+  "seoDescription": ""
+}

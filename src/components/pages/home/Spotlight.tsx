@@ -1,7 +1,10 @@
+import { cmsProperties } from "@/data/content";
 import { ActionLink } from "@/components/ui/action";
 import { templateStyle as s } from "@/lib/template-style";
 
 export function Spotlight() {
+  const property = cmsProperties.find((item) => item.spotlight);
+  if (!property) return null;
   return (
     <section className={"framer-iqq6n6"} data-framer-name={"Spotlight"}>
       <div className={"framer-g0a3vj"} data-framer-name={"Container"}>
@@ -56,13 +59,11 @@ export function Spotlight() {
                         })}
                       >
                         <img
-                          alt={"205 West 86th Street"}
+                          alt={property.title}
                           loading={"lazy"}
                           decoding={"async"}
-                          src={"/assets/173bee2b0a1614bb.webp"}
-                          srcSet={
-                            "/assets/bebedfec9cd2aab9.webp 512w,/assets/47527cdc9f3d72bb.webp 1024w,/assets/718909fa1a9e87ce.webp 2048w,/assets/173bee2b0a1614bb.webp 2560w"
-                          }
+                          src={property.image}
+
                           style={s({
                             position: "absolute",
                             width: "100%",
@@ -154,7 +155,7 @@ export function Spotlight() {
                           "var(--extracted-tcooor, var(--token-8fec4aa0-6a8a-4100-b73b-52a2ff40f1ed, rgb(243, 243, 243)))",
                       })}
                     >
-                      {"205 West 86th Street"}
+                      {property.title}
                     </div>
                   </div>
                   <div
@@ -177,7 +178,7 @@ export function Spotlight() {
                           "var(--extracted-tcooor, var(--token-8fec4aa0-6a8a-4100-b73b-52a2ff40f1ed, rgb(255, 255, 255)))",
                       })}
                     >
-                      {"Upper North Side, NY 10028"}
+                      {`${property.address}, ${property.city}`}
                     </div>
                   </div>
                   <div
@@ -209,7 +210,7 @@ export function Spotlight() {
                               "var(--extracted-tcooor, var(--token-4a98acc4-5aa0-420d-8ec5-a08bb9dc3b92, rgb(142, 142, 142)))",
                           })}
                         >
-                          {"4"}
+                          {property.bedrooms || property.type}
                         </div>
                       </div>
                       <div
@@ -231,7 +232,7 @@ export function Spotlight() {
                               "var(--extracted-tcooor, var(--token-4a98acc4-5aa0-420d-8ec5-a08bb9dc3b92, rgb(142, 142, 142)))",
                           })}
                         >
-                          {" BD"}
+                          {property.bedrooms ? " BD" : ""}
                         </div>
                       </div>
                     </div>
@@ -290,7 +291,7 @@ export function Spotlight() {
                               "var(--extracted-tcooor, var(--token-4a98acc4-5aa0-420d-8ec5-a08bb9dc3b92, rgb(142, 142, 142)))",
                           })}
                         >
-                          {"2.5"}
+                          {property.bathrooms || property.availability}
                         </div>
                       </div>
                       <div
@@ -312,7 +313,7 @@ export function Spotlight() {
                               "var(--extracted-tcooor, var(--token-4a98acc4-5aa0-420d-8ec5-a08bb9dc3b92, rgb(142, 142, 142)))",
                           })}
                         >
-                          {" BA"}
+                          {property.bathrooms ? " BA" : ""}
                         </div>
                       </div>
                     </div>
@@ -371,7 +372,7 @@ export function Spotlight() {
                               "var(--extracted-tcooor, var(--token-4a98acc4-5aa0-420d-8ec5-a08bb9dc3b92, rgb(142, 142, 142)))",
                           })}
                         >
-                          {"2,540"}
+                          {property.area}
                         </div>
                       </div>
                       <div
@@ -392,9 +393,7 @@ export function Spotlight() {
                             "--framer-text-color":
                               "var(--extracted-tcooor, var(--token-4a98acc4-5aa0-420d-8ec5-a08bb9dc3b92, rgb(142, 142, 142)))",
                           })}
-                        >
-                          {" Sqft"}
-                        </div>
+                        ></div>
                       </div>
                     </div>
                   </div>
@@ -419,9 +418,7 @@ export function Spotlight() {
                         "var(--extracted-r6o4lv, var(--token-0728f80b-77bc-499d-b76d-c9751b84b3ec, rgb(194, 194, 194)))",
                     })}
                   >
-                    {
-                      "Full-service living with Hudson River views. This south-facing three-bedroom offers an open kitchen, white oak floors, and access to one of Manhattan's most complete amenity buildings — including a 50-foot pool and half-court basketball."
-                    }
+                    {property.introduction}
                   </p>
                 </div>
                 <div className={"framer-1w0xn52"} style={s({ opacity: "1" })}>
@@ -429,7 +426,7 @@ export function Spotlight() {
                     className={"framer-af8w7d-container"}
                     style={s({ opacity: "1" })}
                   >
-                    <ActionLink href={"/contact"} onDark>
+                    <ActionLink href={`/properties/${property.slug}`} onDark>
                       See Property
                     </ActionLink>
                   </div>

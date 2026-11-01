@@ -1,0 +1,56 @@
+.section {
+  width: 100%;
+  padding: 112px 24px;
+  background: white;
+  color: var(--xag-navy);
+}
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 56px;
+}
+.eyebrow {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--xag-muted);
+  margin-bottom: 20px;
+}
+.header h2 {
+  font:
+    400 clamp(36px, 4vw, 64px)/1.1 "Sentient",
+    Georgia,
+    serif;
+  letter-spacing: -0.035em;
+  margin: 0 0 24px;
+  max-width: 18ch;
+}
+.header p {
+  margin: 0;
+  color: var(--xag-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+@media (max-width: 767px) {
+  .section {
+    padding: 64px 20px;
+  }
+  .header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}

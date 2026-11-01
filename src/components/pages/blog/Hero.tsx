@@ -1,7 +1,21 @@
+import { articles } from "@/data/articles";
 import { ActionLink } from "@/components/ui/action";
 import { templateStyle as s } from "@/lib/template-style";
 
 export function Hero() {
+  const featured = articles.find((article) => article.featured) ?? articles[0];
+  if (!featured)
+    return (
+      <section
+        style={{
+          background: "var(--xag-navy)",
+          color: "white",
+          padding: "96px 24px",
+        }}
+      >
+        <h1>News Room</h1>
+      </section>
+    );
   return (
     <section className={"framer-58146"} data-framer-name={"Hero"}>
       <div className={"framer-2bsi92"} data-framer-name={"Inner"}>
@@ -82,11 +96,9 @@ export function Hero() {
                           })}
                         >
                           <img
-                            src={"/assets/85aba6a2e7a20a32.webp"}
-                            srcSet={
-                              "/assets/0f315568d36440b4.webp 512w,/assets/35e4e6c3b32aec7a.webp 1024w,/assets/85aba6a2e7a20a32.webp 1600w"
-                            }
-                            alt={"XAG Properties real estate"}
+                            src={featured.image}
+
+                            alt={featured.imageAlt}
                             fetchPriority={"high"}
                             decoding={"async"}
                             style={s({
@@ -152,7 +164,7 @@ export function Hero() {
                               "var(--extracted-tcooor, var(--token-3d91031b-9bd2-4e6e-a681-e272a3dcb825, rgb(255, 255, 255)))",
                           })}
                         >
-                          {"Buying Guide"}
+                          {featured.category}
                         </div>
                       </div>
                     </div>
@@ -170,17 +182,12 @@ export function Hero() {
                           "var(--token-3d91031b-9bd2-4e6e-a681-e272a3dcb825, rgb(255, 255, 255))",
                       })}
                     >
-                      {"Mortgage Pre-Approval: Why It Matters More Than Ever"}
+                      {featured.title}
                     </h2>
                   </div>
                   <div className={"framer-yopmat"}>
                     <div className={"framer-169xpo6-container"}>
-                      <ActionLink
-                        href={
-                          "/blog/preparing-financing-before-your-property-search"
-                        }
-                        onDark
-                      >
+                      <ActionLink href={`/blog/${featured.slug}`} onDark>
                         Read more
                       </ActionLink>
                     </div>

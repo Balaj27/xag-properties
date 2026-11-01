@@ -1,0 +1,42 @@
+{
+  "slug": "cypress-crossing",
+  "brochureUrl": "/brochures/property-brochure-placeholder.pdf",
+  "title": "Cypress Crossing",
+  "address": "12500 Barker Cypress Road",
+  "area": "18,200 SF",
+  "type": "Mixed Use",
+  "availability": "For Sale",
+  "price": "Upon request",
+  "image": "/assets/0e779c26d920adf5.webp",
+  "gallery": [
+    "/assets/0e779c26d920adf5.webp",
+    "/assets/223bd09b2609b505.webp",
+    "/assets/a5a4456c22d8899d.webp"
+  ],
+  "introduction": "Your next opportunity starts with the right location. Explore Cypress Crossing, a mixed use property in Cypress, TX, with 18,200 SF available for sale.",
+  "description": [
+    "Whether you are planning your next business location or evaluating a long-term investment, Cypress Crossing offers an opportunity to explore what comes next. Our team can help you consider how the property's location, scale, and intended use align with your plans.",
+    "Connect with the listing broker for current availability, pricing, property information, and viewing arrangements. From the first conversation through the details of a transaction, XAG Properties brings local insight and a thoughtful approach to your next move."
+  ],
+  "highlights": [
+    "Multiple possibilities in one place",
+    "Investment and leasing guidance",
+    "A long-term perspective"
+  ],
+  "facts": [],
+  "city": "Cypress, TX",
+  "brokerSlugs": [
+    "rick-gutierrez"
+  ],
+  "latitude": 29.954,
+  "longitude": -95.674,
+  "showOnMap": true,
+  "featured": false,
+  "spotlight": false,
+  "published": true,
+  "order": 6,
+  "bedrooms": "",
+  "bathrooms": "",
+  "seoTitle": "",
+  "seoDescription": ""
+}

@@ -8,18 +8,12 @@ import {
 import { properties } from "@/data/properties";
 import styles from "./featured.module.css";
 
-const featured = [
-  "327-south-48th-lane",
-  "205-west-86th-street",
-  "47-bedford-avenue",
-  "15-central-park-west",
-  "89-perry-street",
-  "240-east-74th-street",
-  "12-wall-street",
-  "410-west-23rd-street",
-];
+const featured = Object.values(properties)
+  .filter((property) => property.featured)
+  .map((property) => property.slug);
 
 export function Featured() {
+  if (!featured.length) return null;
   return (
     <CarouselProvider>
       <section

@@ -47,7 +47,13 @@ export function FilterableBlogCard({
   );
 }
 
-export function BlogFilters({ className }: { className?: string }) {
+export function BlogFilters({
+  className,
+  categories: available = categories.slice(1),
+}: {
+  className?: string;
+  categories?: string[];
+}) {
   const { selected, select } = useContext(FilterContext);
   return (
     <div
@@ -55,7 +61,7 @@ export function BlogFilters({ className }: { className?: string }) {
       role="group"
       aria-label="Filter articles"
     >
-      {categories.map((category) => (
+      {["All", ...available].map((category) => (
         <ActionButton
           key={category}
           aria-pressed={selected === category}

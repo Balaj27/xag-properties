@@ -1,0 +1,42 @@
+{
+  "slug": "heights-marketplace",
+  "brochureUrl": "/brochures/property-brochure-placeholder.pdf",
+  "title": "Heights Marketplace",
+  "address": "1800 North Shepherd Drive",
+  "area": "3,200 SF",
+  "type": "Retail",
+  "availability": "For Lease",
+  "price": "Upon request",
+  "image": "/assets/a5a4456c22d8899d.webp",
+  "gallery": [
+    "/assets/a5a4456c22d8899d.webp",
+    "/assets/223bd09b2609b505.webp",
+    "/assets/0e779c26d920adf5.webp"
+  ],
+  "introduction": "Your next opportunity starts with the right location. Explore Heights Marketplace, a retail property in Houston, TX, with 3,200 SF available for lease.",
+  "description": [
+    "Whether you are planning your next business location or evaluating a long-term investment, Heights Marketplace offers an opportunity to explore what comes next. Our team can help you consider how the property's location, scale, and intended use align with your plans.",
+    "Connect with the listing broker for current availability, pricing, property information, and viewing arrangements. From the first conversation through the details of a transaction, XAG Properties brings local insight and a thoughtful approach to your next move."
+  ],
+  "highlights": [
+    "Space for your next concept",
+    "Landlord and tenant representation",
+    "Site selection support"
+  ],
+  "facts": [],
+  "city": "Houston, TX",
+  "brokerSlugs": [
+    "reena-punjabi"
+  ],
+  "latitude": 29.802,
+  "longitude": -95.41,
+  "showOnMap": true,
+  "featured": false,
+  "spotlight": false,
+  "published": true,
+  "order": 3,
+  "bedrooms": "",
+  "bathrooms": "",
+  "seoTitle": "",
+  "seoDescription": ""
+}

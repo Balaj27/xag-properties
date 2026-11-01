@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>XAG Properties | Content Manager</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f2f4f8;
+        color: #1b1f4b;
+      }
+      #cms-loading {
+        padding: 64px 24px;
+        text-align: center;
+      }
+      #cms-notice {
+        position: relative;
+        z-index: 99999;
+        background: #1b1f4b;
+        color: white;
+        padding: 12px 24px;
+        font:
+          13px/1.6 Arial,
+          sans-serif;
+      }
+      #cms-notice a {
+        color: #c9d7f4;
+      }
+      img[src$="xag-symbol.svg"] {
+        max-height: 100px;
+      }
+    </style>
+    <script>
+      window.CMS_MANUAL_INIT = true;
+    </script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/decap-cms@3.17.3/dist/decap-cms.js"
+    ></script>
+    <script defer src="/admin/admin.js"></script>
+  </head>
+  <body>
+    <div id="cms-notice" hidden></div>
+    <div id="cms-loading">Loading XAG Properties Content Manager…</div>
+  </body>
+</html>

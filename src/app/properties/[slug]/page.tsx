@@ -21,8 +21,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const property = getPropertyDetail(slug);
   if (!property) return { title: "Property not found" };
   return pageMetadata({
-    title: property.title,
-    description: `${property.area} ${property.type.toLowerCase()} property ${property.availability.toLowerCase()} in ${property.market}. Explore ${property.title}, view photos, and contact XAG Properties.`,
+    title: property.seoTitle || property.title,
+    description:
+      property.seoDescription ||
+      `${property.area} ${property.type.toLowerCase()} property ${property.availability.toLowerCase()} in ${property.market}. Explore ${property.title}, view photos, and contact XAG Properties.`,
     path: `/properties/${property.slug}`,
   });
 }
@@ -147,19 +149,21 @@ export default async function PropertyPage({ params }: Props) {
                 </div>
               ))}
             </dl>
-            <div className={styles.brochure}>
-              <div>
-                <h3>Property brochure</h3>
-                <p>Download the property information as a PDF.</p>
+            {property.brochureUrl && (
+              <div className={styles.brochure}>
+                <div>
+                  <h3>Property brochure</h3>
+                  <p>Download the property information as a PDF.</p>
+                </div>
+                <a
+                  className="xag-action"
+                  href={property.brochureUrl}
+                  download={`${property.slug}-brochure.pdf`}
+                >
+                  <span className="xag-action-label">Download brochure</span>
+                </a>
               </div>
-              <a
-                className="xag-action"
-                href={property.brochureUrl}
-                download={`${property.slug}-brochure.pdf`}
-              >
-                <span className="xag-action-label">Download brochure</span>
-              </a>
-            </div>
+            )}
           </div>
           <aside
             className={styles.enquiry}

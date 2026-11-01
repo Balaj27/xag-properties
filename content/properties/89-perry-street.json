@@ -1,0 +1,43 @@
+{
+  "slug": "89-perry-street",
+  "brochureUrl": "/brochures/property-brochure-placeholder.pdf",
+  "title": "89 Perry Street",
+  "address": "89 Perry Street",
+  "area": "1,850 Sqft",
+  "type": "Residential",
+  "availability": "For Sale",
+  "price": "$949,000",
+  "image": "/assets/376725f6f467a26c.webp",
+  "gallery": [
+    "/assets/376725f6f467a26c.webp",
+    "/assets/34a8296b38457bf3.webp",
+    "/assets/88de01a7fbfac8b7.webp"
+  ],
+  "introduction": "A place to imagine your next chapter. Discover 89 Perry Street, a 3-bedroom property in Heritage Arch District, NY 11244, offering 1,850 Sqft of space.",
+  "description": [
+    "Finding the right property starts with understanding how you want to live. Consider the setting, the space, and the possibilities, then explore the details with a team that takes the time to understand what matters to you.",
+    "Our team is here to help you compare your options, arrange a viewing, and discuss the next steps. Get in touch for current property information and a closer look at this opportunity."
+  ],
+  "highlights": [
+    "Space for your next chapter",
+    "Personal guidance from your broker",
+    "Viewings by appointment"
+  ],
+  "facts": [],
+  "city": "Heritage Arch District, NY 11244",
+  "brokerSlugs": [
+    "neha-abassi",
+    "reena-punjabi"
+  ],
+  "latitude": null,
+  "longitude": null,
+  "showOnMap": false,
+  "featured": true,
+  "spotlight": false,
+  "published": true,
+  "order": 12,
+  "bedrooms": "3",
+  "bathrooms": "2",
+  "seoTitle": "",
+  "seoDescription": ""
+}

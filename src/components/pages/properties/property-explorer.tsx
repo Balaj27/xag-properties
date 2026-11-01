@@ -6,9 +6,9 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   listingTypes,
-  mapListings,
   type ListingType,
-} from "@/data/map-listings";
+  type MapListing,
+} from "@/data/map-types";
 import styles from "./property-explorer.module.css";
 
 const PropertyMap = dynamic(() => import("./property-map"), {
@@ -16,7 +16,11 @@ const PropertyMap = dynamic(() => import("./property-map"), {
   loading: () => <div className={styles.mapLoading}>Loading property map…</div>,
 });
 
-export function PropertyExplorer() {
+export function PropertyExplorer({
+  initialListings,
+}: {
+  initialListings: MapListing[];
+}) {
   const [query, setQuery] = useState("");
   const [type, setType] = useState<ListingType | "All">("All");
   const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -24,14 +28,14 @@ export function PropertyExplorer() {
   const listRef = useRef<HTMLDivElement>(null);
   const listings = useMemo(() => {
     const search = query.trim().toLowerCase();
-    return mapListings.filter(
+    return initialListings.filter(
       (listing) =>
         (type === "All" || listing.type === type) &&
         `${listing.title} ${listing.address} ${listing.city} ${listing.type}`
           .toLowerCase()
           .includes(search),
     );
-  }, [query, type]);
+  }, [query, type, initialListings]);
   const activeId = listings.some((listing) => listing.id === selectedId)
     ? selectedId
     : null;
@@ -79,7 +83,14 @@ export function PropertyExplorer() {
             role="group"
             aria-label="Filter by property type"
           >
-            {(["All", ...listingTypes] as const).map((item) => (
+            {(
+              [
+                "All",
+                ...listingTypes.filter((item) =>
+                  initialListings.some((listing) => listing.type === item),
+                ),
+              ] as const
+            ).map((item) => (
               <button
                 key={item}
                 type="button"
