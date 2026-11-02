@@ -27,9 +27,8 @@ export const serviceDetails: Record<Service["id"], ServiceDetail> = {
       "Development sites & pad sites",
       "Houston & Southeast Texas",
     ],
-    secondaryImage: "/assets/pexels/land-development-aerial.webp",
-    secondaryImageAlt:
-      "Aerial view of land and road infrastructure under development",
+    secondaryImage: "/assets/pexels/houston-construction.webp",
+    secondaryImageAlt: "Commercial tower under construction in Houston",
     process: [
       {
         title: "Define the opportunity",
@@ -89,8 +88,9 @@ export const serviceDetails: Record<Service["id"], ServiceDetail> = {
       "Retail, office & industrial",
       "Marketing through negotiation",
     ],
-    secondaryImage: "/assets/pexels/retail-shopping-center.webp",
-    secondaryImageAlt: "Retail storefront at a commercial shopping destination",
+    secondaryImage: "/assets/properties/2319-rayford-road/exterior.png",
+    secondaryImageAlt:
+      "Rayford Retail Center storefront in Spring, in the Houston metropolitan area",
     process: [
       {
         title: "Understand your asset",
@@ -150,9 +150,8 @@ export const serviceDetails: Record<Service["id"], ServiceDetail> = {
       "Trade-area & site comparison",
       "New locations & expansion",
     ],
-    secondaryImage: "/assets/pexels/property-advisory-meeting.webp",
-    secondaryImageAlt:
-      "Professionals reviewing documents during an advisory meeting",
+    secondaryImage: "/assets/pexels/houston-modern-architecture.webp",
+    secondaryImageAlt: "Contemporary commercial architecture in Houston",
     process: [
       {
         title: "Learn your business",
@@ -212,8 +211,8 @@ export const serviceDetails: Record<Service["id"], ServiceDetail> = {
       "Commercial asset acquisitions",
       "Disposition & transaction strategy",
     ],
-    secondaryImage: "/assets/pexels/investment-documents.webp",
-    secondaryImageAlt: "Investment documents being reviewed at a desk",
+    secondaryImage: "/assets/pexels/houston-glass-towers.webp",
+    secondaryImageAlt: "Glass office towers in downtown Houston",
     process: [
       {
         title: "Set your objectives",

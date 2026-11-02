@@ -64,7 +64,7 @@ export function Testimonial() {
                               objectPosition: "50% 50%",
                               display: "block",
                             })}
-                            src={"/assets/pexels/modern-office-interior.webp"}
+                            src={"/assets/pexels/houston-office-building.webp"}
                           />
                         </div>
                         <div

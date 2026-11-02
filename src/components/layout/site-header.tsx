@@ -19,9 +19,74 @@ const links = [
 export function SiteHeader({ light = false }: { light?: boolean }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
+  const [sectionTheme, setSectionTheme] = useState<{
+    pathname: string;
+    light: boolean;
+  } | null>(null);
+  const headerRef = useRef<HTMLElement>(null);
+  const isLight =
+    !open && (sectionTheme?.pathname === pathname ? sectionTheme.light : light);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const navRef = useRef<HTMLElement>(null);
   const mobileLinks = [...links, ["Contact", "/contact"]] as const;
+
+  useEffect(() => {
+    if (open) return;
+    let frame = 0;
+    let mounted = true;
+    function updateTheme() {
+      frame = 0;
+      const header = headerRef.current;
+      if (!header || document.querySelector("dialog[open]")) return;
+      // Sample the section immediately below the sticky header, in its gutter
+      // so cards, photographs, and map tiles don't control navigation colours.
+      const y = Math.min(
+        window.innerHeight - 1,
+        header.getBoundingClientRect().bottom + 2,
+      );
+      const element = document
+        .elementsFromPoint(8, y)
+        .find((item) => !header.contains(item));
+      let surface: Element | null = element ?? null;
+      let nextLight = light;
+      while (surface) {
+        const color = getComputedStyle(surface).backgroundColor;
+        const channels = color
+          .match(/^rgba?\(([^)]+)\)$/)?.[1]
+          .split(/[\s,/]+/)
+          .map(Number);
+        if (channels && channels.length >= 3 && (channels[3] ?? 1) >= 0.5) {
+          const [r, g, b] = channels;
+          nextLight = r * 0.2126 + g * 0.7152 + b * 0.0722 > 140;
+          break;
+        }
+        surface = surface.parentElement;
+      }
+      setSectionTheme((previous) =>
+        previous?.pathname === pathname && previous.light === nextLight
+          ? previous
+          : { pathname, light: nextLight },
+      );
+    }
+    function schedule() {
+      if (mounted && !frame) frame = requestAnimationFrame(updateTheme);
+    }
+    schedule();
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
+    const observer = new ResizeObserver(schedule);
+    if (headerRef.current) observer.observe(headerRef.current);
+    const main = document.getElementById("main-content");
+    if (main) observer.observe(main);
+    document.fonts.ready.then(schedule);
+    return () => {
+      mounted = false;
+      if (frame) cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+      observer.disconnect();
+    };
+  }, [pathname, light, open]);
 
   useEffect(() => {
     setOpen(false);
@@ -71,17 +136,18 @@ export function SiteHeader({ light = false }: { light?: boolean }) {
 
   return (
     <header
-      className={`site-header ${light ? "site-header--light" : ""} ${open ? "site-header--menu-open" : ""}`}
+      ref={headerRef}
+      className={`site-header ${isLight ? "site-header--light" : ""} ${open ? "site-header--menu-open" : ""}`}
     >
       <a className="skip-link" href="#main-content">
         Skip to content
       </a>
       <div className="site-header__inner">
         <Link href="/" aria-label="XAG Properties home" className="site-logo">
-          <BrandLogo light={open || !light} priority />
+          <BrandLogo light={!isLight} priority />
         </Link>
         <nav className="desktop-nav" aria-label="Main navigation">
-          {links.slice(1).map(([label, href]) => (
+          {links.map(([label, href]) => (
             <Link
               key={href}
               href={href}
@@ -97,7 +163,7 @@ export function SiteHeader({ light = false }: { light?: boolean }) {
           ))}
         </nav>
         <div className="site-header__actions">
-          <ActionLink href="/contact" onDark={!light}>
+          <ActionLink href="/contact" onDark={!isLight}>
             Let’s talk
           </ActionLink>
           <button

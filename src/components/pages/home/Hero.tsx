@@ -149,14 +149,14 @@ export function Hero() {
                         })}
                       >
                         <img
-                          src={"/assets/pexels/texas-office-exterior.webp"}
+                          src={"/assets/pexels/houston-skyline.webp"}
                           srcSet={
-                            "/assets/pexels/texas-office-exterior-small.webp 640w, /assets/pexels/texas-office-exterior.webp 1800w"
+                            "/assets/pexels/houston-skyline-small.webp 640w, /assets/pexels/houston-skyline.webp 1800w"
                           }
                           sizes="100vw"
 
                           alt={
-                            "Modern commercial office building with reflective glass facades"
+                            "Downtown Houston skyline with trees in the foreground"
                           }
                           fetchPriority={"high"}
                           decoding={"async"}

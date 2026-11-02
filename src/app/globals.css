@@ -51,8 +51,9 @@ textarea:focus-visible {
   overflow: clip;
 }
 .site-header {
-  position: relative;
-  z-index: 20;
+  position: sticky;
+  top: 0;
+  z-index: 50;
   width: 100%;
   background: #1b1f4b;
   color: #fff;

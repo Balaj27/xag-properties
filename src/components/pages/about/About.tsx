@@ -97,8 +97,8 @@ export function About() {
             data-story-reveal
           >
             <Image
-              src="/assets/pexels/texas-office-exterior.webp"
-              alt="Modern commercial office building with reflective glass facades"
+              src="/assets/pexels/houston-skyline.webp"
+              alt="Downtown Houston skyline with trees in the foreground"
               fill
               sizes="(max-width:767px) 100vw, 28vw"
             />
@@ -124,8 +124,8 @@ export function About() {
         <figure className={styles.team}>
           <div className={styles.imageReveal} data-story-reveal>
             <Image
-              src="/assets/pexels/glass-office-architecture.webp"
-              alt="Contemporary office architecture with a curved glass facade"
+              src="/assets/pexels/houston-glass-towers.webp"
+              alt="Glass office towers in downtown Houston"
               width={2560}
               height={1600}
               sizes="(max-width:767px) 100vw, 28vw"

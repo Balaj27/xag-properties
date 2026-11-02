@@ -5,8 +5,9 @@ export const services = [
     title: "Land",
     description:
       "We represent buyers and sellers of land across Houston and Southeast Texas. From development sites to long-term holdings, we help clients assess location, access, surrounding growth, and market positioning. Whether you are acquiring a site or bringing land to market, our team guides the process from the first conversation through due diligence and closing.",
-    image: "/assets/pexels/development-site.webp",
-    imageAlt: "Aerial view of open land and a development site",
+    image: "/assets/pexels/houston-development-corridor.webp",
+    imageAlt:
+      "Aerial view of Houston commercial buildings and highway infrastructure",
     action: "Discuss Your Land Needs",
   },
   {
@@ -15,8 +16,9 @@ export const services = [
     title: "Commercial Leasing",
     description:
       "We represent landlords in leasing commercial space. We build a leasing strategy around your property's location, available space, and target tenant mix, then connect with prospective tenants and brokers. From marketing and tours to negotiating lease terms, we help owners position their properties for lasting occupancy.",
-    image: "/assets/pexels/retail-store-entrance.webp",
-    imageAlt: "Commercial storefront with glass entrance doors",
+    image: "/assets/properties/hillcrest-at-spring-cypress/exterior.png",
+    imageAlt:
+      "Hillcrest at Spring Cypress retail center in the Houston metropolitan area",
     action: "Lease Your Property",
   },
   {
@@ -25,8 +27,8 @@ export const services = [
     title: "Site Selection & Tenant Advisory",
     description:
       "We represent tenants and franchisees looking for the right place to grow. We help define your space requirements, compare trade areas, and evaluate locations against your customer base, budget, and operating needs. Our team supports site tours and lease negotiations so you can make an informed decision about your next location.",
-    image: "/assets/pexels/commercial-office-campus.webp",
-    imageAlt: "Contemporary commercial office building surrounded by greenery",
+    image: "/assets/pexels/houston-office-corridor.webp",
+    imageAlt: "Commercial office building beside a highway in Houston",
     action: "Find Your Next Location",
   },
   {
@@ -35,9 +37,8 @@ export const services = [
     title: "Investment Sales",
     description:
       "We represent buyers and sellers of commercial investment properties. We help owners position assets for sale and connect with prospective buyers, while supporting investors in evaluating opportunities against their objectives. With attention to property performance, market conditions, and transaction terms, we guide each deal from initial evaluation to closing.",
-    image: "/assets/pexels/glass-office-architecture.webp",
-    imageAlt:
-      "Modern glass office building representing commercial investment opportunities",
+    image: "/assets/pexels/houston-glass-towers.webp",
+    imageAlt: "Glass office towers in downtown Houston",
     action: "Explore Investment Opportunities",
   },
 ] as const;

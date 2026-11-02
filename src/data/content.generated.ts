@@ -1028,8 +1028,8 @@ export default {
       "title": "2026 Housing Market Outlook: What Every Buyer Should Know",
       "category": "Market Insights",
       "excerpt": "A thoughtful starting point for understanding property choices, comparing locations, and preparing for your next purchase.",
-      "image": "/assets/pexels/texas-office-exterior.webp",
-      "imageAlt": "Modern office building with reflective glass facades",
+      "image": "/assets/pexels/houston-skyline.webp",
+      "imageAlt": "Downtown Houston skyline with trees in the foreground",
       "authorSlug": "nathaliah-naipaul",
       "sections": [
         {
@@ -1077,8 +1077,8 @@ export default {
       "title": "7 Questions to Ask Before Purchasing Your Next Home",
       "category": "Buying Guide",
       "excerpt": "Seven practical questions to help you move from an appealing listing to a well-considered property decision.",
-      "image": "/assets/pexels/property-advisory-meeting.webp",
-      "imageAlt": "Professionals discussing documents during an advisory meeting",
+      "image": "/assets/pexels/houston-office-corridor.webp",
+      "imageAlt": "Modern Houston office building beside a highway",
       "authorSlug": "rick-gutierrez",
       "sections": [
         {
@@ -1129,8 +1129,8 @@ export default {
       "title": "How to Increase Your Home's Value Before Listing",
       "category": "Seller Tips",
       "excerpt": "A practical guide to presentation, preparation, and the information that helps a property make a clear first impression.",
-      "image": "/assets/pexels/residential-living-space.webp",
-      "imageAlt": "Modern residential living room with natural materials",
+      "image": "/assets/pexels/houston-glass-towers.webp",
+      "imageAlt": "Glass office towers in downtown Houston",
       "authorSlug": "neha-abassi",
       "sections": [
         {
@@ -1178,8 +1178,8 @@ export default {
       "title": "The Best Family-Friendly Communities to Watch This Year",
       "category": "Neighborhood Guide",
       "excerpt": "How to look beyond a neighborhood's first impression and compare the everyday details that matter to your household.",
-      "image": "/assets/pexels/landscaped-residence.webp",
-      "imageAlt": "Contemporary residence with landscaped grounds",
+      "image": "/assets/pexels/houston-modern-architecture.webp",
+      "imageAlt": "Contemporary building architecture in Houston, Texas",
       "authorSlug": "reena-punjabi",
       "sections": [
         {
@@ -1227,8 +1227,8 @@ export default {
       "title": "Mortgage Pre-Approval: Why It Matters More Than Ever",
       "category": "Buying Guide",
       "excerpt": "Why an early conversation with your financing provider can make a property brief clearer and a search more focused.",
-      "image": "/assets/pexels/investment-documents.webp",
-      "imageAlt": "Business professionals reviewing investment documents",
+      "image": "/assets/pexels/houston-office-building.webp",
+      "imageAlt": "Modern commercial office building in Houston",
       "authorSlug": "nathaliah-naipaul",
       "sections": [
         {

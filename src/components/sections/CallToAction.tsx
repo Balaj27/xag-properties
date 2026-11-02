@@ -56,9 +56,9 @@ export function CallToAction() {
                   alt={""}
                   loading={"lazy"}
                   decoding={"async"}
-                  src={"/assets/pexels/glass-office-architecture.webp"}
+                  src={"/assets/pexels/houston-skyline-sunset.webp"}
                   srcSet={
-                    "/assets/pexels/glass-office-architecture-small.webp 640w, /assets/pexels/glass-office-architecture.webp 1800w"
+                    "/assets/pexels/houston-skyline-sunset-small.webp 640w, /assets/pexels/houston-skyline-sunset.webp 1800w"
                   }
                   sizes="100vw"
 

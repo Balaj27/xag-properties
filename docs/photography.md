@@ -26,3 +26,21 @@ Images are used under the [Pexels License](https://www.pexels.com/license/). Ori
 | garden-residence.webp             | [House with Lawn](https://www.pexels.com/photo/house-with-lawn-7587878/)                                                                                 |
 | residential-living-space.webp     | [Modern Living Room](https://www.pexels.com/photo/modern-living-room-9976124/)                                                                           |
 | neutral-residential-interior.webp | [Interior of a Modern Living Room](https://www.pexels.com/photo/interior-of-a-modern-living-room-26796815/)                                              |
+
+## Houston photography correction
+
+The home hero, About origin section, Contact imagery, service pages, shared footer call-to-action, and News Room covers now use photographs identified as Houston by their Pexels source pages. Commercial Leasing uses supplied, authentic photos of Hillcrest at Spring Cypress and Rayford Retail Center in the Houston metropolitan area. Real listing photos, team portraits, brand assets, and partner logos were not modified. The older generic assets remain available for legacy sample property listings until those listings are replaced.
+
+| Image                             | Verified location | Source                                                                                                                      |
+| --------------------------------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| houston-skyline.webp              | Houston, Texas    | [Pexels 29604620](https://www.pexels.com/photo/skyline-view-of-downtown-houston-cityscape-29604620/)                        |
+| houston-skyline-sunset.webp       | Houston, Texas    | [Pexels 2442023](https://www.pexels.com/photo/view-of-skyscraper-buildings-2442023/)                                        |
+| houston-office-building.webp      | Houston, Texas    | [Pexels 32667721](https://www.pexels.com/photo/modern-office-building-in-houston-urban-area-32667721/)                      |
+| houston-glass-towers.webp         | Houston, Texas    | [Pexels 16142972](https://www.pexels.com/photo/glass-modern-building-in-houston-16142972/)                                  |
+| houston-development-corridor.webp | Houston, Texas    | [Pexels 18462230](https://www.pexels.com/photo/panorama-of-a-modern-buildings-and-multi-lane-road-in-houston-usa-18462230/) |
+| houston-retail-storefront.webp    | Houston, Texas    | [Pexels 31548532](https://www.pexels.com/photo/colorful-storefront-and-parent-with-child-in-houston-31548532/)              |
+| houston-construction.webp         | Houston, Texas    | [Pexels 31626703](https://www.pexels.com/photo/modern-building-construction-in-houston-31626703/)                           |
+| houston-office-corridor.webp      | Houston, Texas    | [Pexels 18426534](https://www.pexels.com/photo/city-road-water-street-18426534/)                                            |
+| houston-modern-architecture.webp  | Houston, Texas    | [Pexels 38783153](https://www.pexels.com/photo/modern-architecture-in-houston-texas-38783153/)                              |
+
+The source manifest is `public/assets/pexels/houston-sources.json`; responsive WebP files are stored locally with 640px variants.
