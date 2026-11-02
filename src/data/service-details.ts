@@ -204,7 +204,7 @@ export const serviceDetails: Record<Service["id"], ServiceDetail> = {
       "Commercial investment sales focused on property performance, market context, and the objectives behind every transaction.",
     introduction: "Understand the asset. See the opportunity.",
     paragraphs: [
-      "Every investment decision has a different starting point. You may be preparing to sell an asset, repositioning a portfolio, or looking for your next acquisition. XAG Properties represents buyers and sellers with a strategy grounded in their priorities and the property's market position.",
+      "Every investment decision has a different starting point. You may be preparing to sell an asset, repositioning a portfolio, or looking for your next acquisition. We represent buyers and sellers with a strategy grounded in their priorities and the property's market position.",
       "We help evaluate available financial information, tenancy, location, and comparable activity, then connect those findings to pricing and negotiation. Our team coordinates the transaction from initial assessment through due diligence, working alongside the professionals you rely on for financing, tax, and legal advice.",
     ],
     focus: [
