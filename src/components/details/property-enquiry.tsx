@@ -68,7 +68,7 @@ export function PropertyEnquiry({
       <p className={styles.help}>
         Continue to your email app to send your enquiry to the listing broker.
       </p>
-      <ActionButton type="submit">Continue to email</ActionButton>
+      <ActionButton type="submit">Submit</ActionButton>
       {ready && (
         <p role="status" className={styles.help}>
           Your enquiry is ready to send in your email app. If it didn’t open,
