@@ -273,7 +273,7 @@ export default {
         "/assets/pexels/retail-store-entrance.webp"
       ],
       "spotlight": false,
-      "address": "6100 FM 359",
+      "address": "6100 FM 35900",
       "bedrooms": "",
       "title": "Richmond Retail Center",
       "introduction": "Your next opportunity starts with the right location. Explore Richmond Retail Center, a retail property in Richmond, TX, with 2,400 SF available for lease.",
@@ -849,22 +849,38 @@ export default {
       "seoDescription": ""
     },
     {
-      "slug": "12-wall-street",
-      "brochureUrl": "/brochures/property-brochure-placeholder.pdf",
-      "title": "12 Wall Street",
-      "address": "12 Wall Street",
-      "area": "2,400 Sqft",
-      "type": "Residential",
-      "availability": "For Sale",
+      "showOnMap": false,
+      "bathrooms": "2",
+      "facts": [],
       "price": "$1,525,000",
-      "image": "/assets/pexels/glass-office-architecture.webp",
+      "city": "Upper North Side, NY 10028",
+      "brochureUrl": "/brochures/property-brochure-placeholder.pdf",
+      "slug": "12-wall-street",
+      "latitude": null,
+      "area": "2,400 Sqft",
+      "featured": true,
+      "published": true,
+      "order": 14,
+      "longitude": null,
+      "brokerSlugs": [
+        "rick-gutierrez",
+        "anisa-shariff"
+      ],
       "gallery": [
         "/assets/pexels/glass-office-architecture.webp",
         "/assets/pexels/residential-living-space.webp",
         "/assets/pexels/neutral-residential-interior.webp",
         "/assets/pexels/garden-residence.webp"
       ],
+      "spotlight": false,
+      "address": "12 Wall Street",
+      "bedrooms": "3",
+      "title": "12 Wall Street",
       "introduction": "A place to imagine your next chapter. Discover 12 Wall Street, a 3-bedroom property in Upper North Side, NY 10028, offering 2,400 Sqft of space.",
+      "type": "Residential",
+      "availability": "For Sale",
+      "image": "/assets/pexels/glass-office-architecture.webp",
+      "seoTitle": "",
       "description": [
         "Finding the right property starts with understanding how you want to live. Consider the setting, the space, and the possibilities, then explore the details with a team that takes the time to understand what matters to you.",
         "Our team is here to help you compare your options, arrange a viewing, and discuss the next steps. Get in touch for current property information and a closer look at this opportunity."
@@ -874,22 +890,6 @@ export default {
         "Personal guidance from your broker",
         "Viewings by appointment"
       ],
-      "facts": [],
-      "city": "Upper North Side, NY 10028",
-      "brokerSlugs": [
-        "rick-gutierrez",
-        "anisa-shariff"
-      ],
-      "latitude": null,
-      "longitude": null,
-      "showOnMap": false,
-      "featured": true,
-      "spotlight": false,
-      "published": true,
-      "order": 14,
-      "bedrooms": "3",
-      "bathrooms": "2",
-      "seoTitle": "",
       "seoDescription": ""
     },
     {
