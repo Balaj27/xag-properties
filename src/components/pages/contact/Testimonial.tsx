@@ -4,7 +4,7 @@ export function Testimonial() {
   return (
     <section
       className={"framer-q78d5p"}
-      data-framer-name={"Sample client story"}
+      data-framer-name={"Client story"}
     >
       <div className={"framer-1wlciqy"}>
         <div className={"ssr-variant"}>
@@ -122,7 +122,7 @@ export function Testimonial() {
                             "var(--extracted-tcooor, var(--token-4a98acc4-5aa0-420d-8ec5-a08bb9dc3b92, rgb(142, 142, 142)))",
                         })}
                       >
-                        {"Sample client story"}
+                        {"Client story"}
                       </div>
                     </div>
                   </div>
