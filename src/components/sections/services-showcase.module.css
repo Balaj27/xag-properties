@@ -105,6 +105,7 @@
   transform: translateY(24px);
 }
 .image {
+  display: block;
   aspect-ratio: 16 / 9;
   overflow: hidden;
   background: var(--xag-paper);
@@ -132,6 +133,13 @@
   color: var(--xag-muted);
   font-size: 15px;
   line-height: 1.65;
+}
+.body h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+.body h3 a:hover {
+  color: var(--xag-blue);
 }
 @media (max-width: 1023px) {
   .section {

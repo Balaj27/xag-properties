@@ -1,3 +1,6 @@
+import { PropertyShare } from "@/components/details/property-share";
+import { PropertyEnquiry } from "@/components/details/property-enquiry";
+import { ArrowIcon } from "@/components/ui/arrow-icon";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -32,9 +35,11 @@ export default async function PropertyPage({ params }: Props) {
   const { slug } = await params;
   const property = getPropertyDetail(slug);
   if (!property) notFound();
-  const broker =
-    teamProfiles.find((person) => person.slug === property.brokerSlug) ??
-    teamProfiles[0];
+  const brokers = property.brokerSlugs
+    .map((slug) => teamProfiles.find((person) => person.slug === slug))
+    .filter((person): person is (typeof teamProfiles)[number] =>
+      Boolean(person),
+    );
   const related = propertyDetails.filter(
     (item) =>
       item.slug !== slug &&
@@ -63,6 +68,11 @@ export default async function PropertyPage({ params }: Props) {
               </span>
               <h1 id="property-title">{property.title}</h1>
               <p className={styles.address}>{property.address}</p>
+              <PropertyShare
+                title={property.title}
+                address={property.address}
+                path={`/properties/${property.slug}`}
+              />
             </div>
             <div className={styles.heroAside}>
               <div className={styles.price}>
@@ -74,16 +84,19 @@ export default async function PropertyPage({ params }: Props) {
                 <strong>{property.price}</strong>
               </div>
               <div className={styles.broker}>
-                <Link
-                  href={`/team/${broker.slug}`}
-                  className={styles.brokerIdentity}
-                >
-                  <Image src={broker.image} alt="" width={64} height={80} />
-                  <span>
-                    <strong>{broker.name}</strong>
-                    <small>{broker.role}</small>
-                  </span>
-                </Link>
+                {brokers.map((broker) => (
+                  <Link
+                    key={broker.slug}
+                    href={`/team/${broker.slug}`}
+                    className={styles.brokerIdentity}
+                  >
+                    <Image src={broker.image} alt="" width={64} height={80} />
+                    <span>
+                      <strong>{broker.name}</strong>
+                      <small>{broker.role}</small>
+                    </span>
+                  </Link>
+                ))}
                 <ActionLink href="#property-enquiry">Get in touch</ActionLink>
               </div>
             </div>
@@ -127,7 +140,9 @@ export default async function PropertyPage({ params }: Props) {
             <ul className={styles.highlights}>
               {property.highlights.map((highlight) => (
                 <li key={highlight}>
-                  <span aria-hidden="true">↗</span>
+                  <span aria-hidden="true">
+                    <ArrowIcon />
+                  </span>
                   {highlight}
                 </li>
               ))}
@@ -173,40 +188,16 @@ export default async function PropertyPage({ params }: Props) {
             <span className={styles.eyebrow}>
               Let’s talk about your next move
             </span>
-            <h2 id="enquiry-heading">
-              I’m interested in
-              <br />
-              {property.title}
-            </h2>
+            <h2 id="enquiry-heading">Property enquiry</h2>
             <p>
               Request property information or arrange a viewing with the listing
               broker.
             </p>
-            <Link
-              className={styles.enquiryBroker}
-              href={`/team/${broker.slug}`}
-            >
-              <Image src={broker.image} alt="" width={56} height={70} />
-              <span>
-                <strong>{broker.name}</strong>
-                <small>{broker.role}</small>
-              </span>
-            </Link>
-            <div className={styles.contacts}>
-              <a
-                href={`mailto:${broker.email}?subject=${encodeURIComponent(`Property enquiry: ${property.title}`)}`}
-              >
-                {broker.email}
-              </a>
-              <a href={`tel:+1${broker.phone.replace(/\D/g, "")}`}>
-                {broker.phone}
-              </a>
-            </div>
-            <ActionLink
-              href={`mailto:${broker.email}?subject=${encodeURIComponent(`Property enquiry: ${property.title}`)}`}
-            >
-              Enquire here
-            </ActionLink>
+            <PropertyEnquiry
+              title={property.title}
+              path={`/properties/${property.slug}`}
+              recipient={brokers.map((broker) => broker.email).join(",")}
+            />
           </aside>
         </div>
       </section>

@@ -49,10 +49,12 @@
   gap: 16px;
 }
 .businessIcon {
-  background: var(--xag-navy);
+  background: transparent;
   color: white;
-  width: 56px;
-  height: 56px;
+  width: 96px;
+  height: 72px;
+  padding: 0;
+  flex-shrink: 0;
   display: grid;
   place-items: center;
   font-size: 16px;
@@ -81,48 +83,11 @@
     600 30px/1.2 Arial,
     sans-serif;
 }
-.overall a {
-  font-size: 12px;
-  color: var(--xag-muted);
-  text-underline-offset: 3px;
-}
 .stars {
   display: inline-flex;
   gap: 2px;
   color: #fbbc04;
 }
-.railHeader {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-  margin-bottom: 20px;
-}
-.railHeader p {
-  margin: 0;
-  font-size: 13px;
-  color: var(--xag-muted);
-}
-.controls {
-  display: flex;
-  gap: 8px;
-}
-.controls button {
-  display: grid;
-  place-items: center;
-  background: white;
-  color: var(--xag-navy);
-  border: 1px solid #dfe2e9;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  cursor: pointer;
-}
-.controls button:disabled {
-  opacity: 0.3;
-  cursor: default;
-}
-.controls button:focus-visible,
 .track:focus-visible {
   outline: 2px solid var(--xag-blue);
   outline-offset: 4px;
@@ -135,8 +100,8 @@
   overflow-x: auto;
   overscroll-behavior-x: contain;
   scroll-snap-type: x mandatory;
-  scrollbar-width: thin;
-  scrollbar-color: #c4cadb transparent;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
   padding-bottom: 16px;
   align-items: stretch;
 }
@@ -279,4 +244,12 @@
   .profile p {
     font-size: 12px;
   }
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+.businessIcon img {
+  width: 100%;
+  height: auto;
 }

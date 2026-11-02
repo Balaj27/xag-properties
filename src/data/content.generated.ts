@@ -2,6 +2,256 @@
 export default {
   "properties": [
     {
+      "slug": "hillcrest-at-spring-cypress",
+      "title": "Hillcrest at Spring Cypress",
+      "address": "9702 Spring Cypress Rd",
+      "city": "Spring, TX 77379",
+      "area": "5,024 SF",
+      "type": "Retail",
+      "availability": "For Lease",
+      "price": "Upon request",
+      "image": "/assets/properties/hillcrest-at-spring-cypress/exterior.png",
+      "gallery": [
+        "/assets/properties/hillcrest-at-spring-cypress/exterior.png"
+      ],
+      "brochureUrl": "",
+      "brokerSlugs": [
+        "rick-gutierrez"
+      ],
+      "introduction": "Retail spaces for lease at Hillcrest at Spring Cypress, an established retail center on Spring Cypress Road in Spring, Texas.",
+      "description": [
+        "Built in 2017, Hillcrest at Spring Cypress offers retail space in a center serving surrounding neighborhoods and local businesses. Its Spring Cypress Road location provides visibility and access within the growing Spring market.",
+        "Available suites include approximately 1,900 SF formerly occupied by Roll Out Yoga, approximately 1,550 SF formerly occupied by Sip Soda with a drive-thru, and approximately 1,550 SF in shell condition. The second-generation spaces and shell suite offer different starting points for retail, service, or specialty businesses.",
+        "The listed total available area is 5,024 SF. Contact Rick Gutierrez for current suite availability, exact measurements, lease rates, and viewing arrangements."
+      ],
+      "highlights": [
+        "5,024 SF total space available",
+        "Approximately 1,900 SF former Roll Out Yoga space",
+        "Approximately 1,550 SF former Sip Soda space with a drive-thru",
+        "Approximately 1,550 SF suite in shell condition",
+        "Established retail center built in 2017"
+      ],
+      "facts": [
+        {
+          "label": "Listing status",
+          "value": "Active"
+        },
+        {
+          "label": "Year built",
+          "value": "2017"
+        },
+        {
+          "label": "Total space available",
+          "value": "5,024 SF"
+        },
+        {
+          "label": "Former Roll Out Yoga suite",
+          "value": "Approx. 1,900 SF"
+        },
+        {
+          "label": "Former Sip Soda suite",
+          "value": "Approx. 1,550 SF · Drive-thru"
+        },
+        {
+          "label": "Shell suite",
+          "value": "Approx. 1,550 SF"
+        }
+      ],
+      "latitude": 30.0243278,
+      "longitude": -95.5695697,
+      "showOnMap": true,
+      "featured": true,
+      "spotlight": false,
+      "published": true,
+      "order": -1,
+      "bedrooms": "",
+      "bathrooms": "",
+      "seoTitle": "Hillcrest at Spring Cypress | Retail Space for Lease in Spring, TX",
+      "seoDescription": "Explore retail spaces for lease at Hillcrest at Spring Cypress, 9702 Spring Cypress Rd, Spring, TX. Contact Rick Gutierrez at XAG Properties."
+    },
+    {
+      "slug": "2319-rayford-road",
+      "title": "Rayford Retail Center",
+      "address": "2319 Rayford Rd",
+      "city": "Spring, TX 77386",
+      "area": "1,900 SF",
+      "type": "Retail",
+      "availability": "For Lease",
+      "price": "$34 PSF/YR + $10.30 PSF/YR (Est. 2026)",
+      "image": "/assets/properties/2319-rayford-road/exterior.png",
+      "gallery": [
+        "/assets/properties/2319-rayford-road/exterior.png",
+        "/assets/properties/2319-rayford-road/trade-area-aerial.png",
+        "/assets/properties/2319-rayford-road/interior.png",
+        "/assets/properties/2319-rayford-road/interior-frontage.png",
+        "/assets/properties/2319-rayford-road/site-plan.png"
+      ],
+      "brochureUrl": "",
+      "brokerSlugs": [
+        "rick-gutierrez"
+      ],
+      "introduction": "Explore 1,900 SF of retail space available for lease at Rayford Retail Center, 2319 Rayford Road in Spring, Texas.",
+      "description": [
+        "Located on Rayford Road in Spring, this retail space offers 1,900 SF within an established shopping area near Kroger and other retail and service businesses. The available space is at the end of the building, with storefront visibility toward Rayford Road.",
+        "The quoted lease rate is $34 PSF/YR plus $10.30 PSF/YR (estimated for 2026). Interior photos show the existing layout and fixtures; fixtures may remain or be removed, as the landlord prefers. Contact Rick Gutierrez for current availability, lease details, and viewing arrangements."
+      ],
+      "highlights": [
+        "1,900 SF of retail space available for lease",
+        "Rayford Road location in Spring, Texas",
+        "Existing storefront with large windows",
+        "Fixtures may remain or be removed, as the landlord prefers"
+      ],
+      "facts": [
+        {
+          "label": "Listing status",
+          "value": "Active"
+        },
+        {
+          "label": "Additional annual rate",
+          "value": "$10.30 PSF/YR (Est. 2026)"
+        }
+      ],
+      "latitude": 30.1237009,
+      "longitude": -95.4071316,
+      "showOnMap": true,
+      "featured": true,
+      "spotlight": false,
+      "published": true,
+      "order": -1,
+      "bedrooms": "",
+      "bathrooms": "",
+      "seoTitle": "Rayford Retail Center | Retail Space for Lease in Spring, TX",
+      "seoDescription": "Explore 1,900 SF of retail space for lease at Rayford Retail Center, 2319 Rayford Rd, Spring, TX. View photos and contact Rick Gutierrez at XAG Properties."
+    },
+    {
+      "slug": "warehouses-at-huffman",
+      "title": "Warehouses at Huffman",
+      "address": "FM 2100",
+      "city": "Huffman, TX",
+      "area": "24,000 SF",
+      "type": "Industrial",
+      "availability": "For Lease",
+      "price": "Upon request",
+      "image": "/assets/properties/warehouses-at-huffman/proposed-exterior.png",
+      "gallery": [
+        "/assets/properties/warehouses-at-huffman/proposed-exterior.png"
+      ],
+      "brochureUrl": "",
+      "sourceBrochureUrl": "https://images1.loopnet.com/d2/b4GFaAcA2RYZnSzFFZ8oclb896b2JTZzoJLHGIYOzho/27830%20FM%202100%20Huffman%20%20Brochure%20Multipage.pdf",
+      "brokerSlugs": [
+        "rick-gutierrez",
+        "neha-abassi"
+      ],
+      "introduction": "24,000 SF industrial/flex pre-leasing opportunity with FM 2100 frontage in Huffman, designed to combine functional back-of-house space with a visible storefront presence.",
+      "description": [
+        "Warehouses at Huffman is a proposed industrial/flex project along FM 2100 in the Lake Houston area. Designed for businesses seeking customer-facing space alongside operational space, the project is intended to accommodate service-oriented, medical, and light industrial users.",
+        "The site is planned with visibility, convenient access, and ample parking to support both customers and daily operations. Its Huffman location positions the project to serve surrounding residential communities and the expanding east-northeast Houston market.",
+        "Contact Rick Gutierrez or Neha Abassi for suite sizes, pre-leasing terms, proposed configurations, permitted uses, and the development timeline. The exterior image is an architectural rendering of the proposed project."
+      ],
+      "highlights": [
+        "24,000 SF industrial/flex opportunity",
+        "Pre-leasing industrial/flex opportunity",
+        "FM 2100 frontage in Huffman",
+        "Storefront presence with functional operational space",
+        "Planned parking and convenient access",
+        "Designed for service-oriented, medical, and light industrial users"
+      ],
+      "facts": [
+        {
+          "label": "Property subtype",
+          "value": "Industrial / Flex"
+        },
+        {
+          "label": "Leasing stage",
+          "value": "Pre-leasing"
+        },
+        {
+          "label": "Proposed uses",
+          "value": "Service, medical & light industrial"
+        },
+        {
+          "label": "Project imagery",
+          "value": "Architectural rendering"
+        }
+      ],
+      "latitude": 30.0360935,
+      "longitude": -95.0902288,
+      "showOnMap": true,
+      "featured": true,
+      "spotlight": false,
+      "published": true,
+      "order": -1,
+      "bedrooms": "",
+      "bathrooms": "",
+      "seoTitle": "Warehouses at Huffman | Industrial & Flex Space for Lease",
+      "seoDescription": "Explore a 24,000 SF industrial and flex pre-leasing opportunity on FM 2100 in Huffman, TX. Contact Rick Gutierrez and Neha Abassi at XAG Properties."
+    },
+    {
+      "slug": "washington-avenue-office",
+      "title": "Washington Avenue Office",
+      "address": "1418–1420 Washington Ave",
+      "city": "Houston, TX 77002",
+      "area": "Approx. 1,000 SF",
+      "type": "Office",
+      "availability": "For Lease",
+      "price": "Upon request",
+      "image": "/assets/properties/washington-avenue-office/site-aerial.png",
+      "gallery": [
+        "/assets/properties/washington-avenue-office/site-aerial.png",
+        "/assets/properties/washington-avenue-office/availability-aerial.png",
+        "/assets/properties/washington-avenue-office/location-aerial.png"
+      ],
+      "brochureUrl": "",
+      "sourceBrochureUrl": "https://images1.loopnet.com/d2/7YUIQRKTUu-gC68abfxBtbw3-YkUnGVp__mKQLHpD4c/WashingtonAvenueOffice.pdf",
+      "brokerSlugs": [
+        "rick-gutierrez"
+      ],
+      "introduction": "Approximately 1,000 SF of office space is available for lease at 1418–1420 Washington Avenue in Houston, within a single-story building totaling 2,964 SF.",
+      "description": [
+        "Located at Washington Avenue and Houston Avenue, this office property offers a central Houston address near downtown. Built in 1950, the single-story building totals 2,964 SF and has seven surface parking spaces.",
+        "Approximately 1,000 SF is available for lease within the property. Contact Rick Gutierrez for the current lease rate, layout details, and viewing arrangements."
+      ],
+      "highlights": [
+        "Approximately 1,000 SF of office space available for lease",
+        "Washington Avenue and Houston Avenue location",
+        "Single-story office building built in 1950",
+        "Seven surface parking spaces"
+      ],
+      "facts": [
+        {
+          "label": "Listing status",
+          "value": "Active"
+        },
+        {
+          "label": "Year built",
+          "value": "1950"
+        },
+        {
+          "label": "Building height",
+          "value": "1 story"
+        },
+        {
+          "label": "Surface parking",
+          "value": "7 spaces"
+        },
+        {
+          "label": "Building size",
+          "value": "2,964 SF"
+        }
+      ],
+      "latitude": 29.767439,
+      "longitude": -95.3721955,
+      "showOnMap": true,
+      "featured": true,
+      "spotlight": false,
+      "published": true,
+      "order": -1,
+      "bedrooms": "",
+      "bathrooms": "",
+      "seoTitle": "Washington Avenue Office for Lease | Houston, TX",
+      "seoDescription": "Approximately 1,000 SF of office space for lease at 1418–1420 Washington Ave, Houston, TX. View photos and contact Rick Gutierrez at XAG Properties."
+    },
+    {
       "showOnMap": true,
       "bathrooms": "",
       "facts": [],
@@ -19,10 +269,8 @@ export default {
         "nathaliah-naipaul"
       ],
       "gallery": [
-        "/assets/6999797bcbe26172.webp",
-        "/assets/223bd09b2609b505.webp",
-        "/assets/a5a4456c22d8899d.webp",
-        "/assets/0e779c26d920adf5.webp"
+        "/assets/pexels/retail-shopping-center.webp",
+        "/assets/pexels/retail-store-entrance.webp"
       ],
       "spotlight": false,
       "address": "6100 FM 359",
@@ -31,7 +279,7 @@ export default {
       "introduction": "Your next opportunity starts with the right location. Explore Richmond Retail Center, a retail property in Richmond, TX, with 2,400 SF available for lease.",
       "type": "Retail",
       "availability": "For Lease",
-      "image": "/assets/6999797bcbe26172.webp",
+      "image": "/assets/pexels/retail-shopping-center.webp",
       "seoTitle": "",
       "description": [
         "Whether you are planning your next business location or evaluating a long-term investment, Richmond Retail Center offers an opportunity to explore what comes next. Our team can help you consider how the property's location, scale, and intended use align with your plans.",
@@ -53,11 +301,12 @@ export default {
       "type": "Office",
       "availability": "For Lease",
       "price": "Upon request",
-      "image": "/assets/223bd09b2609b505.webp",
+      "image": "/assets/pexels/commercial-office-campus.webp",
       "gallery": [
-        "/assets/223bd09b2609b505.webp",
-        "/assets/a5a4456c22d8899d.webp",
-        "/assets/0e779c26d920adf5.webp"
+        "/assets/pexels/commercial-office-campus.webp",
+        "/assets/pexels/texas-office-exterior.webp",
+        "/assets/pexels/glass-office-architecture.webp",
+        "/assets/pexels/modern-office-interior.webp"
       ],
       "introduction": "Your next opportunity starts with the right location. Explore Katy Business Park, a office property in Katy, TX, with 8,500 SF available for lease.",
       "description": [
@@ -95,12 +344,10 @@ export default {
       "type": "Land",
       "availability": "For Sale",
       "price": "Upon request",
-      "image": "/assets/brand/2.png",
+      "image": "/assets/pexels/development-site.webp",
       "gallery": [
-        "/assets/brand/2.png",
-        "/assets/223bd09b2609b505.webp",
-        "/assets/a5a4456c22d8899d.webp",
-        "/assets/0e779c26d920adf5.webp"
+        "/assets/pexels/development-site.webp",
+        "/assets/pexels/land-development-aerial.webp"
       ],
       "introduction": "Your next opportunity starts with the right location. Explore Magnolia Development Site, a land property in Magnolia, TX, with 12.5 AC available for sale.",
       "description": [
@@ -138,11 +385,10 @@ export default {
       "type": "Retail",
       "availability": "For Lease",
       "price": "Upon request",
-      "image": "/assets/a5a4456c22d8899d.webp",
+      "image": "/assets/pexels/retail-store-entrance.webp",
       "gallery": [
-        "/assets/a5a4456c22d8899d.webp",
-        "/assets/223bd09b2609b505.webp",
-        "/assets/0e779c26d920adf5.webp"
+        "/assets/pexels/retail-store-entrance.webp",
+        "/assets/pexels/retail-shopping-center.webp"
       ],
       "introduction": "Your next opportunity starts with the right location. Explore Heights Marketplace, a retail property in Houston, TX, with 3,200 SF available for lease.",
       "description": [
@@ -180,11 +426,12 @@ export default {
       "type": "Office",
       "availability": "For Sale",
       "price": "Upon request",
-      "image": "/assets/223bd09b2609b505.webp",
+      "image": "/assets/pexels/texas-office-exterior.webp",
       "gallery": [
-        "/assets/223bd09b2609b505.webp",
-        "/assets/a5a4456c22d8899d.webp",
-        "/assets/0e779c26d920adf5.webp"
+        "/assets/pexels/texas-office-exterior.webp",
+        "/assets/pexels/commercial-office-campus.webp",
+        "/assets/pexels/glass-office-architecture.webp",
+        "/assets/pexels/modern-office-interior.webp"
       ],
       "introduction": "Your next opportunity starts with the right location. Explore Sugar Land Offices, a office property in Sugar Land, TX, with 5,600 SF available for sale.",
       "description": [
@@ -222,12 +469,10 @@ export default {
       "type": "Industrial",
       "availability": "For Lease",
       "price": "Upon request",
-      "image": "/assets/6999797bcbe26172.webp",
+      "image": "/assets/pexels/warehouse-exteriors.webp",
       "gallery": [
-        "/assets/6999797bcbe26172.webp",
-        "/assets/223bd09b2609b505.webp",
-        "/assets/a5a4456c22d8899d.webp",
-        "/assets/0e779c26d920adf5.webp"
+        "/assets/pexels/warehouse-exteriors.webp",
+        "/assets/pexels/industrial-property.webp"
       ],
       "introduction": "Your next opportunity starts with the right location. Explore Northwest Logistics Center, a industrial property in Houston, TX, with 24,000 SF available for lease.",
       "description": [
@@ -265,11 +510,12 @@ export default {
       "type": "Mixed Use",
       "availability": "For Sale",
       "price": "Upon request",
-      "image": "/assets/0e779c26d920adf5.webp",
+      "image": "/assets/pexels/glass-office-architecture.webp",
       "gallery": [
-        "/assets/0e779c26d920adf5.webp",
-        "/assets/223bd09b2609b505.webp",
-        "/assets/a5a4456c22d8899d.webp"
+        "/assets/pexels/glass-office-architecture.webp",
+        "/assets/pexels/commercial-office-campus.webp",
+        "/assets/pexels/retail-shopping-center.webp",
+        "/assets/pexels/retail-store-entrance.webp"
       ],
       "introduction": "Your next opportunity starts with the right location. Explore Cypress Crossing, a mixed use property in Cypress, TX, with 18,200 SF available for sale.",
       "description": [
@@ -307,12 +553,10 @@ export default {
       "type": "Land",
       "availability": "For Sale",
       "price": "Upon request",
-      "image": "/assets/brand/2.png",
+      "image": "/assets/pexels/land-development-aerial.webp",
       "gallery": [
-        "/assets/brand/2.png",
-        "/assets/223bd09b2609b505.webp",
-        "/assets/a5a4456c22d8899d.webp",
-        "/assets/0e779c26d920adf5.webp"
+        "/assets/pexels/land-development-aerial.webp",
+        "/assets/pexels/development-site.webp"
       ],
       "introduction": "Your next opportunity starts with the right location. Explore Pearland Commercial Land, a land property in Pearland, TX, with 4.8 AC available for sale.",
       "description": [
@@ -350,12 +594,12 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$945,000",
-      "image": "/assets/4a41118cc70d7678.webp",
+      "image": "/assets/pexels/modern-home-exterior.webp",
       "gallery": [
-        "/assets/4a41118cc70d7678.webp",
-        "/assets/34a8296b38457bf3.webp",
-        "/assets/376725f6f467a26c.webp",
-        "/assets/88de01a7fbfac8b7.webp"
+        "/assets/pexels/modern-home-exterior.webp",
+        "/assets/pexels/residential-living-space.webp",
+        "/assets/pexels/neutral-residential-interior.webp",
+        "/assets/pexels/garden-residence.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 327 South 48th Lane, a 3-bedroom property in Canyon Ride, NY 10476, offering 1,920 Sqft of space.",
       "description": [
@@ -394,12 +638,12 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$1,095,000",
-      "image": "/assets/173bee2b0a1614bb.webp",
+      "image": "/assets/pexels/brick-home-exterior.webp",
       "gallery": [
-        "/assets/173bee2b0a1614bb.webp",
-        "/assets/34a8296b38457bf3.webp",
-        "/assets/376725f6f467a26c.webp",
-        "/assets/88de01a7fbfac8b7.webp"
+        "/assets/pexels/brick-home-exterior.webp",
+        "/assets/pexels/residential-living-space.webp",
+        "/assets/pexels/neutral-residential-interior.webp",
+        "/assets/pexels/garden-residence.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 205 West 86th Street, a 4-bedroom property in Upper North Side, NY 10028, offering 2,540 Sqft of space.",
       "description": [
@@ -438,12 +682,11 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$1,375,000",
-      "image": "/assets/ab2688c15ff87e14.webp",
+      "image": "/assets/pexels/garden-residence.webp",
       "gallery": [
-        "/assets/ab2688c15ff87e14.webp",
-        "/assets/34a8296b38457bf3.webp",
-        "/assets/376725f6f467a26c.webp",
-        "/assets/88de01a7fbfac8b7.webp"
+        "/assets/pexels/garden-residence.webp",
+        "/assets/pexels/residential-living-space.webp",
+        "/assets/pexels/neutral-residential-interior.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 47 Bedford Avenue, a 4-bedroom property in Heritage Arch District, NY 11244, offering 2,350 Sqft of space.",
       "description": [
@@ -483,11 +726,11 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$1,295,000",
-      "image": "/assets/34a8296b38457bf3.webp",
+      "image": "/assets/pexels/residential-living-space.webp",
       "gallery": [
-        "/assets/34a8296b38457bf3.webp",
-        "/assets/376725f6f467a26c.webp",
-        "/assets/88de01a7fbfac8b7.webp"
+        "/assets/pexels/residential-living-space.webp",
+        "/assets/pexels/neutral-residential-interior.webp",
+        "/assets/pexels/garden-residence.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 15 Central Park West, a 3-bedroom property in Willow Park, NY 10267, offering 1,940 Sqft of space.",
       "description": [
@@ -526,11 +769,11 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$949,000",
-      "image": "/assets/376725f6f467a26c.webp",
+      "image": "/assets/pexels/neutral-residential-interior.webp",
       "gallery": [
-        "/assets/376725f6f467a26c.webp",
-        "/assets/34a8296b38457bf3.webp",
-        "/assets/88de01a7fbfac8b7.webp"
+        "/assets/pexels/neutral-residential-interior.webp",
+        "/assets/pexels/residential-living-space.webp",
+        "/assets/pexels/garden-residence.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 89 Perry Street, a 3-bedroom property in Heritage Arch District, NY 11244, offering 1,850 Sqft of space.",
       "description": [
@@ -569,12 +812,12 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$1,199,000",
-      "image": "/assets/6999797bcbe26172.webp",
+      "image": "/assets/pexels/commercial-office-campus.webp",
       "gallery": [
-        "/assets/6999797bcbe26172.webp",
-        "/assets/34a8296b38457bf3.webp",
-        "/assets/376725f6f467a26c.webp",
-        "/assets/88de01a7fbfac8b7.webp"
+        "/assets/pexels/commercial-office-campus.webp",
+        "/assets/pexels/residential-living-space.webp",
+        "/assets/pexels/neutral-residential-interior.webp",
+        "/assets/pexels/garden-residence.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 240 East 74th Street, a 3-bedroom property in Whitestone, NY 10044, offering 980 Sqft of space.",
       "description": [
@@ -614,12 +857,12 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$1,525,000",
-      "image": "/assets/4b30776e9e3da182.webp",
+      "image": "/assets/pexels/glass-office-architecture.webp",
       "gallery": [
-        "/assets/4b30776e9e3da182.webp",
-        "/assets/34a8296b38457bf3.webp",
-        "/assets/376725f6f467a26c.webp",
-        "/assets/88de01a7fbfac8b7.webp"
+        "/assets/pexels/glass-office-architecture.webp",
+        "/assets/pexels/residential-living-space.webp",
+        "/assets/pexels/neutral-residential-interior.webp",
+        "/assets/pexels/garden-residence.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 12 Wall Street, a 3-bedroom property in Upper North Side, NY 10028, offering 2,400 Sqft of space.",
       "description": [
@@ -658,11 +901,12 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$1,599,000",
-      "image": "/assets/88de01a7fbfac8b7.webp",
+      "image": "/assets/pexels/landscaped-residence.webp",
       "gallery": [
-        "/assets/88de01a7fbfac8b7.webp",
-        "/assets/34a8296b38457bf3.webp",
-        "/assets/376725f6f467a26c.webp"
+        "/assets/pexels/landscaped-residence.webp",
+        "/assets/pexels/residential-living-space.webp",
+        "/assets/pexels/neutral-residential-interior.webp",
+        "/assets/pexels/garden-residence.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 410 West 23rd Street, a 4-bedroom property in Whitestone, NY 10044, offering 2,100 Sqft of space.",
       "description": [
@@ -701,12 +945,11 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$1,749,000",
-      "image": "/assets/25d46eac984644d6.webp",
+      "image": "/assets/pexels/garden-residence.webp",
       "gallery": [
-        "/assets/25d46eac984644d6.webp",
-        "/assets/34a8296b38457bf3.webp",
-        "/assets/376725f6f467a26c.webp",
-        "/assets/88de01a7fbfac8b7.webp"
+        "/assets/pexels/garden-residence.webp",
+        "/assets/pexels/residential-living-space.webp",
+        "/assets/pexels/neutral-residential-interior.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 501 West 110th Street, a 2-bedroom property in Canyon Ride, NY 10476, offering 520 Sqft of space.",
       "description": [
@@ -744,12 +987,12 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$1,825,000",
-      "image": "/assets/0f71528b95fdb71f.webp",
+      "image": "/assets/pexels/modern-home-exterior.webp",
       "gallery": [
-        "/assets/0f71528b95fdb71f.webp",
-        "/assets/34a8296b38457bf3.webp",
-        "/assets/376725f6f467a26c.webp",
-        "/assets/88de01a7fbfac8b7.webp"
+        "/assets/pexels/modern-home-exterior.webp",
+        "/assets/pexels/residential-living-space.webp",
+        "/assets/pexels/neutral-residential-interior.webp",
+        "/assets/pexels/garden-residence.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 28 Greenwich Street, a 4-bedroom property in Heritage Arch District, NY 11244, offering 2,560 Sqft of space.",
       "description": [
@@ -785,8 +1028,8 @@ export default {
       "title": "2026 Housing Market Outlook: What Every Buyer Should Know",
       "category": "Market Insights",
       "excerpt": "A thoughtful starting point for understanding property choices, comparing locations, and preparing for your next purchase.",
-      "image": "/assets/b993888ddb3163b1.webp",
-      "imageAlt": "Modern architecture with vertical screens and landscaped surroundings",
+      "image": "/assets/pexels/texas-office-exterior.webp",
+      "imageAlt": "Modern office building with reflective glass facades",
       "authorSlug": "nathaliah-naipaul",
       "sections": [
         {
@@ -834,8 +1077,8 @@ export default {
       "title": "7 Questions to Ask Before Purchasing Your Next Home",
       "category": "Buying Guide",
       "excerpt": "Seven practical questions to help you move from an appealing listing to a well-considered property decision.",
-      "image": "/assets/87a685c863640aff.webp",
-      "imageAlt": "A contemporary interior with warm materials and natural light",
+      "image": "/assets/pexels/property-advisory-meeting.webp",
+      "imageAlt": "Professionals discussing documents during an advisory meeting",
       "authorSlug": "rick-gutierrez",
       "sections": [
         {
@@ -886,8 +1129,8 @@ export default {
       "title": "How to Increase Your Home's Value Before Listing",
       "category": "Seller Tips",
       "excerpt": "A practical guide to presentation, preparation, and the information that helps a property make a clear first impression.",
-      "image": "/assets/a26b0ba704f6f38d.webp",
-      "imageAlt": "A quiet architectural courtyard with planting and natural materials",
+      "image": "/assets/pexels/residential-living-space.webp",
+      "imageAlt": "Modern residential living room with natural materials",
       "authorSlug": "neha-abassi",
       "sections": [
         {
@@ -935,8 +1178,8 @@ export default {
       "title": "The Best Family-Friendly Communities to Watch This Year",
       "category": "Neighborhood Guide",
       "excerpt": "How to look beyond a neighborhood's first impression and compare the everyday details that matter to your household.",
-      "image": "/assets/a76574da12eb8145.webp",
-      "imageAlt": "Sunlit architectural facade with a warm geometric pattern",
+      "image": "/assets/pexels/landscaped-residence.webp",
+      "imageAlt": "Contemporary residence with landscaped grounds",
       "authorSlug": "reena-punjabi",
       "sections": [
         {
@@ -984,8 +1227,8 @@ export default {
       "title": "Mortgage Pre-Approval: Why It Matters More Than Ever",
       "category": "Buying Guide",
       "excerpt": "Why an early conversation with your financing provider can make a property brief clearer and a search more focused.",
-      "image": "/assets/85aba6a2e7a20a32.webp",
-      "imageAlt": "A calm contemporary interior with warm architectural lighting",
+      "image": "/assets/pexels/investment-documents.webp",
+      "imageAlt": "Business professionals reviewing investment documents",
       "authorSlug": "nathaliah-naipaul",
       "sections": [
         {

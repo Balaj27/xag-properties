@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { ActionLink } from "@/components/ui/action";
 import type { Service } from "@/data/services";
@@ -103,14 +104,14 @@ export function ServicesShowcase({
             <span className={styles.eyebrow}>Services</span>
             <nav aria-label="Services" className={styles.links}>
               {services.map((service) => (
-                <a
+                <Link
                   key={service.id}
-                  href={`#${service.id}`}
+                  href={`/services/${service.id}`}
                   aria-current={active === service.id ? "location" : undefined}
                   data-service-link={service.id}
                 >
                   {service.label}
-                </a>
+                </Link>
               ))}
             </nav>
           </aside>
@@ -124,7 +125,11 @@ export function ServicesShowcase({
                 className={styles.card}
                 aria-labelledby={`${service.id}-heading`}
               >
-                <div className={styles.image}>
+                <Link
+                  className={styles.image}
+                  href={`/services/${service.id}`}
+                  aria-label={`Explore ${service.title}`}
+                >
                   <Image
                     src={service.image}
                     alt={service.imageAlt}
@@ -132,11 +137,17 @@ export function ServicesShowcase({
                     height={720}
                     sizes="(max-width: 767px) calc(100vw - 40px), 58vw"
                   />
-                </div>
+                </Link>
                 <div className={styles.body}>
-                  <h3 id={`${service.id}-heading`}>{service.title}</h3>
+                  <h3 id={`${service.id}-heading`}>
+                    <Link href={`/services/${service.id}`}>
+                      {service.title}
+                    </Link>
+                  </h3>
                   <p>{service.description}</p>
-                  <ActionLink href="/contact">{service.action}</ActionLink>
+                  <ActionLink href={`/services/${service.id}`}>
+                    Learn more
+                  </ActionLink>
                 </div>
               </article>
             ))}

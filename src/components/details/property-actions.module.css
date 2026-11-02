@@ -1,0 +1,192 @@
+.shareButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border: 0;
+  background: transparent;
+  color: var(--xag-navy);
+  font-size: 13px;
+  cursor: pointer;
+}
+.shareButton:hover {
+  color: var(--xag-blue);
+}
+.dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(520px, calc(100vw - 40px));
+  max-height: calc(100dvh - 40px);
+  overflow: auto;
+  padding: 36px;
+  border: 0;
+  border-radius: 12px;
+  color: var(--xag-navy);
+  background: #fff;
+  box-shadow: 0 24px 80px #0b153240;
+}
+.dialog::backdrop {
+  background: #0b1532a6;
+}
+.dialog h2 {
+  font:
+    400 34px/1.15 "Sentient",
+    Georgia,
+    serif;
+  letter-spacing: -0.03em;
+  margin: 8px 0 14px;
+}
+.dialog > p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--xag-muted);
+  margin: 0;
+  padding-right: 12px;
+}
+.close {
+  position: absolute;
+  right: 12px;
+  top: 10px;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font-size: 28px;
+}
+.options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 36px 0 8px;
+}
+.options a,
+.options button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 0;
+  text-align: center;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  text-decoration: none;
+  font:
+    400 18px/1.4 "Sentient",
+    Georgia,
+    serif;
+}
+.options a:hover,
+.options button:hover {
+  color: var(--xag-blue);
+}
+.optionIcon {
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.whatsapp {
+  background: #20cc63;
+}
+.email {
+  background: #4b5563;
+}
+.copy {
+  background: var(--xag-navy);
+}
+.options :is(a, button):hover .optionIcon {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px #1b1f4b25;
+}
+.linkLabel {
+  display: grid;
+  gap: 10px;
+  font-size: 12px;
+}
+.linkLabel input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d9ddeb;
+  background: #fff;
+  color: var(--xag-muted);
+  font-size: 12px;
+}
+.dialog .notice {
+  min-height: 22px;
+  margin-bottom: 0;
+  color: var(--xag-blue);
+  text-align: center;
+  font-size: 12px;
+  margin-top: 14px;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.form label {
+  margin-bottom: 9px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.form input,
+.form textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #d4d9e5;
+  border-radius: 0;
+  padding: 12px;
+  color: var(--xag-navy);
+  background: #fff;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+.form textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+.help {
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--xag-muted);
+  margin: 0 0 18px;
+  overflow-wrap: anywhere;
+}
+.help a {
+  color: var(--xag-blue);
+}
+@media (max-width: 767px) {
+  .dialog {
+    padding: 28px 24px;
+  }
+  .dialog h2 {
+    font-size: 29px;
+    padding-right: 10px;
+  }
+  .optionIcon {
+    width: 56px;
+    height: 56px;
+  }
+  .options a,
+  .options button {
+    font-size: 15px;
+    white-space: nowrap;
+  }
+  .form input,
+  .form textarea {
+    font-size: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .optionIcon {
+    transition: none;
+  }
+}

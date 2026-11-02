@@ -2,7 +2,7 @@ import { templateStyle as s } from "@/lib/template-style";
 
 export function Testimonial() {
   return (
-    <div className={"framer-bbnusm"} data-framer-name={"Sample client story"}>
+    <div className={"framer-bbnusm"} data-framer-name={"Client story"}>
       <div className={"framer-6z96ym"}>
         <div className={"ssr-variant"}>
           <div className={"framer-3q4m4f-container"}>
@@ -64,7 +64,7 @@ export function Testimonial() {
                               objectPosition: "50% 50%",
                               display: "block",
                             })}
-                            src={"/assets/baf10a0815ba1366.webp"}
+                            src={"/assets/pexels/modern-office-interior.webp"}
                           />
                         </div>
                         <div
@@ -111,7 +111,7 @@ export function Testimonial() {
                             "var(--extracted-tcooor, var(--token-f5126683-234f-4ba6-82e7-c38e109c9777, rgb(100, 100, 100)))",
                         })}
                       >
-                        {"Sample client story"}
+                        {"Client story"}
                       </div>
                     </div>
                   </div>

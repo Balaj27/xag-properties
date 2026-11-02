@@ -17,11 +17,10 @@
     "anisa-shariff"
   ],
   "gallery": [
-    "/assets/4b30776e9e3da182.webp",
-    "/assets/34a8296b38457bf3.webp",
-    "/assets/376725f6f467a26c.webp",
-    "/assets/88de01a7fbfac8b7.webp",
-    "/uploads/aria-office.jpeg"
+    "/assets/pexels/glass-office-architecture.webp",
+    "/assets/pexels/residential-living-space.webp",
+    "/assets/pexels/neutral-residential-interior.webp",
+    "/assets/pexels/garden-residence.webp"
   ],
   "spotlight": false,
   "address": "12 Wall Street",
@@ -30,7 +29,7 @@
   "introduction": "A place to imagine your next chapter. Discover 12 Wall Street, a 3-bedroom property in Upper North Side, NY 10028, offering 2,400 Sqft of space.",
   "type": "Residential",
   "availability": "For Sale",
-  "image": "/assets/4b30776e9e3da182.webp",
+  "image": "/assets/pexels/glass-office-architecture.webp",
   "seoTitle": "",
   "description": [
     "Finding the right property starts with understanding how you want to live. Consider the setting, the space, and the possibilities, then explore the details with a team that takes the time to understand what matters to you.",

@@ -1,11 +1,13 @@
 "use client";
+import { ArrowIcon } from "@/components/ui/arrow-icon";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Image, { getImageProps } from "next/image";
 import Link from "next/link";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 import type { MapListing } from "@/data/map-listings";
+import { hasValidCoordinates } from "@/data/map-types";
 import styles from "./property-explorer.module.css";
 
 type Props = {
@@ -17,12 +19,16 @@ type Props = {
 };
 
 export default function PropertyMap({
-  listings,
+  listings: allListings,
   selectedId,
   hoveredId,
   onSelect,
   onClose,
 }: Props) {
+  const listings = useMemo(
+    () => allListings.filter(hasValidCoordinates),
+    [allListings],
+  );
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<L.Map | null>(null);
   const markers = useRef(new Map<string, L.Marker>());
@@ -71,6 +77,7 @@ export default function PropertyMap({
     markers.current.forEach((marker) => marker.remove());
     markers.current.clear();
     listings.forEach((listing) => {
+      if (!hasValidCoordinates(listing)) return;
       const photoPin = document.createElement("span");
       photoPin.className = styles.pin;
       const photo = document.createElement("img");
@@ -168,7 +175,7 @@ export default function PropertyMap({
       />
       <div className={styles.mapHeading}>
         <span className={styles.mapIcon} aria-hidden="true">
-          ↗
+          <ArrowIcon />
         </span>
         <div>
           <strong>Greater Houston</strong>
@@ -214,7 +221,10 @@ export default function PropertyMap({
               {selected.address}, {selected.city}
             </p>
             <Link href={`/properties/${selected.id}`}>
-              View property <span aria-hidden="true">↗</span>
+              View property{" "}
+              <span aria-hidden="true">
+                <ArrowIcon />
+              </span>
             </Link>
           </div>
         </div>

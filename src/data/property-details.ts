@@ -12,6 +12,7 @@ export type PropertyDetail = {
   gallery: string[];
   brochureUrl?: string;
   brokerSlug: string;
+  brokerSlugs: string[];
   introduction: string;
   description: string[];
   highlights: string[];

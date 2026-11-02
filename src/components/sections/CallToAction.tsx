@@ -56,7 +56,11 @@ export function CallToAction() {
                   alt={""}
                   loading={"lazy"}
                   decoding={"async"}
-                  src={"/assets/brand/2.png"}
+                  src={"/assets/pexels/glass-office-architecture.webp"}
+                  srcSet={
+                    "/assets/pexels/glass-office-architecture-small.webp 640w, /assets/pexels/glass-office-architecture.webp 1800w"
+                  }
+                  sizes="100vw"
 
                   style={s({
                     position: "absolute",

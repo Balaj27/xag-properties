@@ -1,0 +1,63 @@
+{
+  "slug": "warehouses-at-huffman",
+  "title": "Warehouses at Huffman",
+  "address": "FM 2100",
+  "city": "Huffman, TX",
+  "area": "24,000 SF",
+  "type": "Industrial",
+  "availability": "For Lease",
+  "price": "Upon request",
+  "image": "/assets/properties/warehouses-at-huffman/proposed-exterior.png",
+  "gallery": [
+    "/assets/properties/warehouses-at-huffman/proposed-exterior.png"
+  ],
+  "brochureUrl": "",
+  "sourceBrochureUrl": "https://images1.loopnet.com/d2/b4GFaAcA2RYZnSzFFZ8oclb896b2JTZzoJLHGIYOzho/27830%20FM%202100%20Huffman%20%20Brochure%20Multipage.pdf",
+  "brokerSlugs": [
+    "rick-gutierrez",
+    "neha-abassi"
+  ],
+  "introduction": "24,000 SF industrial/flex pre-leasing opportunity with FM 2100 frontage in Huffman, designed to combine functional back-of-house space with a visible storefront presence.",
+  "description": [
+    "Warehouses at Huffman is a proposed industrial/flex project along FM 2100 in the Lake Houston area. Designed for businesses seeking customer-facing space alongside operational space, the project is intended to accommodate service-oriented, medical, and light industrial users.",
+    "The site is planned with visibility, convenient access, and ample parking to support both customers and daily operations. Its Huffman location positions the project to serve surrounding residential communities and the expanding east-northeast Houston market.",
+    "Contact Rick Gutierrez or Neha Abassi for suite sizes, pre-leasing terms, proposed configurations, permitted uses, and the development timeline. The exterior image is an architectural rendering of the proposed project."
+  ],
+  "highlights": [
+    "24,000 SF industrial/flex opportunity",
+    "Pre-leasing industrial/flex opportunity",
+    "FM 2100 frontage in Huffman",
+    "Storefront presence with functional operational space",
+    "Planned parking and convenient access",
+    "Designed for service-oriented, medical, and light industrial users"
+  ],
+  "facts": [
+    {
+      "label": "Property subtype",
+      "value": "Industrial / Flex"
+    },
+    {
+      "label": "Leasing stage",
+      "value": "Pre-leasing"
+    },
+    {
+      "label": "Proposed uses",
+      "value": "Service, medical & light industrial"
+    },
+    {
+      "label": "Project imagery",
+      "value": "Architectural rendering"
+    }
+  ],
+  "latitude": 30.0360935,
+  "longitude": -95.0902288,
+  "showOnMap": true,
+  "featured": true,
+  "spotlight": false,
+  "published": true,
+  "order": -1,
+  "bedrooms": "",
+  "bathrooms": "",
+  "seoTitle": "Warehouses at Huffman | Industrial & Flex Space for Lease",
+  "seoDescription": "Explore a 24,000 SF industrial and flex pre-leasing opportunity on FM 2100 in Huffman, TX. Contact Rick Gutierrez and Neha Abassi at XAG Properties."
+}

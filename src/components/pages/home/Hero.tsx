@@ -149,9 +149,15 @@ export function Hero() {
                         })}
                       >
                         <img
-                          src={"/assets/brand/2.png"}
+                          src={"/assets/pexels/texas-office-exterior.webp"}
+                          srcSet={
+                            "/assets/pexels/texas-office-exterior-small.webp 640w, /assets/pexels/texas-office-exterior.webp 1800w"
+                          }
+                          sizes="100vw"
 
-                          alt={"Commercial development and construction"}
+                          alt={
+                            "Modern commercial office building with reflective glass facades"
+                          }
                           fetchPriority={"high"}
                           decoding={"async"}
                           style={s({

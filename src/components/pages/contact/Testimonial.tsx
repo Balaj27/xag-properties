@@ -70,9 +70,11 @@ export function Testimonial() {
                               objectPosition: "50% 50%",
                               display: "block",
                             })}
-                            src={"/assets/0bd9642f2b9304c1.webp"}
+                            src={
+                              "/assets/pexels/neutral-residential-interior.webp"
+                            }
                             srcSet={
-                              "/assets/b78360a7b6c6e37a.webp 512w,/assets/e8fcd1246aa80f49.webp 1024w,/assets/0bd9642f2b9304c1.webp 1600w"
+                              "/assets/pexels/neutral-residential-interior-small.webp 640w,/assets/pexels/neutral-residential-interior.webp 1800w"
                             }
                           />
                         </div>

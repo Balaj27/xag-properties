@@ -5,6 +5,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { BrandLogo } from "@/components/ui/brand-logo";
+import { services } from "@/data/services";
+import { brand } from "@/lib/brand";
 
 const links = [
   ["Home", "/"],
@@ -19,6 +21,7 @@ export function SiteHeader({ light = false }: { light?: boolean }) {
   const pathname = usePathname();
   const toggleRef = useRef<HTMLButtonElement>(null);
   const navRef = useRef<HTMLElement>(null);
+  const mobileLinks = [...links, ["Contact", "/contact"]] as const;
 
   useEffect(() => {
     setOpen(false);
@@ -57,14 +60,25 @@ export function SiteHeader({ light = false }: { light?: boolean }) {
     };
   }, [open]);
 
+  useEffect(() => {
+    const desktop = window.matchMedia("(min-width: 1024px)");
+    const closeOnDesktop = () => {
+      if (desktop.matches) setOpen(false);
+    };
+    desktop.addEventListener("change", closeOnDesktop);
+    return () => desktop.removeEventListener("change", closeOnDesktop);
+  }, []);
+
   return (
-    <header className={`site-header ${light ? "site-header--light" : ""}`}>
+    <header
+      className={`site-header ${light ? "site-header--light" : ""} ${open ? "site-header--menu-open" : ""}`}
+    >
       <a className="skip-link" href="#main-content">
         Skip to content
       </a>
       <div className="site-header__inner">
         <Link href="/" aria-label="XAG Properties home" className="site-logo">
-          <BrandLogo light={!light} priority />
+          <BrandLogo light={open || !light} priority />
         </Link>
         <nav className="desktop-nav" aria-label="Main navigation">
           {links.slice(1).map(([label, href]) => (
@@ -99,30 +113,70 @@ export function SiteHeader({ light = false }: { light?: boolean }) {
           </button>
         </div>
       </div>
-      {open && (
-        <nav
-          ref={navRef}
-          id="mobile-navigation"
-          className="mobile-nav"
-          aria-label="Mobile navigation"
-        >
-          {links.map(([label, href]) => (
-            <Link
-              key={href}
-              href={href}
-              onClick={() => setOpen(false)}
-              aria-current={
-                pathname === href ||
-                (href !== "/" && pathname.startsWith(href + "/"))
-                  ? "page"
-                  : undefined
-              }
+      <nav
+        ref={navRef}
+        id="mobile-navigation"
+        className="mobile-nav"
+        aria-label="Mobile navigation"
+        aria-hidden={!open}
+        inert={!open}
+        data-open={open}
+      >
+        <div className="mobile-nav__columns">
+          <div className="mobile-nav__company">
+            <span className="mobile-nav__eyebrow">Company</span>
+            {mobileLinks.map(([label, href]) => (
+              <Link
+                key={href}
+                href={href}
+                onClick={() => setOpen(false)}
+                aria-current={
+                  pathname === href ||
+                  (href !== "/" && pathname.startsWith(href + "/"))
+                    ? "page"
+                    : undefined
+                }
+              >
+                {label}
+              </Link>
+            ))}
+          </div>
+          <div className="mobile-nav__services">
+            <span className="mobile-nav__eyebrow">Services</span>
+            {services.map((service) => (
+              <Link
+                key={service.id}
+                href={`/services/${service.id}`}
+                onClick={() => setOpen(false)}
+                aria-current={
+                  pathname === `/services/${service.id}` ? "page" : undefined
+                }
+              >
+                {service.title}
+              </Link>
+            ))}
+          </div>
+        </div>
+        <div className="mobile-nav__details">
+          <div>
+            <h2>Contact</h2>
+            <a href={`mailto:${brand.email}`}>{brand.email}</a>
+            <a href={brand.phoneHref}>{brand.phone}</a>
+          </div>
+          <div>
+            <h2>Office</h2>
+            <a
+              href={brand.address.mapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
             >
-              {label}
-            </Link>
-          ))}
-        </nav>
-      )}
+              {brand.address.street}
+              <br />
+              {brand.address.locality}
+            </a>
+          </div>
+        </div>
+      </nav>
     </header>
   );
 }

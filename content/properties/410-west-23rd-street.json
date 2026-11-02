@@ -7,11 +7,12 @@
   "type": "Residential",
   "availability": "For Sale",
   "price": "$1,599,000",
-  "image": "/assets/88de01a7fbfac8b7.webp",
+  "image": "/assets/pexels/landscaped-residence.webp",
   "gallery": [
-    "/assets/88de01a7fbfac8b7.webp",
-    "/assets/34a8296b38457bf3.webp",
-    "/assets/376725f6f467a26c.webp"
+    "/assets/pexels/landscaped-residence.webp",
+    "/assets/pexels/residential-living-space.webp",
+    "/assets/pexels/neutral-residential-interior.webp",
+    "/assets/pexels/garden-residence.webp"
   ],
   "introduction": "A place to imagine your next chapter. Discover 410 West 23rd Street, a 4-bedroom property in Whitestone, NY 10044, offering 2,100 Sqft of space.",
   "description": [

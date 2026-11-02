@@ -1,4 +1,3 @@
-import { useId } from "react";
 import { brand } from "@/lib/brand";
 import styles from "./social-links.module.css";
 
@@ -7,75 +6,36 @@ function SocialIcon({
 }: {
   name: (typeof brand.socials)[number]["icon"];
 }) {
-  const gradientId = useId();
   return (
     <svg
       width="24"
       height="24"
       viewBox="0 0 24 24"
       fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      strokeLinecap="round"
+      strokeLinejoin="round"
       aria-hidden="true"
     >
       {name === "instagram" ? (
         <>
-          <defs>
-            <linearGradient
-              id={gradientId}
-              x1="1"
-              y1="23"
-              x2="23"
-              y2="1"
-              gradientUnits="userSpaceOnUse"
-            >
-              <stop stopColor="#FEDA75" />
-              <stop offset=".25" stopColor="#FA7E1E" />
-              <stop offset=".5" stopColor="#D62976" />
-              <stop offset=".75" stopColor="#962FBF" />
-              <stop offset="1" stopColor="#4F5BD5" />
-            </linearGradient>
-          </defs>
-          <rect
-            x="1"
-            y="1"
-            width="22"
-            height="22"
-            rx="6"
-            fill={`url(#${gradientId})`}
-          />
-          <rect
-            x="5"
-            y="5"
-            width="14"
-            height="14"
-            rx="4"
-            stroke="white"
-            strokeWidth="1.6"
-          />
-          <circle cx="12" cy="12" r="3.5" stroke="white" strokeWidth="1.6" />
-          <circle cx="17" cy="7" r="1" fill="white" />
+          <rect x="3" y="3" width="18" height="18" rx="5" />
+          <circle cx="12" cy="12" r="4" />
+          <path d="M17.5 6.5h.01" strokeWidth="2.5" />
         </>
       ) : name === "linkedin" ? (
         <>
-          <rect x="1" y="1" width="22" height="22" rx="2.5" fill="#0A66C2" />
-          <path
-            d="M7 10v8M11 18v-8m0 3c0-4 6-4 6 0v5"
-            stroke="white"
-            strokeWidth="2"
-          />
-          <circle cx="7" cy="6.5" r="1.3" fill="white" />
+          <rect x="3" y="3" width="18" height="18" rx="2" />
+          <path d="M7.5 10v7M11 17v-7m0 3c0-4 5.5-4 5.5 0v4M7.5 7h.01" />
         </>
       ) : (
-        <>
-          <circle cx="12" cy="12" r="11" fill="#1877F2" />
-          <path
-            d="M13.8 23v-9h3l.5-3h-3.5V9c0-1 .4-1.5 1.8-1.5H18V4.7A25 25 0 0 0 15 4c-3 0-5 1.8-5 5v2H7v3h3v9h3.8Z"
-            fill="white"
-          />
-        </>
+        <path d="M14 21v-8h3l.5-4H14V7c0-1 .5-1.5 1.5-1.5H18V2.2C17.3 2.1 16.2 2 15 2c-3 0-5 1.8-5 5v2H7v4h3v8h4Z" />
       )}
     </svg>
   );
 }
+
 export function SocialLinks({
   iconsOnly = false,
   links = brand.socials,

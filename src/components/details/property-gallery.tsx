@@ -1,4 +1,5 @@
 "use client";
+import { ArrowIcon } from "@/components/ui/arrow-icon";
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
@@ -77,7 +78,7 @@ export function PropertyGallery({
               disabled={!canBack}
               onClick={() => scroll(-1)}
             >
-              ←
+              <ArrowIcon direction="left" />
             </button>
             <button
               type="button"
@@ -85,7 +86,7 @@ export function PropertyGallery({
               disabled={!canNext}
               onClick={() => scroll(1)}
             >
-              →
+              <ArrowIcon direction="right" />
             </button>
           </div>
         </div>
@@ -109,7 +110,9 @@ export function PropertyGallery({
                 height={1000}
                 sizes="(max-width:767px) 80vw, 33vw"
               />
-              <span aria-hidden="true">↗</span>
+              <span aria-hidden="true">
+                <ArrowIcon />
+              </span>
             </button>
           ))}
         </div>
@@ -155,7 +158,7 @@ export function PropertyGallery({
                 aria-label="Previous photo"
                 onClick={() => next(-1)}
               >
-                ←
+                <ArrowIcon direction="left" />
               </button>
               <Image
                 src={images[active]}
@@ -169,7 +172,7 @@ export function PropertyGallery({
                 aria-label="Next photo"
                 onClick={() => next(1)}
               >
-                →
+                <ArrowIcon direction="right" />
               </button>
             </div>
           </>

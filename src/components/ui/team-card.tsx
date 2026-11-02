@@ -1,3 +1,4 @@
+import { ArrowIcon } from "@/components/ui/arrow-icon";
 import Image from "next/image";
 import Link from "next/link";
 import { team } from "@/data/team";
@@ -27,7 +28,7 @@ export function TeamCard({ person }: { person: TeamMember }) {
             <p>{person.role}</p>
           </div>
           <span className="xag-team-arrow" aria-hidden="true">
-            ↗
+            <ArrowIcon />
           </span>
         </div>
       </Link>

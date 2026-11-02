@@ -1,0 +1,65 @@
+{
+  "slug": "washington-avenue-office",
+  "title": "Washington Avenue Office",
+  "address": "1418–1420 Washington Ave",
+  "city": "Houston, TX 77002",
+  "area": "Approx. 1,000 SF",
+  "type": "Office",
+  "availability": "For Lease",
+  "price": "Upon request",
+  "image": "/assets/properties/washington-avenue-office/site-aerial.png",
+  "gallery": [
+    "/assets/properties/washington-avenue-office/site-aerial.png",
+    "/assets/properties/washington-avenue-office/availability-aerial.png",
+    "/assets/properties/washington-avenue-office/location-aerial.png"
+  ],
+  "brochureUrl": "",
+  "sourceBrochureUrl": "https://images1.loopnet.com/d2/7YUIQRKTUu-gC68abfxBtbw3-YkUnGVp__mKQLHpD4c/WashingtonAvenueOffice.pdf",
+  "brokerSlugs": [
+    "rick-gutierrez"
+  ],
+  "introduction": "Approximately 1,000 SF of office space is available for lease at 1418–1420 Washington Avenue in Houston, within a single-story building totaling 2,964 SF.",
+  "description": [
+    "Located at Washington Avenue and Houston Avenue, this office property offers a central Houston address near downtown. Built in 1950, the single-story building totals 2,964 SF and has seven surface parking spaces.",
+    "Approximately 1,000 SF is available for lease within the property. Contact Rick Gutierrez for the current lease rate, layout details, and viewing arrangements."
+  ],
+  "highlights": [
+    "Approximately 1,000 SF of office space available for lease",
+    "Washington Avenue and Houston Avenue location",
+    "Single-story office building built in 1950",
+    "Seven surface parking spaces"
+  ],
+  "facts": [
+    {
+      "label": "Listing status",
+      "value": "Active"
+    },
+    {
+      "label": "Year built",
+      "value": "1950"
+    },
+    {
+      "label": "Building height",
+      "value": "1 story"
+    },
+    {
+      "label": "Surface parking",
+      "value": "7 spaces"
+    },
+    {
+      "label": "Building size",
+      "value": "2,964 SF"
+    }
+  ],
+  "latitude": 29.767439,
+  "longitude": -95.3721955,
+  "showOnMap": true,
+  "featured": true,
+  "spotlight": false,
+  "published": true,
+  "order": -1,
+  "bedrooms": "",
+  "bathrooms": "",
+  "seoTitle": "Washington Avenue Office for Lease | Houston, TX",
+  "seoDescription": "Approximately 1,000 SF of office space for lease at 1418–1420 Washington Ave, Houston, TX. View photos and contact Rick Gutierrez at XAG Properties."
+}

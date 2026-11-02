@@ -1,5 +1,7 @@
+import { ArrowIcon } from "@/components/ui/arrow-icon";
 import { ActionLink } from "@/components/ui/action";
 import { ReviewRail } from "@/components/ui/review-rail";
+import Image from "next/image";
 import { googleReviewsUrl, googleReviewProfile } from "@/data/google-reviews";
 import reviews from "@/data/google-reviews.json";
 import styles from "./testimonials.module.css";
@@ -91,7 +93,13 @@ export function Testimonials() {
         <div className={styles.summary}>
           <div className={styles.profile}>
             <span className={styles.businessIcon} aria-hidden="true">
-              XAG
+              <Image
+                src="/assets/brand/xag-group-reviews.png"
+                alt="XAG Group"
+                width={360}
+                height={224}
+                sizes="96px"
+              />
             </span>
             <div>
               <h3>{googleReviewProfile.name}</h3>
@@ -103,13 +111,6 @@ export function Testimonials() {
               <strong>{googleReviewProfile.rating.toFixed(1)}</strong>
               <Stars rating={googleReviewProfile.rating} />
             </div>
-            <a
-              href={googleReviewsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Based on all {googleReviewProfile.totalReviews} Google reviews
-            </a>
           </div>
         </div>
         <ReviewRail>
@@ -181,7 +182,10 @@ export function Testimonials() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Read on Google <span aria-hidden="true">↗</span>
+                Read on Google{" "}
+                <span aria-hidden="true">
+                  <ArrowIcon />
+                </span>
               </a>
             </article>
           ))}

@@ -1,4 +1,5 @@
 "use client";
+import { ArrowIcon } from "@/components/ui/arrow-icon";
 
 import { useMemo, useRef, useState } from "react";
 import dynamic from "next/dynamic";
@@ -6,6 +7,7 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   listingTypes,
+  hasValidCoordinates,
   type ListingType,
   type MapListing,
 } from "@/data/map-types";
@@ -39,6 +41,10 @@ export function PropertyExplorer({
   const activeId = listings.some((listing) => listing.id === selectedId)
     ? selectedId
     : null;
+  const pinnedListings = useMemo(
+    () => listings.filter(hasValidCoordinates),
+    [listings],
+  );
 
   function selectFromMap(id: string) {
     setSelectedId(id);
@@ -105,7 +111,7 @@ export function PropertyExplorer({
         <div className={styles.workspace}>
           <div className={styles.mapPanel}>
             <PropertyMap
-              listings={listings}
+              listings={pinnedListings}
               selectedId={activeId}
               hoveredId={hoveredId}
               onSelect={selectFromMap}
@@ -177,7 +183,10 @@ export function PropertyExplorer({
                     </div>
                   </div>
                   <span className={styles.enquire} aria-hidden="true">
-                    View property <span aria-hidden="true">↗</span>
+                    View property{" "}
+                    <span aria-hidden="true">
+                      <ArrowIcon />
+                    </span>
                   </span>
                 </Link>
               ))}

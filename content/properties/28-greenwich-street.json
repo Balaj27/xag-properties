@@ -7,12 +7,12 @@
   "type": "Residential",
   "availability": "For Sale",
   "price": "$1,825,000",
-  "image": "/assets/0f71528b95fdb71f.webp",
+  "image": "/assets/pexels/modern-home-exterior.webp",
   "gallery": [
-    "/assets/0f71528b95fdb71f.webp",
-    "/assets/34a8296b38457bf3.webp",
-    "/assets/376725f6f467a26c.webp",
-    "/assets/88de01a7fbfac8b7.webp"
+    "/assets/pexels/modern-home-exterior.webp",
+    "/assets/pexels/residential-living-space.webp",
+    "/assets/pexels/neutral-residential-interior.webp",
+    "/assets/pexels/garden-residence.webp"
   ],
   "introduction": "A place to imagine your next chapter. Discover 28 Greenwich Street, a 4-bedroom property in Heritage Arch District, NY 11244, offering 2,560 Sqft of space.",
   "description": [

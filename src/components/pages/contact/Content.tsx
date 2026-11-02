@@ -42,9 +42,9 @@ export function Content() {
                       })}
                     >
                       <img
-                        src={"/assets/35d7c1d12eab07fa.webp"}
+                        src={"/assets/pexels/modern-office-interior.webp"}
                         srcSet={
-                          "/assets/8749c19fba76e94d.webp 819w,/assets/35d7c1d12eab07fa.webp 1600w"
+                          "/assets/pexels/modern-office-interior-small.webp 640w,/assets/pexels/modern-office-interior.webp 1800w"
                         }
                         alt={""}
                         fetchPriority={"high"}

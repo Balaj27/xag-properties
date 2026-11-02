@@ -1,0 +1,54 @@
+{
+  "slug": "2319-rayford-road",
+  "title": "Rayford Retail Center",
+  "address": "2319 Rayford Rd",
+  "city": "Spring, TX 77386",
+  "area": "1,900 SF",
+  "type": "Retail",
+  "availability": "For Lease",
+  "price": "$34 PSF/YR + $10.30 PSF/YR (Est. 2026)",
+  "image": "/assets/properties/2319-rayford-road/exterior.png",
+  "gallery": [
+    "/assets/properties/2319-rayford-road/exterior.png",
+    "/assets/properties/2319-rayford-road/trade-area-aerial.png",
+    "/assets/properties/2319-rayford-road/interior.png",
+    "/assets/properties/2319-rayford-road/interior-frontage.png",
+    "/assets/properties/2319-rayford-road/site-plan.png"
+  ],
+  "brochureUrl": "",
+  "brokerSlugs": [
+    "rick-gutierrez"
+  ],
+  "introduction": "Explore 1,900 SF of retail space available for lease at Rayford Retail Center, 2319 Rayford Road in Spring, Texas.",
+  "description": [
+    "Located on Rayford Road in Spring, this retail space offers 1,900 SF within an established shopping area near Kroger and other retail and service businesses. The available space is at the end of the building, with storefront visibility toward Rayford Road.",
+    "The quoted lease rate is $34 PSF/YR plus $10.30 PSF/YR (estimated for 2026). Interior photos show the existing layout and fixtures; fixtures may remain or be removed, as the landlord prefers. Contact Rick Gutierrez for current availability, lease details, and viewing arrangements."
+  ],
+  "highlights": [
+    "1,900 SF of retail space available for lease",
+    "Rayford Road location in Spring, Texas",
+    "Existing storefront with large windows",
+    "Fixtures may remain or be removed, as the landlord prefers"
+  ],
+  "facts": [
+    {
+      "label": "Listing status",
+      "value": "Active"
+    },
+    {
+      "label": "Additional annual rate",
+      "value": "$10.30 PSF/YR (Est. 2026)"
+    }
+  ],
+  "latitude": 30.1237009,
+  "longitude": -95.4071316,
+  "showOnMap": true,
+  "featured": true,
+  "spotlight": false,
+  "published": true,
+  "order": -1,
+  "bedrooms": "",
+  "bathrooms": "",
+  "seoTitle": "Rayford Retail Center | Retail Space for Lease in Spring, TX",
+  "seoDescription": "Explore 1,900 SF of retail space for lease at Rayford Retail Center, 2319 Rayford Rd, Spring, TX. View photos and contact Rick Gutierrez at XAG Properties."
+}

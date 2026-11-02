@@ -1,0 +1,68 @@
+{
+  "slug": "hillcrest-at-spring-cypress",
+  "title": "Hillcrest at Spring Cypress",
+  "address": "9702 Spring Cypress Rd",
+  "city": "Spring, TX 77379",
+  "area": "5,024 SF",
+  "type": "Retail",
+  "availability": "For Lease",
+  "price": "Upon request",
+  "image": "/assets/properties/hillcrest-at-spring-cypress/exterior.png",
+  "gallery": [
+    "/assets/properties/hillcrest-at-spring-cypress/exterior.png"
+  ],
+  "brochureUrl": "",
+  "brokerSlugs": [
+    "rick-gutierrez"
+  ],
+  "introduction": "Retail spaces for lease at Hillcrest at Spring Cypress, an established retail center on Spring Cypress Road in Spring, Texas.",
+  "description": [
+    "Built in 2017, Hillcrest at Spring Cypress offers retail space in a center serving surrounding neighborhoods and local businesses. Its Spring Cypress Road location provides visibility and access within the growing Spring market.",
+    "Available suites include approximately 1,900 SF formerly occupied by Roll Out Yoga, approximately 1,550 SF formerly occupied by Sip Soda with a drive-thru, and approximately 1,550 SF in shell condition. The second-generation spaces and shell suite offer different starting points for retail, service, or specialty businesses.",
+    "The listed total available area is 5,024 SF. Contact Rick Gutierrez for current suite availability, exact measurements, lease rates, and viewing arrangements."
+  ],
+  "highlights": [
+    "5,024 SF total space available",
+    "Approximately 1,900 SF former Roll Out Yoga space",
+    "Approximately 1,550 SF former Sip Soda space with a drive-thru",
+    "Approximately 1,550 SF suite in shell condition",
+    "Established retail center built in 2017"
+  ],
+  "facts": [
+    {
+      "label": "Listing status",
+      "value": "Active"
+    },
+    {
+      "label": "Year built",
+      "value": "2017"
+    },
+    {
+      "label": "Total space available",
+      "value": "5,024 SF"
+    },
+    {
+      "label": "Former Roll Out Yoga suite",
+      "value": "Approx. 1,900 SF"
+    },
+    {
+      "label": "Former Sip Soda suite",
+      "value": "Approx. 1,550 SF · Drive-thru"
+    },
+    {
+      "label": "Shell suite",
+      "value": "Approx. 1,550 SF"
+    }
+  ],
+  "latitude": 30.0243278,
+  "longitude": -95.5695697,
+  "showOnMap": true,
+  "featured": true,
+  "spotlight": false,
+  "published": true,
+  "order": -1,
+  "bedrooms": "",
+  "bathrooms": "",
+  "seoTitle": "Hillcrest at Spring Cypress | Retail Space for Lease in Spring, TX",
+  "seoDescription": "Explore retail spaces for lease at Hillcrest at Spring Cypress, 9702 Spring Cypress Rd, Spring, TX. Contact Rick Gutierrez at XAG Properties."
+}

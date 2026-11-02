@@ -6,9 +6,11 @@ import { CallToAction } from "@/components/sections/CallToAction";
 export function DetailShell({
   children,
   template,
+  darkHeader = false,
 }: {
   children: ReactNode;
   template: "team" | "blog" | "properties";
+  darkHeader?: boolean;
 }) {
   return (
     <div data-template-page={template}>
@@ -18,7 +20,7 @@ export function DetailShell({
         href={`/template/${template}.css`}
         precedence="template"
       />
-      <SiteHeader light />
+      <SiteHeader light={!darkHeader} />
       <main id="main-content">
         {children}
         <CallToAction />

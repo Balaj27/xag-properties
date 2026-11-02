@@ -96,7 +96,7 @@ export default async function ArticlePage({ params }: Props) {
                   {index === 1 && (
                     <figure className={styles.editorialImage}>
                       <Image
-                        src="/assets/6999797bcbe26172.webp"
+                        src="/assets/pexels/commercial-office-campus.webp"
                         alt="Contemporary commercial architecture with surrounding greenery"
                         width={1600}
                         height={1000}
