@@ -3,6 +3,7 @@ import Link from "next/link";
 import { BrandLogo } from "@/components/ui/brand-logo";
 import { brand } from "@/lib/brand";
 import { SocialLinks } from "@/components/ui/social-links";
+import { services } from "@/data/services";
 const links = [
   ["Home", "/"],
   ["About", "/about"],
@@ -35,6 +36,16 @@ export function SiteFooter() {
               {links.map(([label, href]) => (
                 <Link key={href} href={href}>
                   {label}
+                </Link>
+              ))}
+            </nav>
+          </div>
+          <div>
+            <span className="xag-eyebrow">Services</span>
+            <nav className="xag-footer-services" aria-label="Footer services">
+              {services.map((service) => (
+                <Link key={service.id} href={`/services/${service.id}`}>
+                  {service.title}
                 </Link>
               ))}
             </nav>

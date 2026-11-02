@@ -484,8 +484,8 @@ body {
 }
 .xag-footer-top {
   display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr;
-  gap: 64px;
+  grid-template-columns: 1.25fr 1fr 1.15fr 1fr;
+  gap: clamp(24px, 3vw, 64px);
   padding-bottom: 80px;
 }
 .xag-footer .brand-logo {
@@ -502,12 +502,16 @@ body {
 }
 .xag-footer nav {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 20px 24px;
   font-size: 14px;
 }
 .xag-footer a:hover {
   color: var(--xag-ice);
+}
+.xag-footer nav.xag-footer-services {
+  grid-template-columns: 1fr;
+  line-height: 1.6;
 }
 .xag-footer-cta {
   display: flex;
@@ -595,6 +599,7 @@ body {
     padding: 24px;
   }
   .xag-footer-top {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 32px;
   }
 }
@@ -680,9 +685,13 @@ body {
     padding: 56px 20px 24px;
   }
   .xag-footer-top {
-    grid-template-columns: 1fr;
-    gap: 48px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 24px;
     padding-bottom: 48px;
+  }
+  .xag-footer-top > :first-child,
+  .xag-footer-top > .xag-footer-contact {
+    grid-column: 1 / -1;
   }
   .xag-footer .brand-logo {
     width: 150px;
