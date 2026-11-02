@@ -1,6 +1,7 @@
 import { ArrowIcon } from "@/components/ui/arrow-icon";
 import { ActionLink } from "@/components/ui/action";
 import { ReviewRail } from "@/components/ui/review-rail";
+import { FullReviewDialog } from "@/components/ui/full-review-dialog";
 import Image from "next/image";
 import { googleReviewsUrl, googleReviewProfile } from "@/data/google-reviews";
 import reviews from "@/data/google-reviews.json";
@@ -161,10 +162,44 @@ export function Testimonials() {
               {review.text.length > 300 ? (
                 <div className={styles.reviewBody}>
                   <p>{preview(review.text)}</p>
-                  <details className={styles.expansion}>
-                    <summary>Read full review</summary>
-                    <p>{review.text}</p>
-                  </details>
+                  <FullReviewDialog
+                    name={review.name}
+                    text={review.text}
+                    sourceUrl={review.sourceUrl}
+                  >
+                    <div className={styles.dialogReviewer}>
+                      <span
+                        className={styles.avatar}
+                        style={{
+                          backgroundColor: [
+                            "#405cc6",
+                            "#44665b",
+                            "#896044",
+                            "#785887",
+                          ][index % 4],
+                        }}
+                        aria-hidden="true"
+                      >
+                        {review.name
+                          .split(" ")
+                          .map((word) => word[0])
+                          .slice(0, 2)
+                          .join("")
+                          .toUpperCase()}
+                      </span>
+                      <div>
+                        <strong>{review.name}</strong>
+                        <span>{review.relativeDate}</span>
+                      </div>
+                      <span
+                        className={styles.googleMark}
+                        aria-label="Posted on Google"
+                      >
+                        G
+                      </span>
+                    </div>
+                    <Stars rating={review.rating} />
+                  </FullReviewDialog>
                 </div>
               ) : (
                 <p className={styles.reviewBody}>

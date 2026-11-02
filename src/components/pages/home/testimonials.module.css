@@ -189,19 +189,110 @@
   color: #70757a;
   font-style: normal;
 }
-.expansion {
+.readMore {
+  display: inline-block;
   margin-top: 12px;
-}
-.reviewBody:has(.expansion[open]) > p {
-  display: none;
-}
-.expansion summary {
+  padding: 0;
+  border: 0;
+  background: transparent;
   color: var(--xag-blue);
   cursor: pointer;
   font-size: 12px;
+  white-space: normal;
 }
-.expansion p {
-  margin-top: 12px;
+.readMore:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.reviewDialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(600px, calc(100vw - 32px));
+  max-height: min(80dvh, 760px);
+  padding: 0;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  background: #fff;
+  color: #202124;
+  font-family: Arial, sans-serif;
+  white-space: normal;
+  box-shadow: 0 24px 80px #0b153240;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.reviewDialog::backdrop {
+  background: #0b153299;
+  backdrop-filter: blur(3px);
+}
+.dialogTop {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #fff;
+  padding: 20px 28px;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.dialogTop h2 {
+  font:
+    500 16px/1.4 Arial,
+    sans-serif;
+  margin: 0;
+  color: var(--xag-navy);
+}
+.dialogClose {
+  border: 0;
+  background: #f2f4f8;
+  color: var(--xag-navy);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  font-size: 26px;
+  line-height: 1;
+}
+.dialogContent {
+  padding: 28px;
+}
+.dialogReviewer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+.dialogReviewer > div {
+  flex: 1;
+  min-width: 0;
+}
+.dialogReviewer strong {
+  display: block;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.dialogReviewer div span {
+  display: block;
+  font-size: 12px;
+  color: #70757a;
+  margin-top: 3px;
+}
+.reviewDialog .fullReviewText {
+  font:
+    15px/1.85 Arial,
+    sans-serif;
+  white-space: pre-line;
+  margin: 22px 0 0;
+  color: #3c4043;
+}
+.dialogFooter {
+  position: sticky;
+  bottom: 0;
+  padding: 18px 28px;
+  border-top: 1px solid #e5e7eb;
+  background: #fff;
 }
 .source {
   font:

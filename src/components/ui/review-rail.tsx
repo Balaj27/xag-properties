@@ -50,7 +50,7 @@ export function ReviewRail({ children }: { children: ReactNode }) {
         Date.now() < pauseUntil.current ||
         track.matches(":hover") ||
         track.contains(document.activeElement) ||
-        track.querySelector("details[open]")
+        document.querySelector("[data-review-dialog][open]")
       )
         return;
       move(1, true);
