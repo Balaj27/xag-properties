@@ -55,50 +55,21 @@ export default async function PropertyPage({ params }: Props) {
     <DetailShell template="properties">
       <section className={styles.hero} aria-labelledby="property-title">
         <div className="xag-section-inner">
-          <nav className={styles.breadcrumbs} aria-label="Breadcrumb">
-            <Link href="/properties">All properties</Link>
-            <span aria-hidden="true">/</span>
-            <span aria-current="page">{property.title}</span>
-          </nav>
-          <div className={styles.heroGrid}>
-            <div>
-              <span className={styles.status}>
-                <span />
-                {property.availability}
-              </span>
+          <div className={styles.masthead}>
+            <div className={styles.mastheadTitle}>
+              <div className={styles.listingCategory}>
+                <span>{property.availability}</span>
+                <span>{property.type}</span>
+              </div>
               <h1 id="property-title">{property.title}</h1>
+            </div>
+            <div className={styles.locationBlock}>
               <p className={styles.address}>{property.address}</p>
               <PropertyShare
                 title={property.title}
                 address={property.address}
                 path={`/properties/${property.slug}`}
               />
-            </div>
-            <div className={styles.heroAside}>
-              <div className={styles.price}>
-                <span>
-                  {property.availability === "For Lease"
-                    ? "Lease rate"
-                    : "Asking price"}
-                </span>
-                <strong>{property.price}</strong>
-              </div>
-              <div className={styles.broker}>
-                {brokers.map((broker) => (
-                  <Link
-                    key={broker.slug}
-                    href={`/team/${broker.slug}`}
-                    className={styles.brokerIdentity}
-                  >
-                    <Image src={broker.image} alt="" width={64} height={80} />
-                    <span>
-                      <strong>{broker.name}</strong>
-                      <small>{broker.role}</small>
-                    </span>
-                  </Link>
-                ))}
-                <ActionLink href="#property-enquiry">Get in touch</ActionLink>
-              </div>
             </div>
           </div>
           <div className={styles.cover}>
@@ -110,6 +81,41 @@ export default async function PropertyPage({ params }: Props) {
               sizes="100vw"
               priority
             />
+          </div>
+          <div className={styles.listingBand}>
+            <div className={styles.bandPrice}>
+              <span>
+                {property.availability === "For Lease"
+                  ? "Lease rate"
+                  : "Asking price"}
+              </span>
+              <strong>{property.price}</strong>
+            </div>
+            <div className={styles.bandAdvisors}>
+              <span className={styles.bandLabel}>
+                {brokers.length > 1
+                  ? "Your listing advisors"
+                  : "Your listing advisor"}
+              </span>
+              <div className={styles.advisorList}>
+                {brokers.map((broker) => (
+                  <Link
+                    key={broker.slug}
+                    href={`/team/${broker.slug}`}
+                    className={styles.advisor}
+                  >
+                    <Image src={broker.image} alt="" width={72} height={90} />
+                    <span>
+                      <strong>{broker.name}</strong>
+                      <small>{broker.role}</small>
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+            <ActionLink onDark href="#property-enquiry">
+              Get in touch
+            </ActionLink>
           </div>
           <dl className={styles.metrics}>
             {[

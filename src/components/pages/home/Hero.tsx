@@ -145,7 +145,7 @@ export function Hero() {
                           height: "100%",
                           left: "0px",
                           top: "0px",
-                          transform: "translateY(-17.205px)",
+                          transform: "none",
                         })}
                       >
                         <img
@@ -163,11 +163,11 @@ export function Hero() {
                           style={s({
                             position: "absolute",
                             width: "100%",
-                            height: "calc(100% + 213.956px)",
+                            height: "100%",
                             left: "0px",
-                            top: "-106.978px",
+                            top: "0px",
                             objectFit: "cover",
-                            objectPosition: "50% 50%",
+                            objectPosition: "50% 0%",
                             display: "block",
                           })}
                         />

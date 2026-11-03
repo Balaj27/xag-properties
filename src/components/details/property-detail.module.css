@@ -8,68 +8,64 @@
   background: white;
 }
 .hero {
-  padding-top: 56px;
+  padding-top: 32px;
   padding-bottom: 0;
 }
-.breadcrumbs {
+.masthead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 0.3fr);
+  align-items: end;
+  gap: 32px 64px;
+  padding: 12px 0 36px;
+}
+.mastheadTitle {
+  min-width: 0;
+}
+.listingCategory {
   display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-bottom: 48px;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
   font-size: 11px;
-  line-height: 1.6;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
   color: var(--xag-muted);
 }
-.breadcrumbs a {
-  color: inherit;
-  text-decoration: none;
-}
-.breadcrumbs a:hover {
-  color: var(--xag-blue);
-}
-.heroGrid {
-  display: grid;
-  grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
-  gap: clamp(40px, 6vw, 96px);
-  align-items: end;
-  margin-bottom: 56px;
-}
-.status {
+.listingCategory > span:first-child {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  margin-bottom: 24px;
+  color: var(--xag-navy);
 }
-.status > span {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
+.listingCategory > span:first-child::before {
+  content: "";
+  width: 5px;
+  height: 5px;
   background: var(--xag-blue);
+}
+.listingCategory > span + span {
+  border-left: 1px solid #1b1f4b30;
+  padding-left: 14px;
 }
 .hero h1 {
   font:
-    400 clamp(46px, 6vw, 100px)/1.04 "Sentient",
+    400 clamp(46px, 5.5vw, 88px)/1.04 "Sentient",
     Georgia,
     serif;
   letter-spacing: -0.045em;
-  margin: 0 0 24px;
-  max-width: 16ch;
+  margin: 0;
+  text-wrap: balance;
+}
+.locationBlock {
+  padding-bottom: 2px;
 }
 .address {
+  margin: 0 0 12px;
   color: var(--xag-muted);
-  font-size: 15px;
-  line-height: 1.6;
-  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 30ch;
 }
-.price {
-  border-bottom: 1px solid #1b1f4b20;
-  padding-bottom: 24px;
-  margin-bottom: 24px;
-}
-.price > span,
 .eyebrow {
   display: block;
   font-size: 11px;
@@ -79,47 +75,82 @@
   color: var(--xag-muted);
   margin-bottom: 16px;
 }
-.price strong {
+.listingBand {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.2fr) auto;
+  align-items: center;
+  gap: 32px;
+  margin: -48px 32px 0;
+  padding: 32px;
+  background: var(--xag-navy);
+  color: white;
+}
+.bandPrice {
+  min-width: 0;
+}
+.bandPrice > span,
+.bandLabel {
+  display: block;
+  color: var(--xag-ice);
+  font-size: 10px;
+  letter-spacing: 0.09em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.bandPrice > strong {
+  display: block;
   font:
-    400 clamp(30px, 3vw, 48px)/1.1 "Sentient",
+    400 clamp(25px, 2.2vw, 36px)/1.15 "Sentient",
     Georgia,
     serif;
   letter-spacing: -0.025em;
 }
-.broker {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 24px;
+.bandAdvisors {
+  min-width: 0;
+  border-left: 1px solid #ffffff30;
+  padding-left: 32px;
 }
-.brokerIdentity,
-.enquiryBroker {
+.advisorList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+.advisor {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
   color: inherit;
   text-decoration: none;
+  min-width: 0;
 }
-.brokerIdentity img,
-.enquiryBroker img {
-  width: 56px;
-  height: 70px;
+.advisor img {
+  width: 72px;
+  height: 90px;
   object-fit: cover;
+  object-position: center 20%;
+  flex-shrink: 0;
 }
-.brokerIdentity strong,
-.enquiryBroker strong {
+.advisor strong {
   display: block;
-  font-size: 13px;
-  font-weight: 500;
-  margin-bottom: 6px;
+  font:
+    400 18px/1.2 "Sentient",
+    Georgia,
+    serif;
+  letter-spacing: -0.02em;
+  margin-bottom: 5px;
 }
-.brokerIdentity small,
-.enquiryBroker small {
+.advisor small {
   display: block;
   font-size: 10px;
-  line-height: 1.6;
-  color: var(--xag-muted);
-  max-width: 30ch;
+  line-height: 1.5;
+  color: var(--xag-ice);
+}
+.advisor:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 .cover {
   overflow: hidden;
@@ -510,11 +541,73 @@
   color: var(--xag-muted);
   margin: 0 0 24px;
 }
-@media (max-width: 1023px) {
-  .heroGrid {
-    grid-template-columns: 1.3fr 1fr;
-    gap: 40px;
+@media (max-width: 1100px) {
+  .listingBand {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+    gap: 24px;
+    margin-inline: 24px;
+    padding: 28px;
   }
+  .listingBand > a {
+    grid-column: 2;
+  }
+  .bandPrice {
+    grid-row: 1 / span 2;
+  }
+  .bandAdvisors {
+    padding-left: 24px;
+  }
+}
+@media (max-width: 767px) {
+  .masthead {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 0 0 28px;
+  }
+  .listingCategory {
+    margin-bottom: 20px;
+  }
+  .locationBlock {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .address {
+    font-size: 12px;
+    margin-bottom: 0;
+  }
+  .locationBlock > button {
+    flex-shrink: 0;
+    font-size: 12px;
+  }
+  .listingBand {
+    grid-template-columns: 1fr;
+    margin: 0;
+    padding: 28px 24px;
+    gap: 24px;
+  }
+  .bandPrice {
+    grid-row: auto;
+  }
+  .bandAdvisors {
+    padding: 24px 0 0;
+    border-left: 0;
+    border-top: 1px solid #ffffff30;
+  }
+  .advisorList {
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 20px 16px;
+  }
+  .advisor {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .listingBand > a {
+    grid-column: auto;
+  }
+}
+@media (max-width: 1023px) {
   .hero h1 {
     font-size: 58px;
   }
@@ -544,34 +637,11 @@
     padding-top: 32px;
     padding-bottom: 0;
   }
-  .breadcrumbs {
-    margin-bottom: 32px;
-  }
-  .heroGrid {
-    grid-template-columns: 1fr;
-    gap: 32px;
-    margin-bottom: 32px;
-  }
   .hero h1 {
     font-size: clamp(44px, 10vw, 60px);
   }
   .address {
     font-size: 13px;
-  }
-  .heroAside {
-    display: grid;
-    grid-template-columns: 1fr;
-  }
-  .price {
-    padding-bottom: 20px;
-    margin-bottom: 20px;
-  }
-  .broker {
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 20px;
-    align-items: center;
   }
   .cover img {
     aspect-ratio: 4/3;

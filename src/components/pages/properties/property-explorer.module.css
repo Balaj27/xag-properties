@@ -19,6 +19,7 @@
   flex: 1;
   max-width: 360px;
   min-width: 220px;
+  border-bottom: 1px solid #1b1f4b30;
 }
 .search svg {
   width: 20px;
@@ -46,28 +47,38 @@
 }
 .filters {
   display: flex;
-  gap: 6px;
+  gap: 8px 24px;
   flex-wrap: wrap;
+  align-items: center;
 }
 .filters button {
+  position: relative;
   background: transparent;
-  border: 1px solid transparent;
-  color: var(--xag-muted);
-  padding: 11px 15px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  color: var(--xag-navy);
+  padding: 12px 0;
+  min-height: 44px;
   font: inherit;
-  font-size: 12px;
+  font-size: 16px;
+  line-height: 1.5;
   cursor: pointer;
   transition:
-    background 0.2s,
+    border-color 0.2s,
     color 0.2s;
 }
 .filters button[aria-pressed="true"] {
-  background: var(--xag-navy);
-  color: white;
+  border-bottom-color: var(--xag-blue);
+  color: var(--xag-blue);
 }
 .filters button:hover:not([aria-pressed="true"]) {
-  background: var(--xag-paper);
-  color: var(--xag-navy);
+  border-bottom-color: #405cc650;
+  color: var(--xag-blue);
+}
+.filters button:focus-visible {
+  outline: 2px solid var(--xag-blue);
+  outline-offset: 5px;
 }
 .workspace {
   display: grid;
@@ -636,11 +647,11 @@
     padding: 16px 0;
   }
   .filters {
-    gap: 4px;
+    gap: 0 20px;
   }
   .filters button {
-    padding: 10px 12px;
-    font-size: 11px;
+    padding: 12px 0;
+    font-size: 15px;
   }
   .mapPanel {
     height: 380px;
