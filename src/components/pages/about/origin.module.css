@@ -108,9 +108,9 @@
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 3/4;
-  object-fit: cover;
-  object-position: 40% center;
+  aspect-ratio: 16/19;
+  object-fit: contain;
+  object-position: center;
 }
 @media (max-width: 1023px) {
   .section {
@@ -184,7 +184,7 @@
     margin: 0;
   }
   .team img {
-    aspect-ratio: 4/3;
+    aspect-ratio: 16/19;
   }
   .name {
     font-size: 28px;

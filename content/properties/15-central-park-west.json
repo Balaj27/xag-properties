@@ -7,11 +7,11 @@
   "type": "Residential",
   "availability": "For Sale",
   "price": "$1,295,000",
-  "image": "/assets/pexels/residential-living-space.webp",
+  "image": "/assets/pexels/listing-modern-two-story.webp",
   "gallery": [
-    "/assets/pexels/residential-living-space.webp",
-    "/assets/pexels/neutral-residential-interior.webp",
-    "/assets/pexels/garden-residence.webp"
+    "/assets/pexels/listing-modern-two-story.webp",
+    "/assets/pexels/listing-living-room.webp",
+    "/assets/pexels/listing-neutral-living-room.webp"
   ],
   "introduction": "A place to imagine your next chapter. Discover 15 Central Park West, a 3-bedroom property in Willow Park, NY 10267, offering 1,940 Sqft of space.",
   "description": [

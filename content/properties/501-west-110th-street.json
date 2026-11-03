@@ -7,11 +7,11 @@
   "type": "Residential",
   "availability": "For Sale",
   "price": "$1,749,000",
-  "image": "/assets/pexels/garden-residence.webp",
+  "image": "/assets/pexels/listing-two-story-home.webp",
   "gallery": [
-    "/assets/pexels/garden-residence.webp",
-    "/assets/pexels/residential-living-space.webp",
-    "/assets/pexels/neutral-residential-interior.webp"
+    "/assets/pexels/listing-two-story-home.webp",
+    "/assets/pexels/listing-living-room.webp",
+    "/assets/pexels/listing-neutral-living-room.webp"
   ],
   "introduction": "A place to imagine your next chapter. Discover 501 West 110th Street, a 2-bedroom property in Canyon Ride, NY 10476, offering 520 Sqft of space.",
   "description": [

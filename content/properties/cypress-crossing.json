@@ -7,12 +7,11 @@
   "type": "Mixed Use",
   "availability": "For Sale",
   "price": "Upon request",
-  "image": "/assets/pexels/glass-office-architecture.webp",
+  "image": "/assets/pexels/houston-glass-towers.webp",
   "gallery": [
-    "/assets/pexels/glass-office-architecture.webp",
-    "/assets/pexels/commercial-office-campus.webp",
-    "/assets/pexels/retail-shopping-center.webp",
-    "/assets/pexels/retail-store-entrance.webp"
+    "/assets/pexels/houston-glass-towers.webp",
+    "/assets/pexels/listing-houston-corner-retail.webp",
+    "/assets/pexels/listing-office-interior.webp"
   ],
   "introduction": "Your next opportunity starts with the right location. Explore Cypress Crossing, a mixed use property in Cypress, TX, with 18,200 SF available for sale.",
   "description": [

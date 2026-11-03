@@ -7,12 +7,10 @@
   "type": "Office",
   "availability": "For Sale",
   "price": "Upon request",
-  "image": "/assets/pexels/texas-office-exterior.webp",
+  "image": "/assets/pexels/houston-office-building.webp",
   "gallery": [
-    "/assets/pexels/texas-office-exterior.webp",
-    "/assets/pexels/commercial-office-campus.webp",
-    "/assets/pexels/glass-office-architecture.webp",
-    "/assets/pexels/modern-office-interior.webp"
+    "/assets/pexels/houston-office-building.webp",
+    "/assets/pexels/listing-office-interior.webp"
   ],
   "introduction": "Your next opportunity starts with the right location. Explore Sugar Land Offices, a office property in Sugar Land, TX, with 5,600 SF available for sale.",
   "description": [

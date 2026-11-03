@@ -21,7 +21,13 @@ export function Testimonial() {
               <div className={"framer-1g8s5rl"} style={s({ opacity: "1" })}>
                 <div
                   className={"framer-5quswd-container"}
-                  style={s({ opacity: "1" })}
+                  style={s({
+                    opacity: "1",
+                    aspectRatio: "1440 / 542",
+                    width: "100%",
+                    height: "auto",
+                    flex: "none",
+                  })}
                 >
                   <div
                     className={"framer-tL0bX framer-104hrsk framer-v-1a6l7qp"}
@@ -54,22 +60,22 @@ export function Testimonial() {
                           })}
                         >
                           <img
-                            alt={""}
+                            alt={"XAG office building"}
                             loading={"lazy"}
                             decoding={"async"}
                             style={s({
                               position: "absolute",
                               width: "100%",
-                              height: "calc(100% + 188.755px)",
+                              height: "100%",
                               left: "0px",
-                              top: "-94.3775px",
-                              objectFit: "cover",
+                              top: "0px",
+                              objectFit: "contain",
                               objectPosition: "50% 50%",
                               display: "block",
                             })}
-                            src={"/assets/pexels/houston-skyline-sunset.webp"}
+                            src={"/assets/brand/xag-contact-building.webp"}
                             srcSet={
-                              "/assets/pexels/houston-skyline-sunset-small.webp 640w,/assets/pexels/houston-skyline-sunset.webp 1800w"
+                              "/assets/brand/xag-contact-building-small.webp 640w,/assets/brand/xag-contact-building.webp 1440w"
                             }
                           />
                         </div>

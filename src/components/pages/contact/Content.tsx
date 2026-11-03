@@ -46,7 +46,7 @@ export function Content() {
                         srcSet={
                           "/assets/pexels/houston-office-building-small.webp 640w,/assets/pexels/houston-office-building.webp 1800w"
                         }
-                        alt={""}
+                        alt={"Office building in Houston"}
                         fetchPriority={"high"}
                         decoding={"async"}
                         style={s({

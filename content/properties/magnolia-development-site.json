@@ -7,10 +7,9 @@
   "type": "Land",
   "availability": "For Sale",
   "price": "Upon request",
-  "image": "/assets/pexels/development-site.webp",
+  "image": "/assets/pexels/listing-texas-land.webp",
   "gallery": [
-    "/assets/pexels/development-site.webp",
-    "/assets/pexels/land-development-aerial.webp"
+    "/assets/pexels/listing-texas-land.webp"
   ],
   "introduction": "Your next opportunity starts with the right location. Explore Magnolia Development Site, a land property in Magnolia, TX, with 12.5 AC available for sale.",
   "description": [

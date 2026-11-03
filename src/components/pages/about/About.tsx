@@ -124,10 +124,10 @@ export function About() {
         <figure className={styles.team}>
           <div className={styles.imageReveal} data-story-reveal>
             <Image
-              src="/assets/pexels/houston-glass-towers.webp"
-              alt="Glass office towers in downtown Houston"
-              width={2560}
-              height={1600}
+              src="/assets/brand/xag-group-event.webp"
+              alt="XAG Group presentation with a speaker at the podium and guests in attendance"
+              width={1600}
+              height={1900}
               sizes="(max-width:767px) 100vw, 28vw"
             />
           </div>

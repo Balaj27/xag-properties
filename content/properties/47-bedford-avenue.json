@@ -7,11 +7,11 @@
   "type": "Residential",
   "availability": "For Sale",
   "price": "$1,375,000",
-  "image": "/assets/pexels/garden-residence.webp",
+  "image": "/assets/pexels/listing-family-residence.webp",
   "gallery": [
-    "/assets/pexels/garden-residence.webp",
-    "/assets/pexels/residential-living-space.webp",
-    "/assets/pexels/neutral-residential-interior.webp"
+    "/assets/pexels/listing-family-residence.webp",
+    "/assets/pexels/listing-living-room.webp",
+    "/assets/pexels/listing-neutral-living-room.webp"
   ],
   "introduction": "A place to imagine your next chapter. Discover 47 Bedford Avenue, a 4-bedroom property in Heritage Arch District, NY 11244, offering 2,350 Sqft of space.",
   "description": [

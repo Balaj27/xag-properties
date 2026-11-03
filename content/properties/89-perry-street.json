@@ -7,11 +7,11 @@
   "type": "Residential",
   "availability": "For Sale",
   "price": "$949,000",
-  "image": "/assets/pexels/neutral-residential-interior.webp",
+  "image": "/assets/pexels/listing-suburban-home.webp",
   "gallery": [
-    "/assets/pexels/neutral-residential-interior.webp",
-    "/assets/pexels/residential-living-space.webp",
-    "/assets/pexels/garden-residence.webp"
+    "/assets/pexels/listing-suburban-home.webp",
+    "/assets/pexels/listing-living-room.webp",
+    "/assets/pexels/listing-neutral-living-room.webp"
   ],
   "introduction": "A place to imagine your next chapter. Discover 89 Perry Street, a 3-bedroom property in Heritage Arch District, NY 11244, offering 1,850 Sqft of space.",
   "description": [

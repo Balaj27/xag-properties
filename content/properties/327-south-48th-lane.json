@@ -7,12 +7,11 @@
   "type": "Residential",
   "availability": "For Sale",
   "price": "$945,000",
-  "image": "/assets/pexels/modern-home-exterior.webp",
+  "image": "/assets/pexels/listing-ranch-home.webp",
   "gallery": [
-    "/assets/pexels/modern-home-exterior.webp",
-    "/assets/pexels/residential-living-space.webp",
-    "/assets/pexels/neutral-residential-interior.webp",
-    "/assets/pexels/garden-residence.webp"
+    "/assets/pexels/listing-ranch-home.webp",
+    "/assets/pexels/listing-living-room.webp",
+    "/assets/pexels/listing-neutral-living-room.webp"
   ],
   "introduction": "A place to imagine your next chapter. Discover 327 South 48th Lane, a 3-bedroom property in Canyon Ride, NY 10476, offering 1,920 Sqft of space.",
   "description": [

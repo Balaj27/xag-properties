@@ -7,12 +7,11 @@
   "type": "Residential",
   "availability": "For Sale",
   "price": "$1,095,000",
-  "image": "/assets/pexels/brick-home-exterior.webp",
+  "image": "/assets/pexels/listing-family-home.webp",
   "gallery": [
-    "/assets/pexels/brick-home-exterior.webp",
-    "/assets/pexels/residential-living-space.webp",
-    "/assets/pexels/neutral-residential-interior.webp",
-    "/assets/pexels/garden-residence.webp"
+    "/assets/pexels/listing-family-home.webp",
+    "/assets/pexels/listing-living-room.webp",
+    "/assets/pexels/listing-neutral-living-room.webp"
   ],
   "introduction": "A place to imagine your next chapter. Discover 205 West 86th Street, a 4-bedroom property in Upper North Side, NY 10028, offering 2,540 Sqft of space.",
   "description": [

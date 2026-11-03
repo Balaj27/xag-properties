@@ -7,12 +7,11 @@
   "type": "Residential",
   "availability": "For Sale",
   "price": "$1,199,000",
-  "image": "/assets/pexels/commercial-office-campus.webp",
+  "image": "/assets/pexels/listing-single-story-home.webp",
   "gallery": [
-    "/assets/pexels/commercial-office-campus.webp",
-    "/assets/pexels/residential-living-space.webp",
-    "/assets/pexels/neutral-residential-interior.webp",
-    "/assets/pexels/garden-residence.webp"
+    "/assets/pexels/listing-single-story-home.webp",
+    "/assets/pexels/listing-living-room.webp",
+    "/assets/pexels/listing-neutral-living-room.webp"
   ],
   "introduction": "A place to imagine your next chapter. Discover 240 East 74th Street, a 3-bedroom property in Whitestone, NY 10044, offering 980 Sqft of space.",
   "description": [

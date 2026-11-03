@@ -78,7 +78,7 @@ export default {
       "type": "Retail",
       "availability": "For Lease",
       "price": "$34 PSF/YR + $10.30 PSF/YR (Est. 2026)",
-      "image": "/assets/properties/2319-rayford-road/exterior.png",
+      "image": "/assets/properties/2319-rayford-road/trade-area-aerial.png",
       "gallery": [
         "/assets/properties/2319-rayford-road/exterior.png",
         "/assets/properties/2319-rayford-road/trade-area-aerial.png",
@@ -269,8 +269,8 @@ export default {
         "nathaliah-naipaul"
       ],
       "gallery": [
-        "/assets/pexels/retail-shopping-center.webp",
-        "/assets/pexels/retail-store-entrance.webp"
+        "/assets/pexels/listing-houston-retail.webp",
+        "/assets/pexels/listing-houston-retail-interior.webp"
       ],
       "spotlight": false,
       "address": "6100 FM 35900",
@@ -279,7 +279,7 @@ export default {
       "introduction": "Your next opportunity starts with the right location. Explore Richmond Retail Center, a retail property in Richmond, TX, with 2,400 SF available for lease.",
       "type": "Retail",
       "availability": "For Lease",
-      "image": "/assets/pexels/retail-shopping-center.webp",
+      "image": "/assets/pexels/listing-houston-retail.webp",
       "seoTitle": "",
       "description": [
         "Whether you are planning your next business location or evaluating a long-term investment, Richmond Retail Center offers an opportunity to explore what comes next. Our team can help you consider how the property's location, scale, and intended use align with your plans.",
@@ -301,12 +301,10 @@ export default {
       "type": "Office",
       "availability": "For Lease",
       "price": "Upon request",
-      "image": "/assets/pexels/commercial-office-campus.webp",
+      "image": "/assets/pexels/houston-office-corridor.webp",
       "gallery": [
-        "/assets/pexels/commercial-office-campus.webp",
-        "/assets/pexels/texas-office-exterior.webp",
-        "/assets/pexels/glass-office-architecture.webp",
-        "/assets/pexels/modern-office-interior.webp"
+        "/assets/pexels/houston-office-corridor.webp",
+        "/assets/pexels/listing-office-interior.webp"
       ],
       "introduction": "Your next opportunity starts with the right location. Explore Katy Business Park, a office property in Katy, TX, with 8,500 SF available for lease.",
       "description": [
@@ -344,10 +342,9 @@ export default {
       "type": "Land",
       "availability": "For Sale",
       "price": "Upon request",
-      "image": "/assets/pexels/development-site.webp",
+      "image": "/assets/pexels/listing-texas-land.webp",
       "gallery": [
-        "/assets/pexels/development-site.webp",
-        "/assets/pexels/land-development-aerial.webp"
+        "/assets/pexels/listing-texas-land.webp"
       ],
       "introduction": "Your next opportunity starts with the right location. Explore Magnolia Development Site, a land property in Magnolia, TX, with 12.5 AC available for sale.",
       "description": [
@@ -385,10 +382,10 @@ export default {
       "type": "Retail",
       "availability": "For Lease",
       "price": "Upon request",
-      "image": "/assets/pexels/retail-store-entrance.webp",
+      "image": "/assets/pexels/listing-houston-corner-retail.webp",
       "gallery": [
-        "/assets/pexels/retail-store-entrance.webp",
-        "/assets/pexels/retail-shopping-center.webp"
+        "/assets/pexels/listing-houston-corner-retail.webp",
+        "/assets/pexels/listing-houston-retail-interior.webp"
       ],
       "introduction": "Your next opportunity starts with the right location. Explore Heights Marketplace, a retail property in Houston, TX, with 3,200 SF available for lease.",
       "description": [
@@ -426,12 +423,10 @@ export default {
       "type": "Office",
       "availability": "For Sale",
       "price": "Upon request",
-      "image": "/assets/pexels/texas-office-exterior.webp",
+      "image": "/assets/pexels/houston-office-building.webp",
       "gallery": [
-        "/assets/pexels/texas-office-exterior.webp",
-        "/assets/pexels/commercial-office-campus.webp",
-        "/assets/pexels/glass-office-architecture.webp",
-        "/assets/pexels/modern-office-interior.webp"
+        "/assets/pexels/houston-office-building.webp",
+        "/assets/pexels/listing-office-interior.webp"
       ],
       "introduction": "Your next opportunity starts with the right location. Explore Sugar Land Offices, a office property in Sugar Land, TX, with 5,600 SF available for sale.",
       "description": [
@@ -469,10 +464,10 @@ export default {
       "type": "Industrial",
       "availability": "For Lease",
       "price": "Upon request",
-      "image": "/assets/pexels/warehouse-exteriors.webp",
+      "image": "/assets/pexels/listing-houston-warehouse.webp",
       "gallery": [
-        "/assets/pexels/warehouse-exteriors.webp",
-        "/assets/pexels/industrial-property.webp"
+        "/assets/pexels/listing-houston-warehouse.webp",
+        "/assets/pexels/listing-houston-warehouse-floor.webp"
       ],
       "introduction": "Your next opportunity starts with the right location. Explore Northwest Logistics Center, a industrial property in Houston, TX, with 24,000 SF available for lease.",
       "description": [
@@ -510,12 +505,11 @@ export default {
       "type": "Mixed Use",
       "availability": "For Sale",
       "price": "Upon request",
-      "image": "/assets/pexels/glass-office-architecture.webp",
+      "image": "/assets/pexels/houston-glass-towers.webp",
       "gallery": [
-        "/assets/pexels/glass-office-architecture.webp",
-        "/assets/pexels/commercial-office-campus.webp",
-        "/assets/pexels/retail-shopping-center.webp",
-        "/assets/pexels/retail-store-entrance.webp"
+        "/assets/pexels/houston-glass-towers.webp",
+        "/assets/pexels/listing-houston-corner-retail.webp",
+        "/assets/pexels/listing-office-interior.webp"
       ],
       "introduction": "Your next opportunity starts with the right location. Explore Cypress Crossing, a mixed use property in Cypress, TX, with 18,200 SF available for sale.",
       "description": [
@@ -553,10 +547,9 @@ export default {
       "type": "Land",
       "availability": "For Sale",
       "price": "Upon request",
-      "image": "/assets/pexels/land-development-aerial.webp",
+      "image": "/assets/pexels/listing-development-land.webp",
       "gallery": [
-        "/assets/pexels/land-development-aerial.webp",
-        "/assets/pexels/development-site.webp"
+        "/assets/pexels/listing-development-land.webp"
       ],
       "introduction": "Your next opportunity starts with the right location. Explore Pearland Commercial Land, a land property in Pearland, TX, with 4.8 AC available for sale.",
       "description": [
@@ -594,12 +587,11 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$945,000",
-      "image": "/assets/pexels/modern-home-exterior.webp",
+      "image": "/assets/pexels/listing-ranch-home.webp",
       "gallery": [
-        "/assets/pexels/modern-home-exterior.webp",
-        "/assets/pexels/residential-living-space.webp",
-        "/assets/pexels/neutral-residential-interior.webp",
-        "/assets/pexels/garden-residence.webp"
+        "/assets/pexels/listing-ranch-home.webp",
+        "/assets/pexels/listing-living-room.webp",
+        "/assets/pexels/listing-neutral-living-room.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 327 South 48th Lane, a 3-bedroom property in Canyon Ride, NY 10476, offering 1,920 Sqft of space.",
       "description": [
@@ -638,12 +630,11 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$1,095,000",
-      "image": "/assets/pexels/brick-home-exterior.webp",
+      "image": "/assets/pexels/listing-family-home.webp",
       "gallery": [
-        "/assets/pexels/brick-home-exterior.webp",
-        "/assets/pexels/residential-living-space.webp",
-        "/assets/pexels/neutral-residential-interior.webp",
-        "/assets/pexels/garden-residence.webp"
+        "/assets/pexels/listing-family-home.webp",
+        "/assets/pexels/listing-living-room.webp",
+        "/assets/pexels/listing-neutral-living-room.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 205 West 86th Street, a 4-bedroom property in Upper North Side, NY 10028, offering 2,540 Sqft of space.",
       "description": [
@@ -682,11 +673,11 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$1,375,000",
-      "image": "/assets/pexels/garden-residence.webp",
+      "image": "/assets/pexels/listing-family-residence.webp",
       "gallery": [
-        "/assets/pexels/garden-residence.webp",
-        "/assets/pexels/residential-living-space.webp",
-        "/assets/pexels/neutral-residential-interior.webp"
+        "/assets/pexels/listing-family-residence.webp",
+        "/assets/pexels/listing-living-room.webp",
+        "/assets/pexels/listing-neutral-living-room.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 47 Bedford Avenue, a 4-bedroom property in Heritage Arch District, NY 11244, offering 2,350 Sqft of space.",
       "description": [
@@ -726,11 +717,11 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$1,295,000",
-      "image": "/assets/pexels/residential-living-space.webp",
+      "image": "/assets/pexels/listing-modern-two-story.webp",
       "gallery": [
-        "/assets/pexels/residential-living-space.webp",
-        "/assets/pexels/neutral-residential-interior.webp",
-        "/assets/pexels/garden-residence.webp"
+        "/assets/pexels/listing-modern-two-story.webp",
+        "/assets/pexels/listing-living-room.webp",
+        "/assets/pexels/listing-neutral-living-room.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 15 Central Park West, a 3-bedroom property in Willow Park, NY 10267, offering 1,940 Sqft of space.",
       "description": [
@@ -769,11 +760,11 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$949,000",
-      "image": "/assets/pexels/neutral-residential-interior.webp",
+      "image": "/assets/pexels/listing-suburban-home.webp",
       "gallery": [
-        "/assets/pexels/neutral-residential-interior.webp",
-        "/assets/pexels/residential-living-space.webp",
-        "/assets/pexels/garden-residence.webp"
+        "/assets/pexels/listing-suburban-home.webp",
+        "/assets/pexels/listing-living-room.webp",
+        "/assets/pexels/listing-neutral-living-room.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 89 Perry Street, a 3-bedroom property in Heritage Arch District, NY 11244, offering 1,850 Sqft of space.",
       "description": [
@@ -812,12 +803,11 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$1,199,000",
-      "image": "/assets/pexels/commercial-office-campus.webp",
+      "image": "/assets/pexels/listing-single-story-home.webp",
       "gallery": [
-        "/assets/pexels/commercial-office-campus.webp",
-        "/assets/pexels/residential-living-space.webp",
-        "/assets/pexels/neutral-residential-interior.webp",
-        "/assets/pexels/garden-residence.webp"
+        "/assets/pexels/listing-single-story-home.webp",
+        "/assets/pexels/listing-living-room.webp",
+        "/assets/pexels/listing-neutral-living-room.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 240 East 74th Street, a 3-bedroom property in Whitestone, NY 10044, offering 980 Sqft of space.",
       "description": [
@@ -867,10 +857,9 @@ export default {
         "anisa-shariff"
       ],
       "gallery": [
-        "/assets/pexels/glass-office-architecture.webp",
-        "/assets/pexels/residential-living-space.webp",
-        "/assets/pexels/neutral-residential-interior.webp",
-        "/assets/pexels/garden-residence.webp"
+        "/assets/pexels/listing-houston-colonial-home.webp",
+        "/assets/pexels/listing-living-room.webp",
+        "/assets/pexels/listing-neutral-living-room.webp"
       ],
       "spotlight": false,
       "address": "12 Wall Street",
@@ -879,7 +868,7 @@ export default {
       "introduction": "A place to imagine your next chapter. Discover 12 Wall Street, a 3-bedroom property in Upper North Side, NY 10028, offering 2,400 Sqft of space.",
       "type": "Residential",
       "availability": "For Sale",
-      "image": "/assets/pexels/glass-office-architecture.webp",
+      "image": "/assets/pexels/listing-houston-colonial-home.webp",
       "seoTitle": "",
       "description": [
         "Finding the right property starts with understanding how you want to live. Consider the setting, the space, and the possibilities, then explore the details with a team that takes the time to understand what matters to you.",
@@ -901,12 +890,11 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$1,599,000",
-      "image": "/assets/pexels/landscaped-residence.webp",
+      "image": "/assets/pexels/listing-garden-home.webp",
       "gallery": [
-        "/assets/pexels/landscaped-residence.webp",
-        "/assets/pexels/residential-living-space.webp",
-        "/assets/pexels/neutral-residential-interior.webp",
-        "/assets/pexels/garden-residence.webp"
+        "/assets/pexels/listing-garden-home.webp",
+        "/assets/pexels/listing-living-room.webp",
+        "/assets/pexels/listing-neutral-living-room.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 410 West 23rd Street, a 4-bedroom property in Whitestone, NY 10044, offering 2,100 Sqft of space.",
       "description": [
@@ -945,11 +933,11 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$1,749,000",
-      "image": "/assets/pexels/garden-residence.webp",
+      "image": "/assets/pexels/listing-two-story-home.webp",
       "gallery": [
-        "/assets/pexels/garden-residence.webp",
-        "/assets/pexels/residential-living-space.webp",
-        "/assets/pexels/neutral-residential-interior.webp"
+        "/assets/pexels/listing-two-story-home.webp",
+        "/assets/pexels/listing-living-room.webp",
+        "/assets/pexels/listing-neutral-living-room.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 501 West 110th Street, a 2-bedroom property in Canyon Ride, NY 10476, offering 520 Sqft of space.",
       "description": [
@@ -987,12 +975,11 @@ export default {
       "type": "Residential",
       "availability": "For Sale",
       "price": "$1,825,000",
-      "image": "/assets/pexels/modern-home-exterior.webp",
+      "image": "/assets/pexels/listing-driveway-home.webp",
       "gallery": [
-        "/assets/pexels/modern-home-exterior.webp",
-        "/assets/pexels/residential-living-space.webp",
-        "/assets/pexels/neutral-residential-interior.webp",
-        "/assets/pexels/garden-residence.webp"
+        "/assets/pexels/listing-driveway-home.webp",
+        "/assets/pexels/listing-living-room.webp",
+        "/assets/pexels/listing-neutral-living-room.webp"
       ],
       "introduction": "A place to imagine your next chapter. Discover 28 Greenwich Street, a 4-bedroom property in Heritage Arch District, NY 11244, offering 2,560 Sqft of space.",
       "description": [

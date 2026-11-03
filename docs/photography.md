@@ -44,3 +44,30 @@ The home hero, About origin section, Contact imagery, service pages, shared foot
 | houston-modern-architecture.webp  | Houston, Texas    | [Pexels 38783153](https://www.pexels.com/photo/modern-architecture-in-houston-texas-38783153/)                              |
 
 The source manifest is `public/assets/pexels/houston-sources.json`; responsive WebP files are stored locally with 640px variants.
+
+## Sample listing image refresh
+
+All 18 sample listings now use type-matched Pexels covers and galleries. The four real listings (Rayford Retail Center, Hillcrest at Spring Cypress, Washington Avenue Office, and Warehouses at Huffman), including their full content records and image files, were preserved byte for byte. Sample listing photographs are illustrative; source locations are not asserted to be the sample street addresses. Houston-source imagery was preferred for commercial listings, with American residential exteriors and neutral interiors for the residential samples.
+
+| Sample listing | Type | Cover asset |
+| --- | --- | --- |
+| 12 Wall Street | Residential | /assets/pexels/listing-houston-colonial-home.webp |
+| 15 Central Park West | Residential | /assets/pexels/listing-modern-two-story.webp |
+| 205 West 86th Street | Residential | /assets/pexels/listing-family-home.webp |
+| 240 East 74th Street | Residential | /assets/pexels/listing-single-story-home.webp |
+| 28 Greenwich Street | Residential | /assets/pexels/listing-driveway-home.webp |
+| 327 South 48th Lane | Residential | /assets/pexels/listing-ranch-home.webp |
+| 410 West 23rd Street | Residential | /assets/pexels/listing-garden-home.webp |
+| 47 Bedford Avenue | Residential | /assets/pexels/listing-family-residence.webp |
+| 501 West 110th Street | Residential | /assets/pexels/listing-two-story-home.webp |
+| 89 Perry Street | Residential | /assets/pexels/listing-suburban-home.webp |
+| Cypress Crossing | Mixed Use | /assets/pexels/houston-glass-towers.webp |
+| Heights Marketplace | Retail | /assets/pexels/listing-houston-corner-retail.webp |
+| Katy Business Park | Office | /assets/pexels/houston-office-corridor.webp |
+| Magnolia Development Site | Land | /assets/pexels/listing-texas-land.webp |
+| Northwest Logistics Center | Industrial | /assets/pexels/listing-houston-warehouse.webp |
+| Pearland Commercial Land | Land | /assets/pexels/listing-development-land.webp |
+| Richmond Retail Center | Retail | /assets/pexels/listing-houston-retail.webp |
+| Sugar Land Offices | Office | /assets/pexels/houston-office-building.webp |
+
+Pexels source pages and optimized asset details are recorded in `public/assets/pexels/listing-sources.json`.
