@@ -10,6 +10,10 @@
 body {
   color: var(--xag-ink);
 }
+.xag-news-hero-content {
+  position: relative;
+  top: 20px;
+}
 [data-template-page="about"] .framer-Gz3lB .xag-about-metrics-grid {
   grid-auto-rows: 1fr;
   align-items: stretch;

@@ -130,7 +130,7 @@ export function Hero() {
                   </div>
                 </div>
                 <div
-                  className={"framer-9ywkz8"}
+                  className={"framer-9ywkz8 xag-news-hero-content"}
                   style={s({ opacity: "1", transform: "none" })}
                 >
                   <div className={"framer-h35fbv-container"}>

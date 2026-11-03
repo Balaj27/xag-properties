@@ -149,14 +149,14 @@ export function Hero() {
                         })}
                       >
                         <img
-                          src={"/assets/pexels/houston-skyline.webp"}
+                          src={"/assets/brand/houston-home-hero.webp"}
                           srcSet={
-                            "/assets/pexels/houston-skyline-small.webp 640w, /assets/pexels/houston-skyline.webp 1800w"
+                            "/assets/brand/houston-home-hero-small.webp 640w, /assets/brand/houston-home-hero.webp 2000w"
                           }
                           sizes="100vw"
 
                           alt={
-                            "Downtown Houston skyline with trees in the foreground"
+                            "Downtown Houston skyline illuminated at dusk"
                           }
                           fetchPriority={"high"}
                           decoding={"async"}
